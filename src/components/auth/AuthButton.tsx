@@ -85,7 +85,12 @@ export function AuthButton({ lang, variant }: { lang: Locale; variant: "desktop"
         )}
       </button>
       {open && (
-        <div role="menu" className="absolute end-0 top-full z-50 mt-2 w-56 overflow-hidden rounded-xl bg-white py-1.5 text-navy-2 shadow-xl ring-1 ring-black/5 dark:bg-card dark:text-ink">
+        // Mobile: the avatar sits at the header's start edge, so the menu opens toward the middle
+        // (start-0); desktop: the avatar is at the end of the bar, so it opens inward from end-0.
+        <div
+          role="menu"
+          className={`absolute ${desktop ? "end-0" : "start-0"} top-full z-50 mt-2 w-56 max-w-[calc(100vw-2rem)] overflow-hidden rounded-xl bg-white py-1.5 text-navy-2 shadow-xl ring-1 ring-black/5 dark:bg-card dark:text-ink`}
+        >
           <div className="border-b border-line px-4 pb-2.5 pt-1.5">
             <p className="truncate text-sm font-bold">{displayName(user)}</p>
             {user.email && <p dir="ltr" className="truncate text-xs text-ink-2 rtl:text-right">{user.email}</p>}

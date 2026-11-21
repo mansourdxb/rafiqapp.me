@@ -54,6 +54,22 @@ export function Avatar({
   return <span className={`${base} bg-primary font-bold text-white`}>{initials(displayName(user)) || "•"}</span>;
 }
 
+export function FacebookIcon({ className = "size-5" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} fill="currentColor" aria-hidden>
+      <path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z" />
+    </svg>
+  );
+}
+
+export function AppleIcon({ className = "size-5" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} fill="currentColor" aria-hidden>
+      <path d="M16.37 1.43c0 1.14-.42 2.2-1.12 2.99-.84.95-2.2 1.68-3.3 1.59-.14-1.1.41-2.26 1.1-3 .78-.86 2.13-1.5 3.32-1.58zM20.5 17.2c-.56 1.3-.83 1.88-1.55 3.03-1 1.6-2.42 3.6-4.18 3.61-1.56.02-1.96-1.02-4.08-1-2.12.01-2.56 1.02-4.12 1-1.76-.02-3.1-1.82-4.1-3.42C-.33 15.95-.62 10.7 1.2 7.9 2.5 5.92 4.55 4.76 6.47 4.76c1.96 0 3.19 1.07 4.81 1.07 1.57 0 2.53-1.07 4.79-1.07 1.71 0 3.52.93 4.81 2.54-4.23 2.32-3.54 8.36-.38 9.9z" />
+    </svg>
+  );
+}
+
 export function GoogleIcon({ className = "size-5" }: { className?: string }) {
   return (
     <svg viewBox="0 0 48 48" className={className} aria-hidden>

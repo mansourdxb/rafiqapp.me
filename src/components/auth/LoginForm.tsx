@@ -1,7 +1,7 @@
 "use client";
-// Login / sign-up card, like the app's login screen: logo + title, Google, "or", email form with
-// Sign in / Create account tabs and a forgot-password flow. Apple and Facebook are not offered:
-// they are not enabled for the web in Firebase.
+// Login / sign-up card, like the app's login screen: logo + title, Apple / Facebook / Google, "or",
+// email form with Sign in / Create account tabs and a forgot-password flow. Apple shows only once its
+// web setup exists in Firebase (APPLE_WEB_ENABLED).
 import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
@@ -9,10 +9,25 @@ import { localePath, type Locale } from "@/i18n/config";
 import { appT } from "@/i18n/app";
 import { auth as authMsgs } from "@/i18n/messages/auth";
 import { common } from "@/i18n/messages/common";
-import { authErrorMessage, nextPath, registerWithEmail, sendPasswordReset, signInWithEmail, signInWithGoogle, useAuth } from "@/lib/auth";
-import { GoogleIcon } from "./Avatar";
+import {
+  APPLE_WEB_ENABLED,
+  authErrorMessage,
+  linkPendingCredential,
+  nextPath,
+  registerWithEmail,
+  sendPasswordReset,
+  signInWithApple,
+  signInWithEmail,
+  signInWithFacebook,
+  signInWithGoogle,
+  useAuth,
+} from "@/lib/auth";
+import { AppleIcon, FacebookIcon, GoogleIcon } from "./Avatar";
 
 type Mode = "login" | "register" | "reset";
+type Busy = null | "apple" | "facebook" | "google" | "email";
+
+const PROVIDER_BTN = "flex h-12 w-full items-center justify-center gap-3 rounded-full px-5 font-bold transition disabled:opacity-60";
 
 const INPUT =
   "h-12 w-full rounded-full bg-white px-5 text-[15px] text-navy-2 shadow-[0_3px_10px_rgba(124,180,200,0.35)] outline-none ring-2 ring-edge/70 placeholder:text-ink-2 focus:ring-primary dark:bg-canvas dark:text-ink";
@@ -27,25 +42,39 @@ export function LoginForm({ lang }: { lang: Locale }) {
   const t = authMsgs[lang];
   const a = (k: string) => appT(lang, `alm.auth.${k}`);
   const router = useRouter();
-  const { user, loading } = useAuth();
+  const { user, loading, redirectError } = useAuth();
 
   const [mode, setMode] = useState<Mode>("login");
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [showPw, setShowPw] = useState(false);
-  const [busy, setBusy] = useState<null | "google" | "email">(null);
+  const [busy, setBusy] = useState<Busy>(null);
   const [error, setError] = useState<string | null>(null);
   const [notice, setNotice] = useState<string | null>(null);
+  const [redirectSeen, setRedirectSeen] = useState(false);
   const working = useRef(false);
 
-  const done = () => router.replace(nextPath(localePath(lang, "/profile/")));
+  // Attaches a Facebook/Apple sign-in that was refused for an already-registered email (if any), then goes on.
+  const done = () => linkPendingCredential().finally(() => router.replace(nextPath(localePath(lang, "/profile/"))));
 
-  // Already signed in (or back from a Google redirect) → go on. Not while a submit is running,
+  // "Email already registered another way": explain, in two lines, that one sign-in the old way links it.
+  const explain = (e: unknown, kind?: Exclude<Busy, null>) => {
+    if ((e as { code?: string })?.code !== "auth/account-exists-with-different-credential") return authErrorMessage(lang, e);
+    const id = (e as { customData?: { _tokenResponse?: { providerId?: string } } })?.customData?._tokenResponse?.providerId;
+    const name = kind === "apple" || id === "apple.com" ? "Apple" : kind === "google" || id === "google.com" ? "Google" : "Facebook";
+    const email = (e as { customData?: { email?: string } })?.customData?.email;
+    return `${t.errors.differentProvider}${email ? ` (${email})` : ""}\n${t.errors.linkHint.replace("{provider}", name)}`;
+  };
+
+  // Already signed in (or back from a redirect sign-in) → go on. Not while a submit is running,
   // so registration can finish saving the name first.
   useEffect(() => {
-    if (user && !working.current) router.replace(nextPath(localePath(lang, "/profile/")));
+    if (user && !working.current) linkPendingCredential().finally(() => router.replace(nextPath(localePath(lang, "/profile/"))));
   }, [user, lang, router]);
+
+  // A failed redirect sign-in is shown until the visitor tries again.
+  const shownError = error ?? (redirectError && !redirectSeen && !user ? explain(redirectError) : null);
 
   const switchMode = (m: Mode) => {
     setMode(m);
@@ -53,18 +82,19 @@ export function LoginForm({ lang }: { lang: Locale }) {
     setNotice(null);
   };
 
-  const run = async (kind: "google" | "email", fn: () => Promise<unknown>, after?: () => void) => {
+  const run = async (kind: Exclude<Busy, null>, fn: () => Promise<unknown>, after?: () => void) => {
     if (working.current) return;
     working.current = true;
     setBusy(kind);
+    setRedirectSeen(true);
     setError(null);
     setNotice(null);
     try {
       const r = await fn();
       if (after) after();
-      else if (r !== null) done();
+      else if (r !== null) await done();
     } catch (e) {
-      setError(authErrorMessage(lang, e));
+      setError(explain(e, kind));
     } finally {
       working.current = false;
       setBusy(null);
@@ -72,6 +102,8 @@ export function LoginForm({ lang }: { lang: Locale }) {
   };
 
   const google = () => run("google", signInWithGoogle);
+  const facebook = () => run("facebook", signInWithFacebook);
+  const apple = () => run("apple", signInWithApple);
 
   const submit = (e: FormEvent) => {
     e.preventDefault();
@@ -104,15 +136,27 @@ export function LoginForm({ lang }: { lang: Locale }) {
 
       {mode !== "reset" && (
         <>
-          <button
-            type="button"
-            onClick={google}
-            disabled={!!busy || loading}
-            className="mt-6 flex h-12 w-full items-center justify-center gap-3 rounded-full bg-white px-5 font-bold text-[#1F2937] ring-1 ring-[#D7DCE3] transition hover:bg-[#F6F8FA] disabled:opacity-60 dark:ring-line"
-          >
-            {busy === "google" ? <Spinner /> : <GoogleIcon />}
-            <span>{a("google")}</span>
-          </button>
+          <div className="mt-6 space-y-3">
+            {APPLE_WEB_ENABLED && (
+              <button type="button" onClick={apple} disabled={!!busy || loading} className={`${PROVIDER_BTN} bg-black text-white hover:bg-[#1F1F1F] dark:ring-1 dark:ring-line`}>
+                {busy === "apple" ? <Spinner /> : <AppleIcon />}
+                <span>{a("apple")}</span>
+              </button>
+            )}
+            <button type="button" onClick={facebook} disabled={!!busy || loading} className={`${PROVIDER_BTN} bg-[#1877F2] text-white hover:bg-[#166FE5]`}>
+              {busy === "facebook" ? <Spinner /> : <FacebookIcon />}
+              <span>{a("facebook")}</span>
+            </button>
+            <button
+              type="button"
+              onClick={google}
+              disabled={!!busy || loading}
+              className={`${PROVIDER_BTN} bg-white text-[#1F2937] ring-1 ring-[#D7DCE3] hover:bg-[#F6F8FA] dark:ring-line`}
+            >
+              {busy === "google" ? <Spinner /> : <GoogleIcon />}
+              <span>{a("google")}</span>
+            </button>
+          </div>
 
           <div className="my-5 flex items-center gap-3 text-sm font-bold text-ink-2">
             <span className="h-px flex-1 bg-line" />
@@ -199,9 +243,9 @@ export function LoginForm({ lang }: { lang: Locale }) {
           </button>
         )}
 
-        {error && (
-          <p role="alert" className="rounded-xl bg-[#FDECEC] px-4 py-3 text-sm font-bold text-[#C62828] dark:bg-[#3A1D1D] dark:text-[#FF8A80]">
-            {error}
+        {shownError && (
+          <p role="alert" className="whitespace-pre-line rounded-xl bg-[#FDECEC] px-4 py-3 text-sm font-bold text-[#C62828] dark:bg-[#3A1D1D] dark:text-[#FF8A80]">
+            {shownError}
           </p>
         )}
         {notice && (
