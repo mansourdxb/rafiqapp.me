@@ -1,6 +1,7 @@
 // Website sign-in (same Firebase project as the app). Browser-only; safe to import from client components.
 export { useAuth } from "./store";
-export { signInWithGoogle, signInWithEmail, registerWithEmail, sendPasswordReset, signOut, updateDisplayName } from "./auth";
+export { hasPendingLink } from "./pendingLink";
+export { APPLE_WEB_ENABLED, linkPendingCredential, takeLinkResult, type LinkResult, signInWithApple, signInWithFacebook, signInWithGoogle, signInWithEmail, registerWithEmail, sendPasswordReset, signOut, updateDisplayName } from "./auth";
 export { authErrorMessage } from "./errors";
 export { getSyncedData, type SyncedData } from "./userData";
 

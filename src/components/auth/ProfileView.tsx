@@ -10,7 +10,9 @@ import { auth as authMsgs } from "@/i18n/messages/auth";
 import { common } from "@/i18n/messages/common";
 import { formatGregorian, ymdOf } from "@/lib/calendar/hijri";
 import { localDigits } from "@/lib/digits";
-import { authErrorMessage, getSyncedData, signOut, updateDisplayName, useAuth, type SyncedData } from "@/lib/auth";
+import { authErrorMessage, getSyncedData, signOut, takeLinkResult, updateDisplayName, useAuth, type SyncedData } from "@/lib/auth";
+
+const PROVIDER_NAMES: Record<string, string> = { "facebook.com": "Facebook", "apple.com": "Apple", "google.com": "Google" };
 import { Avatar, displayName } from "./Avatar";
 
 const fmtDate = (lang: Locale, v: string | number) => {
@@ -34,6 +36,8 @@ export function ProfileView({ lang }: { lang: Locale }) {
   const [draft, setDraft] = useState("");
   const [saving, setSaving] = useState(false);
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
+  // Result of connecting Facebook/Apple during the sign-in that led here (read once, client only).
+  const [linkRes] = useState(takeLinkResult);
 
   const uid = user?.uid;
   useEffect(() => {
@@ -73,7 +77,17 @@ export function ProfileView({ lang }: { lang: Locale }) {
   const data = mine?.data ?? null;
   const dataErr = !!mine?.err;
   const name = displayName(user);
-  const isGoogle = user.providerData.some((x) => x.providerId === "google.com");
+  // Every way this account can sign in (e.g. "Google, Facebook" after linking).
+  const providers = user.providerData.map((x) => (x.providerId === "google.com" ? t.providerGoogle : PROVIDER_NAMES[x.providerId] ?? t.providerEmail));
+  const providerText = [...new Set(providers.length ? providers : [t.providerEmail])].join(", ");
+  const linkName = linkRes ? (PROVIDER_NAMES[linkRes.providerId] ?? linkRes.providerId) : "";
+  const linkText = !linkRes
+    ? null
+    : linkRes.status === "linked"
+      ? t.errors.linkDone.replace("{provider}", linkName)
+      : linkRes.status === "otherEmail"
+        ? t.errors.linkOtherEmail.replace("{provider}", linkName).replaceAll("{email}", linkRes.email ?? "")
+        : t.errors.linkFailed.replace("{provider}", linkName).replace("{code}", linkRes.code ?? "");
   const created = user.metadata.creationTime;
 
   const save = async (e: FormEvent) => {
@@ -145,6 +159,14 @@ export function ProfileView({ lang }: { lang: Locale }) {
           </div>
         )}
         {msg && <p role={msg.ok ? "status" : "alert"} className={`mt-2 text-sm font-bold ${msg.ok ? "text-[#2E7D32]" : "text-[#C62828]"}`}>{msg.text}</p>}
+        {linkText && (
+          <p
+            role={linkRes?.status === "linked" ? "status" : "alert"}
+            className={`mt-4 rounded-xl px-4 py-3 text-sm font-bold ${linkRes?.status === "linked" ? "bg-[#E8F5E9] text-[#2E7D32]" : "bg-[#FDECEC] text-[#C62828] dark:bg-[#3A1D1D] dark:text-[#FF8A80]"}`}
+          >
+            {linkText}
+          </p>
+        )}
 
         <dl className="mt-6 space-y-3 text-start text-sm">
           {user.email && (
@@ -152,7 +174,7 @@ export function ProfileView({ lang }: { lang: Locale }) {
               <span dir="ltr" className="[overflow-wrap:anywhere]">{user.email}</span>
             </Row>
           )}
-          <Row label={t.provider}>{isGoogle ? t.providerGoogle : t.providerEmail}</Row>
+          <Row label={t.provider}>{providerText}</Row>
           {created && <Row label={t.memberSince}>{fmtDate(lang, created)}</Row>}
         </dl>
 
