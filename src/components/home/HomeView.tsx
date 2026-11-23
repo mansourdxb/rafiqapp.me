@@ -16,6 +16,7 @@ import { HeroSlider } from "./HeroSlider";
 import { HeroCarArt, HeroWatchArt } from "./HeroDevicesArt";
 import { HomeArticles } from "./HomeArticles";
 import { HomePrayer } from "./HomePrayer";
+import { LanguageStrip } from "./LanguageStrip";
 
 // app screens shown on each hero slide: [front, left, right]
 const SLIDE_SHOTS: [string, string, string][] = [
@@ -51,6 +52,7 @@ export function HomeView({ lang }: { lang: Locale }) {
 
   return (
     <>
+      <LanguageStrip lang={lang} />
       {/* hero slider */}
       <section id="download" className="relative scroll-mt-24 overflow-hidden bg-white pb-6 pt-8 lg:pt-14 dark:bg-canvas">
         <div className="mx-auto max-w-6xl px-4">
