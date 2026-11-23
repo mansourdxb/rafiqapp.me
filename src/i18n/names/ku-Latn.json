@@ -1,0 +1,398 @@
+{
+  "1": {
+    "m": "Dilovan",
+    "d": "Yê ku dilovaniya wî her tişt girtiye; xwediyê dilovaniya fireh e ku digihîje hemû afirîdeyan."
+  },
+  "2": {
+    "m": "Dilovîn",
+    "d": "Yê ku li axretê bi dilovaniyeke taybet li bendeyên xwe yên bawermend tê rehmê."
+  },
+  "3": {
+    "m": "Padîşah",
+    "d": "Xwediyê her tiştî ye; di milkê xwe de çawa bixwaze wisa dike û kes nikare li hember wî derkeve."
+  },
+  "4": {
+    "m": "Yê Herî Pak",
+    "d": "Ji her kêmasî û qusûrê dûr e, ji her tiştê ku ne layiqî mezinahiya wî ye pak e."
+  },
+  "5": {
+    "m": "Xwediyê Selametê",
+    "d": "Ji her qusûr û kêmasiyê selamet e, û selametî ji wî tê ser afirîdeyên wî."
+  },
+  "6": {
+    "m": "Ewlehîdêr",
+    "d": "Yê ku afirîdeyên xwe ji zilma xwe ewle kirine û soza xwe ya ji bo bendeyên xwe rast derxistiye."
+  },
+  "7": {
+    "m": "Çavdêr û Serwer",
+    "d": "Çavdêrê her tiştî ye; afirîdeyên xwe diparêze û li ser wan serdest e."
+  },
+  "8": {
+    "m": "Xwedî Îzzet",
+    "d": "Yê serketî ye ku kes nikare bi ser wî bikeve; yê bihêz e ku kes nikare wî bişkîne."
+  },
+  "9": {
+    "m": "Xwediyê Hêza Bêsînor",
+    "d": "Yê ku şikestiyan dicebirîne û feqîran dewlemend dike; yê mezin e ku her tişt li ber mezinahiya wî serî ditewîne."
+  },
+  "10": {
+    "m": "Xwediyê Mezinahiyê",
+    "d": "Ji sifetên afirîdeyan bilindtir e, xwediyê kibriya û mezinahiyê ye."
+  },
+  "11": {
+    "m": "Afirîner",
+    "d": "Yê ku hemû tişt ji tunebûnê anîne hebûnê."
+  },
+  "12": {
+    "m": "Afirînerê Bêkêmasî",
+    "d": "Yê ku afirîde bê kêmasî û bê nelihevî afirandine."
+  },
+  "13": {
+    "m": "Şikildêr",
+    "d": "Yê ku şikil daye hemû heyînan, ew rêz kirine û şiklê her tiştî dayê."
+  },
+  "14": {
+    "m": "Pir Lêborîner",
+    "d": "Yê ku gunehên bendeyên xwe car bi car pir efû dike û wan dinixumîne."
+  },
+  "15": {
+    "m": "Serdestê Her Tiştî",
+    "d": "Yê ku hemû afirîde xistine bin hukmê xwe û her kes li ber wî stûxwar e."
+  },
+  "16": {
+    "m": "Pir Bexşende",
+    "d": "Yê ku bê berdêl û bê mebest pir dide û dibexşîne."
+  },
+  "17": {
+    "m": "Rizqdêr",
+    "d": "Yê ku rizqê hemû afirîdeyan dide; rizq afirandiye û gihandiye afirîdeyên xwe."
+  },
+  "18": {
+    "m": "Vekerê Deriyan",
+    "d": "Yê ku deriyên dilovanî û rizqê ji bendeyên xwe re vedike û di navbera wan de bi edaletê hukim dike."
+  },
+  "19": {
+    "m": "Pirzana",
+    "d": "Yê ku zanîna wî her tişt, çi eşkere çi veşartî, dorpêç kiriye."
+  },
+  "20": {
+    "m": "Tengker",
+    "d": "Yê ku bi hîkmeta xwe rizqan teng dike û ruhan distîne."
+  },
+  "21": {
+    "m": "Firehker",
+    "d": "Yê ku bi comerdî û kerema xwe rizqê bendeyên xwe fireh dike."
+  },
+  "22": {
+    "m": "Nizmker",
+    "d": "Yê ku zordar û quretan nizm dike."
+  },
+  "23": {
+    "m": "Bilindker",
+    "d": "Yê ku bawermendan bi îtaet û rûmetê bilind dike."
+  },
+  "24": {
+    "m": "Rûmetdêr",
+    "d": "Yê ku rûmetê dide kesê ku bixwaze ji bendeyên xwe."
+  },
+  "25": {
+    "m": "Zelîlker",
+    "d": "Yê ku bi edaleta xwe kesê ku bixwaze ji afirîdeyên xwe zelîl dike."
+  },
+  "26": {
+    "m": "Yê ku Her Tiştî Dibihîze",
+    "d": "Yê ku hemû dengan û hemû duayan dibihîze."
+  },
+  "27": {
+    "m": "Yê ku Her Tiştî Dibîne",
+    "d": "Yê ku her tiştî dibîne, her çiqas hûr û veşartî be jî."
+  },
+  "28": {
+    "m": "Dadger",
+    "d": "Yê ku di navbera bendeyên xwe de bi edalet û heqiyê hukim dike."
+  },
+  "29": {
+    "m": "Adil",
+    "d": "Di hukmê xwe de adil e, ji zilm û neheqiyê dûr e."
+  },
+  "30": {
+    "m": "Xwedî Lutf",
+    "d": "Yê ku hûrahiyên karan dizane û bi nermî qenciyê digihîne bendeyên xwe."
+  },
+  "31": {
+    "m": "Agahdar",
+    "d": "Yê ku hundirê karan û tiştên wan ên veşartî dizane."
+  },
+  "32": {
+    "m": "Xwedî Hilm",
+    "d": "Yê ku di cezakirina kesê ku li ber wî serî hildide de lez nake."
+  },
+  "33": {
+    "m": "Pir Mezin",
+    "d": "Yê ku şanê wî bilind e û sifetên wî ewqas mezin in ku nayên dorpêçkirin û têgihîştin."
+  },
+  "34": {
+    "m": "Lêborîner",
+    "d": "Yê ku gunehan efû dike û kêmasiyan dinixumîne."
+  },
+  "35": {
+    "m": "Qedirzan",
+    "d": "Yê ku ji bo kirineke hindik xelateke pir dide."
+  },
+  "36": {
+    "m": "Bilind",
+    "d": "Bi zat û sifetên xwe di ser afirîdeyên xwe re ye."
+  },
+  "37": {
+    "m": "Mezin",
+    "d": "Yê ku li ezmanan û li erdê mezinahî ya wî ye."
+  },
+  "38": {
+    "m": "Parêzvan",
+    "d": "Yê ku ezmanan, erdê û her kesê di wan de diparêze."
+  },
+  "39": {
+    "m": "Qûtdêr",
+    "d": "Yê ku qût û xwarina her afirîdeyekî gihandiye wî."
+  },
+  "40": {
+    "m": "Têrker û Hesabpirs",
+    "d": "Ji bo bendeyên xwe bes e û ji ber kirinên wan hesab ji wan dipirse."
+  },
+  "41": {
+    "m": "Xwedî Celal",
+    "d": "Di zat û sifetên xwe de mezin e."
+  },
+  "42": {
+    "m": "Comerd",
+    "d": "Xêra wî pir e; comerd û bexşende ye ku bexşîna wî naqede."
+  },
+  "43": {
+    "m": "Çavdêr",
+    "d": "Yê ku ji tu tiştî xafil nabe û tu tişt ji wî winda nabe."
+  },
+  "44": {
+    "m": "Bersivdêr",
+    "d": "Yê ku bersiva duaya duaker dide dema ku ew gazî wî dike."
+  },
+  "45": {
+    "m": "Berfireh",
+    "d": "Yê ku rizqê wî hemû afirîdeyên wî girtine û dilovaniya wî her tişt girtiye."
+  },
+  "46": {
+    "m": "Xwedî Hîkmet",
+    "d": "Yê ku bi hîkmeteke temam her tiştî di cihê wî de datîne."
+  },
+  "47": {
+    "m": "Pir Hezker",
+    "d": "Ji bendeyên xwe yên salih hez dike û bi nîmetên xwe hezkirina xwe nîşanî wan dide."
+  },
+  "48": {
+    "m": "Xwedî Şan û Şeref",
+    "d": "Xwediyê şan, şeref û mezinahiyê ye."
+  },
+  "49": {
+    "m": "Vejîner",
+    "d": "Yê ku di Roja Qiyametê de afirîdeyan ji bo hesabê vedijîne."
+  },
+  "50": {
+    "m": "Şahid",
+    "d": "Yê ku tu tişt ji wî winda nabe û ji her tiştî agahdar e."
+  },
+  "51": {
+    "m": "Heq",
+    "d": "Yê ku bi rastî heye, sabit e û tu carî ji holê ranabe."
+  },
+  "52": {
+    "m": "Wekîl",
+    "d": "Yê bes e ku rizqê bendeyên xwe û birêvebirina karên wan girtiye ser xwe."
+  },
+  "53": {
+    "m": "Bihêz",
+    "d": "Xwediyê hêzeke wisa ye ku nayê şikandin û naqede."
+  },
+  "54": {
+    "m": "Pir Qewîn",
+    "d": "Hêz û qudreta wî pir zexm e, lawazî nagihîje wî."
+  },
+  "55": {
+    "m": "Dost û Piştevan",
+    "d": "Alîkar e û karên afirîdeyên xwe bi rê ve dibe."
+  },
+  "56": {
+    "m": "Hêjayî Pesnê",
+    "d": "Di her halî de tê pesinandin, hêjayî hemd û pesnê ye."
+  },
+  "57": {
+    "m": "Jimarker",
+    "d": "Yê ku bi zanîna xwe her tişt jimartiye û tu tişt ji wî nafilite."
+  },
+  "58": {
+    "m": "Destpêker",
+    "d": "Yê ku afirîde cara pêşîn bê mînakeke berê afirandine."
+  },
+  "59": {
+    "m": "Ji Nû ve Afirîner",
+    "d": "Yê ku di Roja Qiyametê de piştî mirinê afirîdeyan ji nû ve diafirîne."
+  },
+  "60": {
+    "m": "Jiyandêr",
+    "d": "Yê ku miriyan zindî dike û wan ji tunebûnê derdixe hebûnê."
+  },
+  "61": {
+    "m": "Yê ku Dimirîne",
+    "d": "Yê ku zindiyan dimirîne û ruhên wan distîne."
+  },
+  "62": {
+    "m": "Hertim Zindî",
+    "d": "Jiyana wî herheyî ye, tu carî namire."
+  },
+  "63": {
+    "m": "Yê Bi Xwe Heyî",
+    "d": "Bi zatê xwe heye û yên din li ser piyan digire; hewcedarê tu kesî nîne."
+  },
+  "64": {
+    "m": "Dewlemend",
+    "d": "Dewlemend e, hewcedarê tu tiştî nîne."
+  },
+  "65": {
+    "m": "Xwedî Rûmet û Kerem",
+    "d": "Xwediyê şan, kerem û bexşîna fireh e."
+  },
+  "66": {
+    "m": "Yek",
+    "d": "Di zat, sifet û kirinên xwe de yekta ye, şirîkê wî tune."
+  },
+  "67": {
+    "m": "Yekta",
+    "d": "Tek e; ne zayandiye û ne jî hatiye zayîn, û tu kes ne hevtayê wî ye."
+  },
+  "68": {
+    "m": "Yê ku Her Kes Hewcedarê Wî ye",
+    "d": "Yê ku di hewcedariyan de berê xwe didin wî û xwe dispêrin wî."
+  },
+  "69": {
+    "m": "Xwedî Qudret",
+    "d": "Yê ku hêza wî digihîje her tiştî û tu tişt wî bêçare nahêle."
+  },
+  "70": {
+    "m": "Xwedî Qudreta Temam",
+    "d": "Qudreta wî temam e, tu tişt li ber wî ne zehmet e."
+  },
+  "71": {
+    "m": "Yê ku Pêş Dixe",
+    "d": "Yê ku bi hîkmeta xwe tiştê ku bixwaze pêş dixe."
+  },
+  "72": {
+    "m": "Yê ku Paş Dixe",
+    "d": "Yê ku bi hîkmeta xwe tiştê ku bixwaze paş dixe."
+  },
+  "73": {
+    "m": "Yê Pêşîn",
+    "d": "Yê ku beriya wî tu tişt tune ye, ew beriya her tiştî ye."
+  },
+  "74": {
+    "m": "Yê Paşîn",
+    "d": "Yê ku piştî wî tu tişt tune ye, piştî tunebûna her tiştî ew dimîne."
+  },
+  "75": {
+    "m": "Eşkere",
+    "d": "Yê ku di ser her tiştî re ye; serdest e û tu tişt di ser wî re nîne."
+  },
+  "76": {
+    "m": "Veşartî",
+    "d": "Yê ku ji çavên afirîdeyan veşartî ye û bi nihêniyan dizane."
+  },
+  "77": {
+    "m": "Serwer",
+    "d": "Xwedî ye û karên afirîdeyên xwe bi rê ve dibe."
+  },
+  "78": {
+    "m": "Pir Bilind",
+    "d": "Ji sifetên afirîdeyan bilindtir e."
+  },
+  "79": {
+    "m": "Qencîkar",
+    "d": "Li bendeyên xwe dilnerm e û bi qencî û îhsana xwe başiyê bi wan dike."
+  },
+  "80": {
+    "m": "Tobeqebûlker",
+    "d": "Yê ku tobeya bendeyên xwe qebûl dike û wan efû dike."
+  },
+  "81": {
+    "m": "Tolhildêr",
+    "d": "Yê ku bi edaletê tolê ji dijminên xwe û ji kesên ku li ber wî serî hildane hiltîne."
+  },
+  "82": {
+    "m": "Efûkar",
+    "d": "Yê ku xerabiyan jê dibe û li gunehan dibore."
+  },
+  "83": {
+    "m": "Pir Dilnerm",
+    "d": "Li hember bendeyên xwe xwediyê şefqet û dilovaniyeke nerm e."
+  },
+  "84": {
+    "m": "Xwediyê Milk",
+    "d": "Di milkê xwe de çawa bixwaze wisa dike; milk dide kesê ku bixwaze û ji kesê ku bixwaze distîne."
+  },
+  "85": {
+    "m": "Xwediyê Mezinahî û Keremê",
+    "d": "Xwediyê mezinahî, kibriya, îkram û nîmetdayînê ye."
+  },
+  "86": {
+    "m": "Dadperwer",
+    "d": "Di hukmê xwe de adil e, li tu kesî zilmê nake."
+  },
+  "87": {
+    "m": "Komker",
+    "d": "Yê ku afirîdeyan ji bo Roja Hesabê dicivîne."
+  },
+  "88": {
+    "m": "Bêhewce",
+    "d": "Ew ne hewcedarê tu afirîdeyekî xwe ye, lê hemû afirîdeyên wî hewcedarê wî ne."
+  },
+  "89": {
+    "m": "Dewlemendker",
+    "d": "Yê ku ji bendeyên xwe kê bixwaze dewlemend dike."
+  },
+  "90": {
+    "m": "Rêgir",
+    "d": "Yê ku bi hîkmeta xwe nade kesê ku bixwaze û dide kesê ku bixwaze."
+  },
+  "91": {
+    "m": "Yê ku Zirarê Dide",
+    "d": "Yê ku bi edalet û hîkmeta xwe zirarê digihîne kesê ku bixwaze."
+  },
+  "92": {
+    "m": "Yê ku Feydê Dide",
+    "d": "Yê ku bi fezla xwe feydê digihîne kesê ku bixwaze ji afirîdeyên xwe."
+  },
+  "93": {
+    "m": "Nûr",
+    "d": "Yê ku bi nûra xwe ezman û erd ronî kirine û bi hîdayeta xwe rê nîşanî bendeyên xwe daye."
+  },
+  "94": {
+    "m": "Rênîşander",
+    "d": "Yê ku bendeyên xwe ber bi heqiyê û rêya rast ve dibe."
+  },
+  "95": {
+    "m": "Afirînerê Bêmînak",
+    "d": "Yê ku afirîde bê tu mînakeke berê afirandine."
+  },
+  "96": {
+    "m": "Herheyî",
+    "d": "Herdem heye; ne tune dibe û ne jî ji holê radibe."
+  },
+  "97": {
+    "m": "Mîratgir",
+    "d": "Piştî tunebûna afirîdeyan dimîne; dibe wêrisê erdê û her kesê li ser wê."
+  },
+  "98": {
+    "m": "Rêberê Rast",
+    "d": "Yê ku bi hîkmeteke temam rê nîşanî afirîdeyan dide û wan digihîne rêya rast."
+  },
+  "99": {
+    "m": "Pir Sebirdar",
+    "d": "Yê ku di cezakirina gunehkaran de lez nake."
+  }
+}

@@ -1,0 +1,398 @@
+{
+  "1": {
+    "m": "Mehribon",
+    "d": "Rahmati hamma narsani qamrab olgan, barcha maxluqotlarga yetadigan keng rahmat sohibidir."
+  },
+  "2": {
+    "m": "Rahmli",
+    "d": "Oxiratda moʻmin bandalariga xos rahmat bilan rahm qiluvchi Zotdir."
+  },
+  "3": {
+    "m": "Podshoh",
+    "d": "Hamma narsaning egasi, Oʻz mulkida xohlaganicha, hech bir raqibsiz tasarruf qiluvchi Zotdir."
+  },
+  "4": {
+    "m": "Barcha nuqsondan pok",
+    "d": "Har qanday nuqson va aybdan pok, Oʻz ulugʻligiga loyiq boʻlmagan barcha narsadan xoli Zotdir."
+  },
+  "5": {
+    "m": "Salomatlik beruvchi",
+    "d": "Har qanday ayb va nuqsondan salomat boʻlgan, maxluqotlariga salomatlik Undan tushadigan Zotdir."
+  },
+  "6": {
+    "m": "Omonlik beruvchi",
+    "d": "Maxluqotlarini Oʻz zulmidan omonda qilgan, bandalariga bergan vaʼdasini rost qilgan Zotdir."
+  },
+  "7": {
+    "m": "Hamma narsani nazorat qiluvchi",
+    "d": "Hamma narsani kuzatib turuvchi, maxluqotlarini muhofaza qiluvchi va ular ustidan hukmron Zotdir."
+  },
+  "8": {
+    "m": "Gʻolib, qudratli",
+    "d": "Hech qachon yengilmaydigan gʻolib, hech kim boʻysundira olmaydigan quvvatli Zotdir."
+  },
+  "9": {
+    "m": "Oliy qudrat sohibi",
+    "d": "Siniqni tuzatuvchi, faqirni boy qiluvchi, ulugʻligi oldida hamma narsa boʻysungan buyuk Zotdir."
+  },
+  "10": {
+    "m": "Kibriyo sohibi",
+    "d": "Maxluqotlarning sifatlaridan oliy boʻlgan, kibriyo va ulugʻlik sohibidir."
+  },
+  "11": {
+    "m": "Yaratuvchi",
+    "d": "Barcha narsalarni yoʻqdan bor qilgan Zotdir."
+  },
+  "12": {
+    "m": "Benuqson yaratuvchi",
+    "d": "Maxluqotlarni nomutanosiblik va ziddiyatdan xoli qilib yaratgan Zotdir."
+  },
+  "13": {
+    "m": "Surat beruvchi",
+    "d": "Barcha mavjudotlarga surat bergan, ularni tartibga solgan va har bir narsaga oʻz shaklini ato etgan Zotdir."
+  },
+  "14": {
+    "m": "Koʻp magʻfirat qiluvchi",
+    "d": "Bandalarining gunohlarini qayta-qayta kechiruvchi va yashiruvchi Zotdir."
+  },
+  "15": {
+    "m": "Hammani boʻysundiruvchi",
+    "d": "Barcha maxluqotlarni boʻysundirgan, hamma Unga bosh eggan Zotdir."
+  },
+  "16": {
+    "m": "Beminnat ato etuvchi",
+    "d": "Hech qanday evaz va gʻarazsiz koʻp ato etuvchi va hadya qiluvchi Zotdir."
+  },
+  "17": {
+    "m": "Rizq beruvchi",
+    "d": "Barcha maxluqotlarga rizq beruvchi, rizqlarni yaratib, ularni maxluqotlariga yetkazuvchi Zotdir."
+  },
+  "18": {
+    "m": "Eshiklarni ochuvchi",
+    "d": "Bandalariga rahmat va rizq eshiklarini ochuvchi, ular oʻrtasida adolat bilan hukm qiluvchi Zotdir."
+  },
+  "19": {
+    "m": "Hamma narsani biluvchi",
+    "d": "Ilmi oshkor va yashirin hamma narsani qamrab olgan Zotdir."
+  },
+  "20": {
+    "m": "Toraytiruvchi",
+    "d": "Oʻz hikmati bilan rizqlarni toraytiruvchi va ruhlarni qabz qiluvchi Zotdir."
+  },
+  "21": {
+    "m": "Keng qiluvchi",
+    "d": "Saxovati va karami bilan bandalariga rizqni keng qilib beruvchi Zotdir."
+  },
+  "22": {
+    "m": "Past qiluvchi",
+    "d": "Zolimlar va mutakabbirlarni past qiluvchi Zotdir."
+  },
+  "23": {
+    "m": "Yuksaltiruvchi",
+    "d": "Moʻminlarni toat va izzat bilan yuksaltiruvchi Zotdir."
+  },
+  "24": {
+    "m": "Aziz qiluvchi",
+    "d": "Bandalaridan xohlaganiga izzat beruvchi Zotdir."
+  },
+  "25": {
+    "m": "Xor qiluvchi",
+    "d": "Maxluqotlaridan xohlaganini Oʻz adolati bilan xor qiluvchi Zotdir."
+  },
+  "26": {
+    "m": "Hamma narsani eshituvchi",
+    "d": "Barcha ovozlarni va duolarni eshituvchi Zotdir."
+  },
+  "27": {
+    "m": "Hamma narsani koʻruvchi",
+    "d": "Qanchalik mayda va yashirin boʻlmasin, hamma narsani koʻruvchi Zotdir."
+  },
+  "28": {
+    "m": "Hukm qiluvchi",
+    "d": "Bandalari oʻrtasida adolat va haq bilan hukm qiluvchi Zotdir."
+  },
+  "29": {
+    "m": "Odil",
+    "d": "Hukmida odil, zulm va nohaqlikdan pok Zotdir."
+  },
+  "30": {
+    "m": "Lutf sohibi",
+    "d": "Ishlarning eng nozik jihatlarini biluvchi, bandalariga yaxshilikni muloyimlik bilan yetkazuvchi Zotdir."
+  },
+  "31": {
+    "m": "Hamma narsadan xabardor",
+    "d": "Ishlarning ichki va yashirin tomonlarini biluvchi Zotdir."
+  },
+  "32": {
+    "m": "Halim",
+    "d": "Oʻziga osiy boʻlganni jazolashga shoshilmaydigan Zotdir."
+  },
+  "33": {
+    "m": "Ulugʻ",
+    "d": "Shaʼni yuksak, sifatlarining ulugʻligini qamrab va idrok etib boʻlmaydigan Zotdir."
+  },
+  "34": {
+    "m": "Magʻfiratli",
+    "d": "Gunohlarni kechiruvchi va ayblarni yashiruvchi Zotdir."
+  },
+  "35": {
+    "m": "Shukrning mukofotini beruvchi",
+    "d": "Oz amalga koʻp ajr bilan mukofot beruvchi Zotdir."
+  },
+  "36": {
+    "m": "Oliy",
+    "d": "Zoti va sifatlari bilan maxluqotlaridan oliy Zotdir."
+  },
+  "37": {
+    "m": "Buyuk",
+    "d": "Osmonlaru yerda kibriyo Unga xos boʻlgan Zotdir."
+  },
+  "38": {
+    "m": "Muhofaza qiluvchi",
+    "d": "Osmonlarni, yerni va ulardagi narsalarni muhofaza qiluvchi Zotdir."
+  },
+  "39": {
+    "m": "Oziq beruvchi",
+    "d": "Har bir maxluqqa yemagi va ozuqasini yetkazuvchi Zotdir."
+  },
+  "40": {
+    "m": "Kifoya qiluvchi, hisob oluvchi",
+    "d": "Bandalariga kifoya qiluvchi va ularni amallari uchun hisob-kitob qiluvchi Zotdir."
+  },
+  "41": {
+    "m": "Jalol sohibi",
+    "d": "Zoti va sifatlarida ulugʻ boʻlgan Zotdir."
+  },
+  "42": {
+    "m": "Karamli, saxiy",
+    "d": "Yaxshiligi koʻp, saxiy, ato etishi tugamaydigan Zotdir."
+  },
+  "43": {
+    "m": "Kuzatib turuvchi",
+    "d": "Hech narsadan gʻofil boʻlmaydigan, Undan hech narsa yashirin qolmaydigan Zotdir."
+  },
+  "44": {
+    "m": "Duolarni ijobat qiluvchi",
+    "d": "Duo qiluvchi duo qilganida uning duosini ijobat qiluvchi Zotdir."
+  },
+  "45": {
+    "m": "Rahmati va fazli keng",
+    "d": "Rizqi barcha maxluqotlariga yetgan, rahmati hamma narsani qamrab olgan Zotdir."
+  },
+  "46": {
+    "m": "Hikmat sohibi",
+    "d": "Har bir narsani yetuk hikmat bilan oʻz oʻrniga qoʻyuvchi Zotdir."
+  },
+  "47": {
+    "m": "Sevuvchi",
+    "d": "Solih bandalarini sevuvchi, neʼmatlari bilan ularga muhabbat koʻrsatuvchi Zotdir."
+  },
+  "48": {
+    "m": "Ulugʻvor, sharafli",
+    "d": "Ulugʻvorlik, sharaf va azamat sohibidir."
+  },
+  "49": {
+    "m": "Qayta tiriltiruvchi",
+    "d": "Qiyomat kuni maxluqotlarni hisob-kitob uchun qayta tiriltiruvchi Zotdir."
+  },
+  "50": {
+    "m": "Hamma narsaga guvoh",
+    "d": "Undan hech narsa gʻoyib boʻlmaydigan, hamma narsadan voqif Zotdir."
+  },
+  "51": {
+    "m": "Haq",
+    "d": "Haqiqatan mavjud, sobit va hech qachon zavol topmaydigan Zotdir."
+  },
+  "52": {
+    "m": "Vakil",
+    "d": "Bandalarining rizqi va ishlarining tadbirini Oʻz zimmasiga olgan, ularga kifoya qiluvchi Zotdir."
+  },
+  "53": {
+    "m": "Kuchli",
+    "d": "Yengilmaydigan va tugamaydigan quvvat sohibidir."
+  },
+  "54": {
+    "m": "Mustahkam quvvat sohibi",
+    "d": "Quvvati va qudrati nihoyatda kuchli, Unga zaiflik yetmaydigan Zotdir."
+  },
+  "55": {
+    "m": "Doʻst, homiy",
+    "d": "Yordam beruvchi va maxluqotlarining ishlarini Oʻz zimmasiga oluvchi Zotdir."
+  },
+  "56": {
+    "m": "Hamdga loyiq",
+    "d": "Har qanday holatda maqtalgan, hamdu sanoga loyiq Zotdir."
+  },
+  "57": {
+    "m": "Hisobga oluvchi",
+    "d": "Ilmi bilan hamma narsani hisobga olgan, Undan hech narsa chetda qolmaydigan Zotdir."
+  },
+  "58": {
+    "m": "Ilk bor yaratuvchi",
+    "d": "Maxluqotlarni avvalgi namunasiz, ilk bor paydo qilgan Zotdir."
+  },
+  "59": {
+    "m": "Qayta yaratuvchi",
+    "d": "Qiyomat kuni maxluqotlarni oʻlimdan keyin qaytadan tiriltiruvchi Zotdir."
+  },
+  "60": {
+    "m": "Hayot beruvchi",
+    "d": "Oʻliklarni tiriltiruvchi, ularni yoʻqlikdan borliqqa chiqaruvchi Zotdir."
+  },
+  "61": {
+    "m": "Oʻldiruvchi",
+    "d": "Tiriklarni oʻldiruvchi va ularning ruhlarini qabz qiluvchi Zotdir."
+  },
+  "62": {
+    "m": "Abadiy tirik",
+    "d": "Hayoti doimiy, hech qachon oʻlmaydigan Zotdir."
+  },
+  "63": {
+    "m": "Oʻzi qoim, hammani tutib turuvchi",
+    "d": "Oʻz zoti bilan qoim, boshqalarni qoim qiluvchi, hech kimga muhtoj boʻlmagan Zotdir."
+  },
+  "64": {
+    "m": "Hech narsaga muhtoj boʻlmagan",
+    "d": "Hech narsaga muhtoj boʻlmaydigan behojat Zotdir."
+  },
+  "65": {
+    "m": "Shon-sharafli, karami keng",
+    "d": "Ulugʻvorlik, karam va keng ato sohibidir."
+  },
+  "66": {
+    "m": "Yagona",
+    "d": "Zoti, sifatlari va ishlarida yagona, sherigi yoʻq Zotdir."
+  },
+  "67": {
+    "m": "Bir",
+    "d": "Tugʻmagan va tugʻilmagan, Unga hech kim teng boʻlmagan yolgʻiz Zotdir."
+  },
+  "68": {
+    "m": "Hamma muhtoj boʻlgan Zot",
+    "d": "Hojatlarda Unga yuzlaniladigan va Undan panoh soʻraladigan Zotdir."
+  },
+  "69": {
+    "m": "Qodir",
+    "d": "Hamma narsaga qodir, Uni hech narsa ojiz qoldira olmaydigan Zotdir."
+  },
+  "70": {
+    "m": "Qudrati mukammal",
+    "d": "Qudrati mukammal, Unga hech narsa qiyinlik qilmaydigan Zotdir."
+  },
+  "71": {
+    "m": "Oldinga suruvchi",
+    "d": "Oʻz hikmati bilan xohlagan narsasini oldinga suruvchi Zotdir."
+  },
+  "72": {
+    "m": "Ortga suruvchi",
+    "d": "Oʻz hikmati bilan xohlagan narsasini ortga suruvchi Zotdir."
+  },
+  "73": {
+    "m": "Avval",
+    "d": "Undan oldin hech narsa boʻlmagan, hamma narsadan avval boʻlgan Zotdir."
+  },
+  "74": {
+    "m": "Oxir",
+    "d": "Undan keyin hech narsa boʻlmaydigan, hamma narsa foniy boʻlgach ham boqiy qoluvchi Zotdir."
+  },
+  "75": {
+    "m": "Zohir",
+    "d": "Hamma narsadan ustun, Undan ustun hech narsa boʻlmagan gʻolib Zotdir."
+  },
+  "76": {
+    "m": "Botin",
+    "d": "Maxluqotlarning koʻzlaridan pinhon, sirlarni biluvchi Zotdir."
+  },
+  "77": {
+    "m": "Boshqaruvchi",
+    "d": "Maxluqotlarining ishlariga molik va ularni tasarruf qiluvchi Zotdir."
+  },
+  "78": {
+    "m": "Oliy va yuksak",
+    "d": "Maxluqotlarning sifatlaridan oliy Zotdir."
+  },
+  "79": {
+    "m": "Yaxshilik qiluvchi",
+    "d": "Bandalariga shafqatli, ezguligi va ehsoni bilan ularga yaxshilik qiluvchi Zotdir."
+  },
+  "80": {
+    "m": "Tavbalarni qabul qiluvchi",
+    "d": "Bandalarining tavbasini qabul qiluvchi va ularni afv etuvchi Zotdir."
+  },
+  "81": {
+    "m": "Intiqom oluvchi",
+    "d": "Dushmanlaridan va Oʻziga osiy boʻlganlardan adolat bilan intiqom oluvchi Zotdir."
+  },
+  "82": {
+    "m": "Afv etuvchi",
+    "d": "Yomonliklarni oʻchiruvchi va gunohlardan oʻtuvchi Zotdir."
+  },
+  "83": {
+    "m": "Shafqatli",
+    "d": "Bandalariga nisbatan shafqat va nozik rahmat sohibidir."
+  },
+  "84": {
+    "m": "Mulkning egasi",
+    "d": "Oʻz mulkida xohlaganicha tasarruf qiluvchi, mulkni xohlaganiga berib, xohlaganidan tortib oluvchi Zotdir."
+  },
+  "85": {
+    "m": "Ulugʻlik va ikrom sohibi",
+    "d": "Azamat, kibriyo, ikrom va inʼom sohibidir."
+  },
+  "86": {
+    "m": "Adolat qiluvchi",
+    "d": "Hukmida odil, hech kimga zulm qilmaydigan Zotdir."
+  },
+  "87": {
+    "m": "Jamlovchi",
+    "d": "Maxluqotlarni Hisob kuni uchun jamlovchi Zotdir."
+  },
+  "88": {
+    "m": "Behojat, boy",
+    "d": "Barcha maxluqotlaridan behojat, barcha maxluqotlari esa Unga muhtoj boʻlgan Zotdir."
+  },
+  "89": {
+    "m": "Boy qiluvchi",
+    "d": "Bandalaridan xohlaganini boy qiluvchi Zotdir."
+  },
+  "90": {
+    "m": "Man qiluvchi",
+    "d": "Oʻz hikmati bilan xohlaganidan man qiluvchi va xohlaganiga beruvchi Zotdir."
+  },
+  "91": {
+    "m": "Zarar yetkazuvchi",
+    "d": "Oʻz adolati va hikmati bilan xohlaganiga zarar yetkazuvchi Zotdir."
+  },
+  "92": {
+    "m": "Foyda beruvchi",
+    "d": "Oʻz fazli bilan maxluqotlaridan xohlaganiga foyda beruvchi Zotdir."
+  },
+  "93": {
+    "m": "Nur",
+    "d": "Osmonlaru yerni Oʻz nuri bilan munavvar qilgan, bandalarini Oʻz hidoyati bilan toʻgʻri yoʻlga boshlagan Zotdir."
+  },
+  "94": {
+    "m": "Hidoyat qiluvchi",
+    "d": "Bandalarini haqqa va toʻgʻri yoʻlga hidoyat qiluvchi Zotdir."
+  },
+  "95": {
+    "m": "Misli yoʻq yaratuvchi",
+    "d": "Maxluqotlarni avval oʻxshashi boʻlmagan holda yaratgan Zotdir."
+  },
+  "96": {
+    "m": "Boqiy",
+    "d": "Doimiy, foniy boʻlmaydigan va zavol topmaydigan Zotdir."
+  },
+  "97": {
+    "m": "Voris",
+    "d": "Maxluqotlar foniy boʻlgach boqiy qoluvchi, yerga va uning ustidagilarga voris boʻluvchi Zotdir."
+  },
+  "98": {
+    "m": "Toʻgʻri yoʻlga boshlovchi",
+    "d": "Maxluqotlarni toʻgʻri yoʻlga yoʻllovchi va ularni yetuk hikmat bilan hidoyat qiluvchi Zotdir."
+  },
+  "99": {
+    "m": "Oʻta sabrli",
+    "d": "Osiylarni jazolashga shoshilmaydigan Zotdir."
+  }
+}

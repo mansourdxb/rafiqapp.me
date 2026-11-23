@@ -1,0 +1,398 @@
+{
+  "1": {
+    "m": "Mwingi wa Rehema",
+    "d": "Ambaye rehema Yake imekienea kila kitu, naye ni Mwenye rehema pana inayowaenea viumbe vyote."
+  },
+  "2": {
+    "m": "Mwenye Kurehemu",
+    "d": "Ambaye huwarehemu waja Wake waumini kwa rehema maalumu huko Akhera."
+  },
+  "3": {
+    "m": "Mfalme",
+    "d": "Mmiliki wa kila kitu, Mwenye kuendesha ufalme Wake apendavyo bila ya mpinzani."
+  },
+  "4": {
+    "m": "Mtakatifu",
+    "d": "Aliyetakasika na kila upungufu na aibu, Aliye safi na kila lisilostahiki utukufu Wake."
+  },
+  "5": {
+    "m": "Mwenye Salama",
+    "d": "Aliyesalimika na kila aibu na upungufu, na Kwake hutoka salama inayowashukia viumbe Vyake."
+  },
+  "6": {
+    "m": "Mwenye Kutoa Amani",
+    "d": "Ambaye amewapa viumbe Vyake amani kwamba hatawadhulumu, na amewatimizia waja Wake ahadi Yake kwa ukweli."
+  },
+  "7": {
+    "m": "Mwenye Kudhibiti Kila Kitu",
+    "d": "Mwenye kuchunga kila kitu, Mhifadhi Mwenye mamlaka juu ya viumbe Vyake."
+  },
+  "8": {
+    "m": "Mwenye Nguvu Asiyeshindwa",
+    "d": "Mshindi asiyeshindwa, Mwenye nguvu asiyetenzwa nguvu."
+  },
+  "9": {
+    "m": "Jabari",
+    "d": "Ambaye humuunga aliyevunjika na humtajirisha fukara, Mkuu ambaye kila kitu kimenyenyekea mbele ya ukuu Wake."
+  },
+  "10": {
+    "m": "Mwenye Ukubwa",
+    "d": "Aliyetukuka juu ya sifa za viumbe, Mwenye ukubwa na utukufu."
+  },
+  "11": {
+    "m": "Muumba",
+    "d": "Ambaye amevileta vitu vyote kutoka katika kutokuwepo."
+  },
+  "12": {
+    "m": "Mtengenezaji wa Viumbe",
+    "d": "Ambaye ameviumba viumbe vikiwa havina kasoro wala kupishana."
+  },
+  "13": {
+    "m": "Mtia Sura",
+    "d": "Ambaye amevitia sura viumbe vyote, akavipanga, na akakipa kila kitu sura yake."
+  },
+  "14": {
+    "m": "Mwingi wa Kusamehe",
+    "d": "Mwingi wa kusamehe na kusitiri madhambi ya waja Wake mara baada ya mara."
+  },
+  "15": {
+    "m": "Mwenye Kutenza Nguvu",
+    "d": "Ambaye amevitenza nguvu viumbe vyote, na shingo zote zimemnyenyekea."
+  },
+  "16": {
+    "m": "Mpaji Mkuu",
+    "d": "Mwingi wa kutoa na kutunuku bila ya malipo wala kutaka chochote."
+  },
+  "17": {
+    "m": "Mwenye Kuruzuku",
+    "d": "Ambaye huviruzuku viumbe vyote; ameumba riziki na akazifikisha kwa viumbe Vyake."
+  },
+  "18": {
+    "m": "Mfunguzi",
+    "d": "Ambaye huwafungulia waja Wake milango ya rehema na riziki, na huhukumu baina yao kwa uadilifu."
+  },
+  "19": {
+    "m": "Mjuzi wa Kila Kitu",
+    "d": "Ambaye elimu Yake imekizunguka kila kitu, cha dhahiri na cha siri."
+  },
+  "20": {
+    "m": "Mwenye Kubana",
+    "d": "Ambaye huzibana riziki na huzichukua roho kwa hekima Yake."
+  },
+  "21": {
+    "m": "Mwenye Kukunjua",
+    "d": "Ambaye huwakunjulia waja Wake riziki kwa ukarimu Wake na utoaji Wake."
+  },
+  "22": {
+    "m": "Mwenye Kushusha",
+    "d": "Ambaye huwashusha majabari na wenye kiburi."
+  },
+  "23": {
+    "m": "Mwenye Kunyanyua",
+    "d": "Ambaye huwanyanyua waumini kwa utiifu na heshima."
+  },
+  "24": {
+    "m": "Mwenye Kutukuza",
+    "d": "Ambaye humpa utukufu amtakaye katika waja Wake."
+  },
+  "25": {
+    "m": "Mwenye Kudhalilisha",
+    "d": "Ambaye humdhalilisha amtakaye katika viumbe Vyake kwa uadilifu Wake."
+  },
+  "26": {
+    "m": "Mwenye Kusikia Yote",
+    "d": "Ambaye husikia sauti zote na dua zote."
+  },
+  "27": {
+    "m": "Mwenye Kuona Yote",
+    "d": "Ambaye hukiona kila kitu, hata kikiwa kidogo mno na kimefichika."
+  },
+  "28": {
+    "m": "Hakimu",
+    "d": "Ambaye huhukumu baina ya waja Wake kwa uadilifu na haki."
+  },
+  "29": {
+    "m": "Mwadilifu",
+    "d": "Mwadilifu katika hukumu Yake, Aliyetakasika na dhuluma na uonevu."
+  },
+  "30": {
+    "m": "Mpole, Mjuzi wa Yaliyofichika",
+    "d": "Ambaye anajua mambo madogo madogo yaliyofichika, na huwafikishia waja Wake kheri kwa upole."
+  },
+  "31": {
+    "m": "Mwenye Habari Zote",
+    "d": "Ambaye anajua undani wa mambo na yaliyofichika ndani yake."
+  },
+  "32": {
+    "m": "Mstahamilivu",
+    "d": "Ambaye hafanyi haraka kumuadhibu anayemuasi."
+  },
+  "33": {
+    "m": "Mkuu",
+    "d": "Ambaye shani Yake imetukuka, na sifa Zake ni kuu mno kuweza kuzungukwa au kufikiwa kwa ufahamu."
+  },
+  "34": {
+    "m": "Msamehevu",
+    "d": "Ambaye husamehe madhambi na husitiri aibu."
+  },
+  "35": {
+    "m": "Mwenye Shukrani",
+    "d": "Ambaye hulipa malipo mengi kwa amali chache."
+  },
+  "36": {
+    "m": "Aliye Juu",
+    "d": "Aliyetukuka juu ya viumbe Vyake kwa dhati Yake na sifa Zake."
+  },
+  "37": {
+    "m": "Mkubwa",
+    "d": "Ambaye ukubwa ni Wake mbinguni na ardhini."
+  },
+  "38": {
+    "m": "Mhifadhi",
+    "d": "Ambaye huzihifadhi mbingu na ardhi na vilivyomo ndani yake."
+  },
+  "39": {
+    "m": "Mwenye Kulisha",
+    "d": "Ambaye amemfikishia kila kiumbe chakula chake na lishe yake."
+  },
+  "40": {
+    "m": "Mwenye Kutosheleza, Mwenye Kuhesabu",
+    "d": "Mwenye kuwatosheleza waja Wake, Mwenye kuwahesabu kwa matendo yao."
+  },
+  "41": {
+    "m": "Mtukufu",
+    "d": "Mkuu katika dhati Yake na sifa Zake."
+  },
+  "42": {
+    "m": "Mkarimu",
+    "d": "Mwingi wa kheri, Mpaji Mkarimu ambaye utoaji Wake hauishi."
+  },
+  "43": {
+    "m": "Mwangalizi",
+    "d": "Ambaye haghafiliki na chochote, wala hakifichikani Kwake chochote."
+  },
+  "44": {
+    "m": "Mwenye Kuitikia",
+    "d": "Ambaye huitikia maombi ya mwenye kuomba anapomuomba."
+  },
+  "45": {
+    "m": "Mwenye Wasaa",
+    "d": "Ambaye riziki Yake imewaenea viumbe Vyake vyote, na rehema Yake imekienea kila kitu."
+  },
+  "46": {
+    "m": "Mwenye Hekima",
+    "d": "Ambaye huviweka vitu mahali pake kwa hekima iliyo kamili."
+  },
+  "47": {
+    "m": "Mwenye Mapenzi",
+    "d": "Mwenye kuwapenda waja Wake wema, Mwenye kuwaonyesha mapenzi kwa neema Zake."
+  },
+  "48": {
+    "m": "Mwenye Utukufu Mkuu",
+    "d": "Mwenye utukufu, heshima na ukuu."
+  },
+  "49": {
+    "m": "Mfufuaji",
+    "d": "Ambaye atawafufua viumbe Siku ya Kiyama kwa ajili ya hesabu."
+  },
+  "50": {
+    "m": "Shahidi",
+    "d": "Ambaye hakifichikani Kwake chochote, Mwenye kukiona kila kitu."
+  },
+  "51": {
+    "m": "Wa Haki",
+    "d": "Aliyepo kwa hakika, Mwenye kuthibiti asiyeondoka."
+  },
+  "52": {
+    "m": "Mtegemewa",
+    "d": "Mwenye kutosheleza, Ambaye amejidhaminia riziki za waja Wake na uendeshaji wa mambo yao."
+  },
+  "53": {
+    "m": "Mwenye Nguvu",
+    "d": "Mwenye nguvu zisizoshindwa wala zisizokwisha."
+  },
+  "54": {
+    "m": "Madhubuti",
+    "d": "Mwenye nguvu na uwezo mkubwa mno, hapatwi na udhaifu."
+  },
+  "55": {
+    "m": "Mlinzi Msaidizi",
+    "d": "Mwenye kunusuru na Mwenye kusimamia mambo ya viumbe Vyake."
+  },
+  "56": {
+    "m": "Mwenye Kusifiwa",
+    "d": "Mwenye kuhimidiwa katika kila hali, Mwenye kustahiki himidi na sifa njema."
+  },
+  "57": {
+    "m": "Mwenye Kudhibiti Idadi",
+    "d": "Ambaye amekidhibiti kila kitu kwa hesabu kwa elimu Yake, basi hakimpiti chochote."
+  },
+  "58": {
+    "m": "Mwanzishaji",
+    "d": "Ambaye ameanzisha viumbe tangu mwanzo bila ya mfano uliotangulia."
+  },
+  "59": {
+    "m": "Mrejeshaji",
+    "d": "Ambaye atavirejesha viumbe baada ya mauti Siku ya Kiyama."
+  },
+  "60": {
+    "m": "Mwenye Kuhuisha",
+    "d": "Ambaye huwahuisha wafu na huwatoa kutoka katika kutokuwepo hadi kuwepo."
+  },
+  "61": {
+    "m": "Mwenye Kufisha",
+    "d": "Ambaye huwafisha walio hai na huzichukua roho zao."
+  },
+  "62": {
+    "m": "Aliye Hai",
+    "d": "Mwenye uhai wa kudumu, Ambaye hafi kamwe."
+  },
+  "63": {
+    "m": "Msimamizi wa Kila Kitu",
+    "d": "Mwenye kusimama kwa dhati Yake, Mwenye kuwasimamia wengine, Ambaye hamhitaji yeyote."
+  },
+  "64": {
+    "m": "Mwenye Kila Kitu",
+    "d": "Mkwasi ambaye hahitaji chochote."
+  },
+  "65": {
+    "m": "Mtukufu Mwenye Ukarimu",
+    "d": "Mwenye utukufu, ukarimu na utoaji mpana."
+  },
+  "66": {
+    "m": "Mmoja",
+    "d": "Aliye wa pekee katika dhati Yake, sifa Zake na matendo Yake; hana mshirika."
+  },
+  "67": {
+    "m": "Wa Pekee",
+    "d": "Wa Pekee ambaye hakuzaa wala hakuzaliwa, wala hana anayefanana Naye hata mmoja."
+  },
+  "68": {
+    "m": "Mwenye Kukusudiwa kwa Haja",
+    "d": "Mwenye kukusudiwa katika haja zote, Ambaye hukimbiliwa."
+  },
+  "69": {
+    "m": "Muweza",
+    "d": "Ambaye ni Muweza wa kila kitu, hakuna kinachomshinda."
+  },
+  "70": {
+    "m": "Mwenye Uwezo Kamili",
+    "d": "Mwenye uwezo uliokamilika, ambaye hakuna kisichowezekana Kwake."
+  },
+  "71": {
+    "m": "Mwenye Kutanguliza",
+    "d": "Ambaye hukitanguliza akitakacho kwa hekima Yake."
+  },
+  "72": {
+    "m": "Mwenye Kuakhirisha",
+    "d": "Ambaye hukiakhirisha akitakacho kwa hekima Yake."
+  },
+  "73": {
+    "m": "Wa Mwanzo",
+    "d": "Ambaye hakuna kitu kabla Yake, Aliyekitangulia kila kitu."
+  },
+  "74": {
+    "m": "Wa Mwisho",
+    "d": "Ambaye hakuna kitu baada Yake, Mwenye kubaki baada ya kutoweka kila kitu."
+  },
+  "75": {
+    "m": "Aliye Dhahiri",
+    "d": "Aliye juu ya kila kitu, Mshindi ambaye hakuna kitu juu Yake."
+  },
+  "76": {
+    "m": "Aliyefichika",
+    "d": "Ambaye amefichika na macho ya viumbe, Mjuzi wa siri zote."
+  },
+  "77": {
+    "m": "Mtawala",
+    "d": "Mmiliki Mwenye kuendesha mambo ya viumbe Vyake."
+  },
+  "78": {
+    "m": "Aliyetukuka",
+    "d": "Aliyetukuka juu ya sifa za viumbe."
+  },
+  "79": {
+    "m": "Mwema",
+    "d": "Mwenye huruma kwa waja Wake, Mwenye kuwafanyia wema kwa wema Wake na hisani Yake."
+  },
+  "80": {
+    "m": "Mwenye Kupokea Toba",
+    "d": "Ambaye hupokea toba ya waja Wake na huwasamehe."
+  },
+  "81": {
+    "m": "Mwenye Kulipiza",
+    "d": "Ambaye huwalipiza maadui Wake na wanaomuasi kwa uadilifu."
+  },
+  "82": {
+    "m": "Mwenye Kusamehe",
+    "d": "Ambaye hufuta maovu na huyasamehe maasi."
+  },
+  "83": {
+    "m": "Mwenye Huruma",
+    "d": "Mwenye huruma na rehema ya upole kwa waja Wake."
+  },
+  "84": {
+    "m": "Mmiliki wa Ufalme",
+    "d": "Mwenye kuendesha ufalme Wake apendavyo; humpa ufalme amtakaye na humwondolea amtakaye."
+  },
+  "85": {
+    "m": "Mwenye Utukufu na Ukarimu",
+    "d": "Mwenye ukuu na ukubwa, Mwenye kukirimu na kuneemesha."
+  },
+  "86": {
+    "m": "Mwenye Kutenda Uadilifu",
+    "d": "Mwadilifu katika hukumu Yake, Ambaye hamdhulumu yeyote."
+  },
+  "87": {
+    "m": "Mkusanyaji",
+    "d": "Ambaye atawakusanya viumbe kwa ajili ya Siku ya Hesabu."
+  },
+  "88": {
+    "m": "Mkwasi",
+    "d": "Asiyewahitaji viumbe Vyake wote, na viumbe Vyake wote wanamhitaji Yeye."
+  },
+  "89": {
+    "m": "Mwenye Kutajirisha",
+    "d": "Ambaye humtajirisha amtakaye katika waja Wake."
+  },
+  "90": {
+    "m": "Mwenye Kuzuia",
+    "d": "Ambaye humzuilia amtakaye kwa hekima Yake na humpa amtakaye."
+  },
+  "91": {
+    "m": "Mwenye Kudhuru",
+    "d": "Ambaye humfikishia madhara amtakaye kwa uadilifu Wake na hekima Yake."
+  },
+  "92": {
+    "m": "Mwenye Kunufaisha",
+    "d": "Ambaye humnufaisha amtakaye katika viumbe Vyake kwa fadhila Zake."
+  },
+  "93": {
+    "m": "Nuru",
+    "d": "Ambaye ameziangaza mbingu na ardhi kwa nuru Yake, na amewaongoza waja Wake kwa uongofu Wake."
+  },
+  "94": {
+    "m": "Mwongozaji",
+    "d": "Ambaye huwaongoza waja Wake kwenye haki na njia iliyonyooka."
+  },
+  "95": {
+    "m": "Mwanzilishi Asiye na Mfano",
+    "d": "Ambaye amebuni viumbe bila ya mfano uliotangulia."
+  },
+  "96": {
+    "m": "Mwenye Kubaki",
+    "d": "Wa kudumu ambaye hatoweki wala haondoki."
+  },
+  "97": {
+    "m": "Mrithi",
+    "d": "Mwenye kubaki baada ya kutoweka viumbe, Ambaye atairithi ardhi na walio juu yake."
+  },
+  "98": {
+    "m": "Mwenye Kuongoza kwa Hekima",
+    "d": "Ambaye huwaelekeza viumbe na kuwaongoza kwa hekima iliyo kamili."
+  },
+  "99": {
+    "m": "Mwenye Subira",
+    "d": "Ambaye hafanyi haraka kuwaadhibu waasi."
+  }
+}
