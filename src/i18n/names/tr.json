@@ -1,0 +1,398 @@
+{
+  "1": {
+    "m": "Çok merhamet eden",
+    "d": "Rahmeti her şeyi kuşatan, bütün yaratılmışları kapsayan geniş rahmet sahibidir."
+  },
+  "2": {
+    "m": "Çok esirgeyen",
+    "d": "Ahirette mümin kullarına özel bir rahmetle merhamet edendir."
+  },
+  "3": {
+    "m": "Mutlak hükümdar",
+    "d": "Her şeyin sahibi olan, mülkünde dilediği gibi, hiçbir rakibi olmaksızın tasarruf edendir."
+  },
+  "4": {
+    "m": "Her eksiklikten münezzeh",
+    "d": "Her türlü eksiklik ve kusurdan münezzeh, celâline yakışmayan her şeyden pak olandır."
+  },
+  "5": {
+    "m": "Esenlik veren",
+    "d": "Her türlü kusur ve eksiklikten sâlim olan, yarattıklarına esenlik kendisinden inendir."
+  },
+  "6": {
+    "m": "Güven veren",
+    "d": "Yarattıklarını zulmünden emin kılan, kullarına verdiği sözü doğru çıkarandır."
+  },
+  "7": {
+    "m": "Gözetip koruyan",
+    "d": "Her şeyi gözeten, yarattıklarını koruyan ve onlara hâkim olandır."
+  },
+  "8": {
+    "m": "Mutlak galip",
+    "d": "Asla yenilmeyen galip, hiç kimsenin boyun eğdiremediği güçlüdür."
+  },
+  "9": {
+    "m": "Dilediğini mutlaka yapan",
+    "d": "Kırığı onaran, fakiri zengin eden, azameti karşısında her şeyin boyun eğdiği yüce zattır."
+  },
+  "10": {
+    "m": "Büyüklükte eşsiz",
+    "d": "Yaratılmışların sıfatlarından yüce olan, büyüklük ve azamet sahibidir."
+  },
+  "11": {
+    "m": "Yaratan",
+    "d": "Bütün varlıkları yoktan var edendir."
+  },
+  "12": {
+    "m": "Kusursuz yaratan",
+    "d": "Yaratılmışları uyumsuzluk ve çelişkiden uzak olarak var edendir."
+  },
+  "13": {
+    "m": "Şekil veren",
+    "d": "Bütün varlıklara şekil veren, onları düzenleyen ve her şeye kendi suretini verendir."
+  },
+  "14": {
+    "m": "Çok bağışlayan",
+    "d": "Kullarının günahlarını tekrar tekrar bağışlayan ve örtendir."
+  },
+  "15": {
+    "m": "Her şeye galip gelen",
+    "d": "Bütün yaratılmışları hükmü altına alan, herkesin kendisine boyun eğdiği zattır."
+  },
+  "16": {
+    "m": "Karşılıksız veren",
+    "d": "Hiçbir karşılık ve çıkar gözetmeden bolca veren ve bağışlayandır."
+  },
+  "17": {
+    "m": "Rızık veren",
+    "d": "Bütün yaratılmışları rızıklandıran, rızıkları yaratıp yarattıklarına ulaştırandır."
+  },
+  "18": {
+    "m": "Kapıları açan",
+    "d": "Kullarına rahmet ve rızık kapılarını açan, aralarında adaletle hükmedendir."
+  },
+  "19": {
+    "m": "Her şeyi bilen",
+    "d": "İlmi, açık ve gizli her şeyi kuşatandır."
+  },
+  "20": {
+    "m": "Daraltan",
+    "d": "Hikmetiyle rızıkları daraltan ve ruhları kabzedendir."
+  },
+  "21": {
+    "m": "Genişleten",
+    "d": "Cömertliği ve keremiyle kullarına rızkı bolca verendir."
+  },
+  "22": {
+    "m": "Alçaltan",
+    "d": "Zorbaları ve kibirlenenleri alçaltandır."
+  },
+  "23": {
+    "m": "Yükselten",
+    "d": "Müminleri itaat ve izzetle yükseltendir."
+  },
+  "24": {
+    "m": "İzzet veren",
+    "d": "Kullarından dilediğine izzet verendir."
+  },
+  "25": {
+    "m": "Zelil kılan",
+    "d": "Yarattıklarından dilediğini adaletiyle zelil kılandır."
+  },
+  "26": {
+    "m": "Her şeyi işiten",
+    "d": "Bütün sesleri ve duaları işitendir."
+  },
+  "27": {
+    "m": "Her şeyi gören",
+    "d": "Ne kadar ince ve gizli olursa olsun her şeyi görendir."
+  },
+  "28": {
+    "m": "Hüküm veren",
+    "d": "Kulları arasında adalet ve hak ile hükmedendir."
+  },
+  "29": {
+    "m": "Mutlak adil",
+    "d": "Hükmünde adil olan, zulüm ve haksızlıktan münezzeh olandır."
+  },
+  "30": {
+    "m": "Lütuf sahibi",
+    "d": "İşlerin en ince yönlerini bilen, kullarına iyiliği incelikle ulaştırandır."
+  },
+  "31": {
+    "m": "Her şeyden haberdar",
+    "d": "İşlerin iç yüzünü ve gizli yönlerini bilendir."
+  },
+  "32": {
+    "m": "Hilim sahibi",
+    "d": "Kendisine isyan edeni cezalandırmakta acele etmeyendir."
+  },
+  "33": {
+    "m": "Azamet sahibi",
+    "d": "Şanı yüce olan, sıfatlarının büyüklüğü kuşatılıp kavranamayandır."
+  },
+  "34": {
+    "m": "Bağışlaması bol",
+    "d": "Günahları bağışlayan ve kusurları örtendir."
+  },
+  "35": {
+    "m": "Şükrün karşılığını veren",
+    "d": "Az amele çok sevapla karşılık verendir."
+  },
+  "36": {
+    "m": "Yüceler yücesi",
+    "d": "Zâtı ve sıfatlarıyla yarattıklarından yüce olandır."
+  },
+  "37": {
+    "m": "Pek büyük",
+    "d": "Göklerde ve yerde büyüklük kendisine ait olandır."
+  },
+  "38": {
+    "m": "Koruyan",
+    "d": "Gökleri, yeri ve onlarda bulunanları koruyandır."
+  },
+  "39": {
+    "m": "Azık veren",
+    "d": "Her yaratılmışa azığını ve gıdasını ulaştırandır."
+  },
+  "40": {
+    "m": "Kâfi gelen, hesaba çeken",
+    "d": "Kullarına yeten ve onları amellerinden hesaba çekendir."
+  },
+  "41": {
+    "m": "Celâl sahibi",
+    "d": "Zâtında ve sıfatlarında yüce olandır."
+  },
+  "42": {
+    "m": "Çok cömert",
+    "d": "Hayrı bol, cömert, ihsanı tükenmeyen vericidir."
+  },
+  "43": {
+    "m": "Her an gözeten",
+    "d": "Hiçbir şeyden gafil olmayan, hiçbir şey kendisinden gizli kalmayandır."
+  },
+  "44": {
+    "m": "Duaları kabul eden",
+    "d": "Kendisine dua edenin duasına icabet edendir."
+  },
+  "45": {
+    "m": "Rahmeti ve lütfu geniş",
+    "d": "Rızkı bütün yarattıklarına yeten, rahmeti her şeyi kuşatandır."
+  },
+  "46": {
+    "m": "Hikmet sahibi",
+    "d": "Her şeyi tam bir hikmetle yerli yerine koyandır."
+  },
+  "47": {
+    "m": "Çok seven",
+    "d": "Salih kullarını seven, nimetleriyle onlara sevgisini gösterendir."
+  },
+  "48": {
+    "m": "Şanı yüce",
+    "d": "Şan, şeref ve azamet sahibidir."
+  },
+  "49": {
+    "m": "Dirilten",
+    "d": "Kıyamet günü yaratılmışları hesap için diriltendir."
+  },
+  "50": {
+    "m": "Her şeye şahit",
+    "d": "Hiçbir şey kendisinden gizli kalmayan, her şeye vâkıf olandır."
+  },
+  "51": {
+    "m": "Hak",
+    "d": "Varlığı gerçek olan, sabit olup asla yok olmayandır."
+  },
+  "52": {
+    "m": "Vekil",
+    "d": "Kullarının rızıklarını ve işlerinin idaresini üstlenen, onlara yetendir."
+  },
+  "53": {
+    "m": "Pek güçlü",
+    "d": "Yenilmeyen ve tükenmeyen kuvvet sahibidir."
+  },
+  "54": {
+    "m": "Çok sağlam",
+    "d": "Kuvveti ve kudreti pek çetin olan, kendisine zayıflık ilişmeyendir."
+  },
+  "55": {
+    "m": "Dost ve yardımcı",
+    "d": "Yardım eden ve yarattıklarının işlerini üstlenendir."
+  },
+  "56": {
+    "m": "Övgüye lâyık",
+    "d": "Her hâlde övülen, hamde ve senâya lâyık olandır."
+  },
+  "57": {
+    "m": "Her şeyi sayan",
+    "d": "İlmiyle her şeyi tek tek sayan, hiçbir şey kendisinden kaçmayandır."
+  },
+  "58": {
+    "m": "İlk defa yaratan",
+    "d": "Yaratılmışları önceden bir örnek olmaksızın ilk defa var edendir."
+  },
+  "59": {
+    "m": "Yeniden yaratan",
+    "d": "Kıyamet günü yaratılmışları ölümden sonra yeniden diriltendir."
+  },
+  "60": {
+    "m": "Hayat veren",
+    "d": "Ölüleri dirilten, onları yokluktan varlığa çıkarandır."
+  },
+  "61": {
+    "m": "Öldüren",
+    "d": "Canlıları öldüren ve ruhlarını kabzedendir."
+  },
+  "62": {
+    "m": "Daima diri",
+    "d": "Hayatı daimî olan, asla ölmeyendir."
+  },
+  "63": {
+    "m": "Her şeyi ayakta tutan",
+    "d": "Kendi zâtıyla var olan, başkasını ayakta tutan ve hiç kimseye muhtaç olmayandır."
+  },
+  "64": {
+    "m": "Hiçbir şeye muhtaç olmayan",
+    "d": "Hiçbir şeye ihtiyaç duymayan zengindir."
+  },
+  "65": {
+    "m": "Şanı yüce, keremi bol",
+    "d": "Şan, kerem ve geniş ihsan sahibidir."
+  },
+  "66": {
+    "m": "Tek",
+    "d": "Zâtında, sıfatlarında ve fiillerinde tek olan, ortağı bulunmayandır."
+  },
+  "67": {
+    "m": "Bir",
+    "d": "Doğurmamış ve doğmamış olan, hiçbir dengi bulunmayan tek zattır."
+  },
+  "68": {
+    "m": "Her şeyin kendisine muhtaç olduğu",
+    "d": "İhtiyaçlarda kendisine yönelinen ve kendisine sığınılandır."
+  },
+  "69": {
+    "m": "Kudret sahibi",
+    "d": "Her şeye gücü yeten, hiçbir şey kendisini âciz bırakamayandır."
+  },
+  "70": {
+    "m": "Her şeye gücü yeten",
+    "d": "Kudreti tam olan, hiçbir şey kendisine güç gelmeyendir."
+  },
+  "71": {
+    "m": "Öne alan",
+    "d": "Hikmetiyle dilediğini öne alandır."
+  },
+  "72": {
+    "m": "Geri bırakan",
+    "d": "Hikmetiyle dilediğini geri bırakandır."
+  },
+  "73": {
+    "m": "İlk",
+    "d": "Kendisinden önce hiçbir şey bulunmayan, her şeyden önce var olandır."
+  },
+  "74": {
+    "m": "Son",
+    "d": "Kendisinden sonra hiçbir şey bulunmayan, her şey yok olduktan sonra bâki kalandır."
+  },
+  "75": {
+    "m": "Varlığı apaçık",
+    "d": "Her şeyin üstünde olan, üzerinde hiçbir şey bulunmayan galiptir."
+  },
+  "76": {
+    "m": "Gizli",
+    "d": "Yaratılmışların gözlerinden gizli olan, sırları bilendir."
+  },
+  "77": {
+    "m": "Her şeyi yöneten",
+    "d": "Yarattıklarının işlerine sahip olan ve onlarda tasarruf edendir."
+  },
+  "78": {
+    "m": "Çok yüce",
+    "d": "Yaratılmışların sıfatlarından yüce olandır."
+  },
+  "79": {
+    "m": "İyiliği bol",
+    "d": "Kullarına şefkatli olan, iyilik ve ihsanıyla onlara lütufta bulunandır."
+  },
+  "80": {
+    "m": "Tövbeleri kabul eden",
+    "d": "Kullarının tövbesini kabul eden ve onları affedendir."
+  },
+  "81": {
+    "m": "Suçluları cezalandıran",
+    "d": "Düşmanlarını ve kendisine isyan edenleri adaletle cezalandırandır."
+  },
+  "82": {
+    "m": "Çok affeden",
+    "d": "Kötülükleri silen ve günahları bağışlayandır."
+  },
+  "83": {
+    "m": "Çok şefkatli",
+    "d": "Kullarına karşı şefkat ve ince bir merhamet sahibidir."
+  },
+  "84": {
+    "m": "Mülkün sahibi",
+    "d": "Mülkünde dilediği gibi tasarruf eden, mülkü dilediğine veren ve dilediğinden çekip alandır."
+  },
+  "85": {
+    "m": "Celâl ve ikram sahibi",
+    "d": "Azamet, büyüklük, ikram ve nimet sahibidir."
+  },
+  "86": {
+    "m": "Adaletle hükmeden",
+    "d": "Hükmünde adil olan, hiç kimseye zulmetmeyendir."
+  },
+  "87": {
+    "m": "Toplayan",
+    "d": "Yaratılmışları hesap günü için bir araya toplayandır."
+  },
+  "88": {
+    "m": "Zengin, muhtaç olmayan",
+    "d": "Bütün yarattıklarından müstağni olan, bütün yarattıkları ise kendisine muhtaç bulunandır."
+  },
+  "89": {
+    "m": "Zengin kılan",
+    "d": "Kullarından dilediğini zengin kılandır."
+  },
+  "90": {
+    "m": "Engel olan",
+    "d": "Hikmetiyle dilediğinden esirgeyen, dilediğine de verendir."
+  },
+  "91": {
+    "m": "Zarar veren",
+    "d": "Adaleti ve hikmetiyle dilediğine zarar ulaştırandır."
+  },
+  "92": {
+    "m": "Fayda veren",
+    "d": "Lütfuyla yarattıklarından dilediğine fayda verendir."
+  },
+  "93": {
+    "m": "Nur",
+    "d": "Gökleri ve yeri nuruyla aydınlatan, kullarını hidayetiyle doğru yola iletendir."
+  },
+  "94": {
+    "m": "Hidayet veren",
+    "d": "Kullarını hakka ve dosdoğru yola iletendir."
+  },
+  "95": {
+    "m": "Eşsiz yaratan",
+    "d": "Yaratılmışları daha önce bir örneği olmaksızın eşsiz şekilde var edendir."
+  },
+  "96": {
+    "m": "Bâki",
+    "d": "Daimî olan, yok olmayan ve sona ermeyendir."
+  },
+  "97": {
+    "m": "Her şeyin vârisi",
+    "d": "Yaratılmışlar yok olduktan sonra bâki kalan, yeryüzüne ve üzerindekilere vâris olandır."
+  },
+  "98": {
+    "m": "Doğru yolu gösteren",
+    "d": "Yaratılmışlara doğru yolu gösteren ve onları tam bir hikmetle hidayete erdirendir."
+  },
+  "99": {
+    "m": "Çok sabırlı",
+    "d": "İsyankârları cezalandırmakta acele etmeyendir."
+  }
+}

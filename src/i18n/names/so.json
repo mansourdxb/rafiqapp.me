@@ -1,0 +1,398 @@
+{
+  "1": {
+    "m": "Kan Naxariista Guud leh",
+    "d": "Kan naxariistiisu wax walba ku fidday, lehna naxariis ballaaran oo wada koobtay uunka oo dhan."
+  },
+  "2": {
+    "m": "Kan Naxariista Gaarka ah leh",
+    "d": "Kan addoomadiisa mu’miniinta ah ugu naxariisanaya naxariis gaar ah Aakhiro."
+  },
+  "3": {
+    "m": "Boqorka",
+    "d": "Kan wax walba iska leh, ee mulkigiisa u maamula sida uu doono iyada oo aan cidina kula murmayn."
+  },
+  "4": {
+    "m": "Kan Daahirka ah",
+    "d": "Kan ka nazahan nuqsaan iyo ceeb kasta, kana daahir ah wax kasta oo aan ku habboonayn weynaantiisa."
+  },
+  "5": {
+    "m": "Kan Nabadgelyada leh",
+    "d": "Kan ka nabad qaba ceeb iyo nuqsaan kasta, nabadgelyaduna xaggiisa ayay uga soo degtaa uunkiisa."
+  },
+  "6": {
+    "m": "Aaminaad Siiyaha",
+    "d": "Kan uunkiisa ka aamin geliyay in uu dulmiyo, addoomadiisana uga run sheegay ballankiisa."
+  },
+  "7": {
+    "m": "Korjoogaha Wax Walba",
+    "d": "Kan wax walba korjooga, ilaaliya, kana taliya uunkiisa."
+  },
+  "8": {
+    "m": "Kan Adkaada ee Aan Laga Adkaan",
+    "d": "Kan adkaada ee aan laga adkaan, xoogga badan ee aan la muquunin karin."
+  },
+  "9": {
+    "m": "Xoog Badnaha Wax Kaba",
+    "d": "Kan kaba kan jaban, hodmiya faqiirka, ee weyn ee wax walba u hoggaansameen weynaantiisa."
+  },
+  "10": {
+    "m": "Kan Weynaanta leh",
+    "d": "Kan ka sarreeya sifooyinka uunka, lehna sarraynta iyo weynaanta."
+  },
+  "11": {
+    "m": "Abuuraha",
+    "d": "Kan wax walba ka keenay jiritaan la’aan."
+  },
+  "12": {
+    "m": "Uumaha",
+    "d": "Kan uunka u abuuray si aan lahayn kala duwanaan iyo is khilaaf."
+  },
+  "13": {
+    "m": "Sawiraha",
+    "d": "Kan sawiray waxa jira oo dhan, habeeyay, wax walbana siiyay suuraddiisa."
+  },
+  "14": {
+    "m": "Dambi Dhaaf Badanaha",
+    "d": "Kan aad u dambi dhaafa, una astura dambiyada addoomadiisa mar ka dib mar."
+  },
+  "15": {
+    "m": "Kan Wax Walba Ka Adkaada",
+    "d": "Kan ka adkaaday uunka oo dhan, luqumuhuna u hoggaansameen."
+  },
+  "16": {
+    "m": "Deeq Badanaha",
+    "d": "Kan bixinta iyo hibada badan, isaga oo aan beddel iyo dan toona ka doonayn."
+  },
+  "17": {
+    "m": "Arsaaqaha",
+    "d": "Kan arsaaqa uunka oo dhan; isaga ayaa abuuray risiqa, gaarsiiyayna uunkiisa."
+  },
+  "18": {
+    "m": "Furaha",
+    "d": "Kan addoomadiisa u fura albaabbada naxariista iyo risiqa, dhexdoodana ku xukuma caddaalad."
+  },
+  "19": {
+    "m": "Wax Walba Ogaha",
+    "d": "Kan cilmigiisu koobay wax walba, mid muuqda iyo mid qarsoonba."
+  },
+  "20": {
+    "m": "Kan Wax Ciriiriya",
+    "d": "Kan xikmaddiisa ku ciriiriya risiqa, kuna qabta nafaha."
+  },
+  "21": {
+    "m": "Kan Wax Fidiya",
+    "d": "Kan addoomadiisa ugu fidiya risiqa deeqsinimadiisa iyo karamkiisa."
+  },
+  "22": {
+    "m": "Hoos U Dhigaha",
+    "d": "Kan hoos u dhiga jabaabiriinta iyo kuwa isla weyn."
+  },
+  "23": {
+    "m": "Kor U Qaadaha",
+    "d": "Kan mu’miniinta kor ugu qaada adeecidda iyo sharafta."
+  },
+  "24": {
+    "m": "Sharaf Siiyaha",
+    "d": "Kan sharafta siiya cidda uu doono ee addoomadiisa ka mid ah."
+  },
+  "25": {
+    "m": "Dulleeyaha",
+    "d": "Kan caddaaladdiisa ku dulleeya cidda uu doono ee uunkiisa ka mid ah."
+  },
+  "26": {
+    "m": "Maqlaha",
+    "d": "Kan maqla dhammaan codadka iyo ducooyinka."
+  },
+  "27": {
+    "m": "Arkaha",
+    "d": "Kan arka wax walba, xataa haddii ay yar yihiin oo qarsoon yihiin."
+  },
+  "28": {
+    "m": "Xaakimka",
+    "d": "Kan addoomadiisa dhexdooda ku xukuma caddaalad iyo xaq."
+  },
+  "29": {
+    "m": "Caadilka",
+    "d": "Kan xukunkiisa ku caadil ah, kana nazahan dulmi iyo gardarro."
+  },
+  "30": {
+    "m": "Kan Wax Daqiiqa Og ee Roon",
+    "d": "Kan og arrimaha kuwooda ugu daqiiqsan, khayrkana si naxariis leh u gaarsiiya addoomadiisa."
+  },
+  "31": {
+    "m": "Kan Xogta Wax Walba Og",
+    "d": "Kan og arrimaha gudahooda iyo waxa ku qarsoon."
+  },
+  "32": {
+    "m": "Kan Dulqaadka leh",
+    "d": "Kan aan ku degdegin ciqaabta kii caasiya."
+  },
+  "33": {
+    "m": "Kan Aad U Weyn",
+    "d": "Kan arrinkiisu sarreeyo, sifooyinkiisuna ka weyn yihiin in la koobo ama la gaaro."
+  },
+  "34": {
+    "m": "Dambi Dhaafaha",
+    "d": "Kan dhaafa dambiyada, astura ceebaha."
+  },
+  "35": {
+    "m": "Kan Mahadiya",
+    "d": "Kan camalka yar ku abaal mariya ajar badan."
+  },
+  "36": {
+    "m": "Kan Sarreeya",
+    "d": "Kan uunkiisa kaga sarreeya daatkiisa iyo sifooyinkiisa."
+  },
+  "37": {
+    "m": "Kan Weyn",
+    "d": "Kan weynaantu u sugnaatay cirarka iyo dhulka."
+  },
+  "38": {
+    "m": "Ilaaliyaha",
+    "d": "Kan ilaaliya cirarka iyo dhulka iyo waxa ku jira."
+  },
+  "39": {
+    "m": "Quudiyaha",
+    "d": "Kan uun kasta gaarsiiyay quudkiisa iyo cuntadiisa."
+  },
+  "40": {
+    "m": "Kan Ku Filan, Xisaabiyaha",
+    "d": "Kan ku filan addoomadiisa, kana xisaabinaya camalladooda."
+  },
+  "41": {
+    "m": "Kan Haybadda leh",
+    "d": "Kan ku weyn daatkiisa iyo sifooyinkiisa."
+  },
+  "42": {
+    "m": "Deeqsiga",
+    "d": "Kan khayrka badan, deeqsiga wax bixiya ee aan deeqdiisu dhammaan."
+  },
+  "43": {
+    "m": "Korjoogaha",
+    "d": "Kan aan waxba ka moogayn, waxna aanay ka maqnayn."
+  },
+  "44": {
+    "m": "Kan Ducada Ajiiba",
+    "d": "Kan ajiiba baryada kan barya marka uu baryo."
+  },
+  "45": {
+    "m": "Kan Ballaaran",
+    "d": "Kan risiqiisu ku filnaaday uunkiisa oo dhan, naxariistiisuna wax walba ku fidday."
+  },
+  "46": {
+    "m": "Kan Xikmadda leh",
+    "d": "Kan wax walba dhiga meeshooda, xikmad dhammaystiran awgeed."
+  },
+  "47": {
+    "m": "Jecelaha",
+    "d": "Kan jecel addoomadiisa suuban, jacaylkiisana ugu muujiya nimcooyinkiisa."
+  },
+  "48": {
+    "m": "Kan Sharafta Weyn leh",
+    "d": "Kan leh ammaan, sharaf iyo weynaan."
+  },
+  "49": {
+    "m": "Kan Uunka Soo Saara",
+    "d": "Kan uunka soo bixinaya Maalinta Qiyaame si loo xisaabiyo."
+  },
+  "50": {
+    "m": "Markhaatiga",
+    "d": "Kan aan waxba ka maqnayn, wax walbana u jeeda."
+  },
+  "51": {
+    "m": "Xaqa",
+    "d": "Kan si xaq ah u jira, ee sugan ee aan tegayn."
+  },
+  "52": {
+    "m": "Wakiilka",
+    "d": "Kan ku filan, ee dammaanad qaaday risiqa addoomadiisa iyo maamulka arrimahooda."
+  },
+  "53": {
+    "m": "Xoogga Badan",
+    "d": "Kan leh xoog aan laga adkaan, aanna dhammaan."
+  },
+  "54": {
+    "m": "Kan Adag",
+    "d": "Kan xooggiisa iyo awooddiisu aad u daran yihiin, ee aan tabardarro ku iman."
+  },
+  "55": {
+    "m": "Gargaaraha",
+    "d": "Kan gargaara ee maamula arrimaha uunkiisa."
+  },
+  "56": {
+    "m": "Kan La Mahadiyo",
+    "d": "Kan xaalad kasta lagu mahadiyo, mudanna mahad iyo ammaan."
+  },
+  "57": {
+    "m": "Tiriyaha",
+    "d": "Kan cilmigiisa ku tiriyay wax walba, waxna aanay ka dhaafin."
+  },
+  "58": {
+    "m": "Bilaabaha",
+    "d": "Kan uunka markii hore abuuray isaga oo aan tusaale hore ku dayan."
+  },
+  "59": {
+    "m": "Soo Celiyaha",
+    "d": "Kan uunka soo celinaya geerida ka dib Maalinta Qiyaame."
+  },
+  "60": {
+    "m": "Nooleeyaha",
+    "d": "Kan nooleeya kuwa dhintay, kana soo saara jiritaan la’aan una keena jiritaan."
+  },
+  "61": {
+    "m": "Kan Geerida Keena",
+    "d": "Kan dila kuwa nool, qabtana nafahooda."
+  },
+  "62": {
+    "m": "Kan Nool",
+    "d": "Kan noloshiisu joogto tahay, ee aan weligiis dhimanayn."
+  },
+  "63": {
+    "m": "Kan Iskii U Taagan",
+    "d": "Kan iskii u taagan, waxa kale maamula, ee aan cidna u baahnayn."
+  },
+  "64": {
+    "m": "Kan Wax Walba Haysta",
+    "d": "Hodanka aan waxba u baahnayn."
+  },
+  "65": {
+    "m": "Kan Sharafta iyo Deeqda leh",
+    "d": "Kan leh sharaf, deeqsinimo iyo bixin ballaaran."
+  },
+  "66": {
+    "m": "Kan Keliya",
+    "d": "Kan ku keli ah daatkiisa, sifooyinkiisa iyo falalkiisa, ee aan shariig lahayn."
+  },
+  "67": {
+    "m": "Kan Kaliga ah",
+    "d": "Kan keli ah ee aan wax dhalin, lana dhalin, cidna aanay la mid ahayn."
+  },
+  "68": {
+    "m": "Kan Loo Baahan Yahay",
+    "d": "Kan baahiyaha loola qasdo, ee loo magan galo."
+  },
+  "69": {
+    "m": "Kan Awooda",
+    "d": "Kan wax walba kara, ee aan waxba tabar dhaafin."
+  },
+  "70": {
+    "m": "Kan Awoodda Dhammaystiran leh",
+    "d": "Kan awooddiisu dhammaystiran tahay ee aan waxba ku adkaan."
+  },
+  "71": {
+    "m": "Hormariyaha",
+    "d": "Kan xikmaddiisa ku hormariya wuxuu doono."
+  },
+  "72": {
+    "m": "Dib U Dhigaha",
+    "d": "Kan xikmaddiisa dib ugu dhiga wuxuu doono."
+  },
+  "73": {
+    "m": "Kan Koowaad",
+    "d": "Kan aan waxba ka horrayn, wax walbana ka horreeyay."
+  },
+  "74": {
+    "m": "Kan Dambeeya",
+    "d": "Kan aan waxba ka dambayn, ee hadha baaba’a wax walba ka dib."
+  },
+  "75": {
+    "m": "Kan Muuqda",
+    "d": "Kan wax walba ka sarreeya, ee adkaada ee aan waxba ka sarrayn."
+  },
+  "76": {
+    "m": "Kan Qarsoon",
+    "d": "Kan ka qarsoon indhaha uunka, ogna waxa quluubta ku qarsoon."
+  },
+  "77": {
+    "m": "Maamulaha",
+    "d": "Kan iska leh ee maamula arrimaha uunkiisa."
+  },
+  "78": {
+    "m": "Kan Aad U Sarreeya",
+    "d": "Kan ka sarreeya sifooyinka uunka."
+  },
+  "79": {
+    "m": "Kan Samaha Fala",
+    "d": "Kan u naxa addoomadiisa, una sama fala samafalkiisa iyo wanaaggiisa."
+  },
+  "80": {
+    "m": "Toobad Aqbalaha",
+    "d": "Kan toobadda ka aqbala addoomadiisa, kana cafiya."
+  },
+  "81": {
+    "m": "Aarsadaha",
+    "d": "Kan si caddaalad ah uga aarsada cadawgiisa iyo kuwa caasiya."
+  },
+  "82": {
+    "m": "Cafiyaha",
+    "d": "Kan tirtira xumaanta, kana tallaaba macaasida."
+  },
+  "83": {
+    "m": "Kan Aad U Roon",
+    "d": "Kan aad ugu roon addoomadiisa, una leh naxariis jilicsan."
+  },
+  "84": {
+    "m": "Kan Mulkiga Iska leh",
+    "d": "Kan mulkigiisa u maamula sida uu doono; mulkiga siiya cidda uu doono, kana qaada cidda uu doono."
+  },
+  "85": {
+    "m": "Kan Weynaanta iyo Sharafta leh",
+    "d": "Kan leh weynaan iyo sarrayn, wax sharfa, nimceeyana."
+  },
+  "86": {
+    "m": "Kan Caddaaladda Sameeya",
+    "d": "Kan xukunkiisa ku caadil ah ee aan cidna dulmin."
+  },
+  "87": {
+    "m": "Kulmiyaha",
+    "d": "Kan uunka u kulminaya Maalinta Xisaabta."
+  },
+  "88": {
+    "m": "Hodanka",
+    "d": "Kan ka deeqtoon uunkiisa oo dhan, uunkiisa oo dhammina u baahan yihiin."
+  },
+  "89": {
+    "m": "Hodmiyaha",
+    "d": "Kan hodmiya cidda uu doono ee addoomadiisa ka mid ah."
+  },
+  "90": {
+    "m": "Kan Wax Reeba",
+    "d": "Kan xikmaddiisa wax ugu diida cidda uu doono, siiyana cidda uu doono."
+  },
+  "91": {
+    "m": "Kan Dhibka Keena",
+    "d": "Kan caddaaladdiisa iyo xikmaddiisa dhib ku gaarsiiya cidda uu doono."
+  },
+  "92": {
+    "m": "Kan Wax Tara",
+    "d": "Kan fadligiisa wax ugu tara cidda uu doono ee uunkiisa ka mid ah."
+  },
+  "93": {
+    "m": "Nuurka",
+    "d": "Kan nuurkiisa ku iftiimiyay cirarka iyo dhulka, addoomadiisana ku hanuuniyay hanuunkiisa."
+  },
+  "94": {
+    "m": "Hanuuniyaha",
+    "d": "Kan addoomadiisa ku hanuuniya xaqa iyo jidka toosan."
+  },
+  "95": {
+    "m": "Hal-abuuraha",
+    "d": "Kan uunka u hal-abuuray si aan tusaale hore lahayn."
+  },
+  "96": {
+    "m": "Kan Hadha",
+    "d": "Kan joogtada ah ee aan baaba’ayn, aanna tegayn."
+  },
+  "97": {
+    "m": "Dhaxlaha",
+    "d": "Kan hadha baaba’a uunka ka dib, ee dhaxla dhulka iyo waxa korkiisa jooga."
+  },
+  "98": {
+    "m": "Kan Si Toosan Wax U Haga",
+    "d": "Kan uunka toosiya, kuna hanuuniya xikmad dhammaystiran."
+  },
+  "99": {
+    "m": "Samir Badanaha",
+    "d": "Kan aan ku degdegin ciqaabta caasiyaasha."
+  }
+}

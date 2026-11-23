@@ -35,7 +35,7 @@ export default async function NamesPage({ params }: PageProps<"/[lang]/names">) 
           </>
         }
       />
-      <NamesGrid lang={lang} list={list} labels={{ search: t.search, noResults: t.noResults, note: t.englishNote }} />
+      <NamesGrid lang={lang} list={list} labels={{ search: t.search, noResults: t.noResults, note: NAMES.some((n) => nameText(lang, n).english) ? t.englishNote : "" }} />
     </div>
   );
 }

@@ -4,6 +4,7 @@ import type { Locale } from "@/i18n/config";
 import index from "@/generated/athkar-index.json";
 import tasbeehData from "@/generated/tasbeeh.json";
 import namesData from "@/generated/names.json";
+import { NAME_TEXT } from "@/i18n/names";
 
 export type Dhikr = {
   /** Arabic text */
@@ -96,9 +97,9 @@ export type AllahName = {
 };
 export const NAMES = namesData as AllahName[];
 
-/** Meaning / explanation in the page language: the app has Arabic and English; others show English. */
-export const nameText = (lang: Locale, n: AllahName) => ({
-  meaning: lang === "ar" ? n.m.ar : n.m.en,
-  desc: lang === "ar" ? n.d.ar : n.d.en,
-  english: lang !== "ar" && lang !== "en",
-});
+/** Meaning / explanation in the page language (src/i18n/names); a name with no translation shows the English. */
+export const nameText = (lang: Locale, n: AllahName) => {
+  if (lang === "ar") return { meaning: n.m.ar, desc: n.d.ar, english: false };
+  const t = NAME_TEXT[lang]?.[n.n];
+  return { meaning: t?.m ?? n.m.en, desc: t?.d ?? n.d.en, english: lang !== "en" && !t };
+};
