@@ -3,7 +3,7 @@
 // bar; mobile: compact icon button for the white header). Signed in → avatar + first name with a
 // small menu (Profile, Sign out).
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { localePath, type Locale } from "@/i18n/config";
 import { appT } from "@/i18n/app";
@@ -24,6 +24,7 @@ export function AuthButton({ lang, variant }: { lang: Locale; variant: "desktop"
   const t = authMsgs[lang];
   const { user, loading } = useAuth();
   const pathname = usePathname();
+  const router = useRouter();
   const [open, setOpen] = useState(false);
   const box = useRef<HTMLDivElement>(null);
   const desktop = variant === "desktop";
@@ -46,15 +47,22 @@ export function AuthButton({ lang, variant }: { lang: Locale; variant: "desktop"
 
   if (!user) {
     const loginHref = localePath(lang, "/login/");
-    const href = pathname && !pathname.includes("/login") ? `${loginHref}?next=${encodeURIComponent(pathname)}` : loginHref;
+    // The link itself is the bare login page: with `?next=` in the href, crawlers found one login URL per page.
+    // The return path is added on click instead.
+    const goLogin = (e: React.MouseEvent) => {
+      if (!pathname || pathname.includes("/login") || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+      e.preventDefault();
+      router.push(`${loginHref}?next=${encodeURIComponent(pathname)}`);
+    };
     return desktop ? (
-      <Link href={href} className="inline-flex h-9 items-center gap-2 whitespace-nowrap rounded-full px-4 text-[13px] font-bold text-white ring-1 ring-white/90 transition hover:bg-white hover:text-navy">
+      <Link href={loginHref} onClick={goLogin} className="inline-flex h-9 items-center gap-2 whitespace-nowrap rounded-full px-4 text-[13px] font-bold text-white ring-1 ring-white/90 transition hover:bg-white hover:text-navy">
         <UserIcon className="size-4" />
         {t.loginSignup}
       </Link>
     ) : (
       <Link
-        href={href}
+        href={loginHref}
+        onClick={goLogin}
         aria-label={t.loginSignup}
         className="inline-flex h-9 items-center gap-1.5 rounded-full px-2.5 text-[13px] font-bold text-navy ring-1 ring-navy/25 dark:text-white dark:ring-white/30"
       >
