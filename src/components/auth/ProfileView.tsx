@@ -66,6 +66,7 @@ export function ProfileView({ lang }: { lang: Locale }) {
         <p className="mt-2 text-sm leading-relaxed text-ink-2">{t.signedOutBody}</p>
         <Link
           href={`${localePath(lang, "/login/")}?next=${encodeURIComponent(localePath(lang, "/profile/"))}`}
+          rel="nofollow"
           className="mt-6 inline-flex h-12 items-center justify-center rounded-full bg-primary px-10 font-bold text-white hover:bg-primary-deep"
         >
           {t.loginSignup}

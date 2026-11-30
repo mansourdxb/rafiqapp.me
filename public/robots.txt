@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+# Sign-in and profile pages are noindex and per-user; keep crawl budget for content pages.
+Disallow: /*/login/
+Disallow: /*/profile/
 
 Sitemap: https://rafiqalmuslim.org/sitemap.xml

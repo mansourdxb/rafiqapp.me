@@ -61,6 +61,9 @@
       location.replace("https://" + location.host + location.pathname + location.search + location.hash);
       return;
     }
+    // Crawlers stay on this page: it is the x-default language picker. Redirecting them sent Googlebot (en-US) to /en/,
+    // so Google folded /en/ into / as a duplicate.
+    if (/bot|crawl|spider|slurp|mediapartners|lighthouse|bingpreview|facebookexternalhit/i.test(navigator.userAgent)) return;
     var langs = ["ar", "en", "ur", "fa", "ru", "ms", "tr", "id", "hi", "bn", "ha", "fr", "zh", "ps", "pa", "pnb", "uz", "uz-Cyrl", "so", "sw", "ku-Arab", "ku-Latn", "ml", "de", "es", "az-Latn", "om", "am", "kk-Cyrl", "ta", "gu", "my"];
     var pick = null;
     try { pick = localStorage.getItem("lang"); } catch (e) {}
