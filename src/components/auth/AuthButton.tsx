@@ -55,7 +55,7 @@ export function AuthButton({ lang, variant }: { lang: Locale; variant: "desktop"
       router.push(`${loginHref}?next=${encodeURIComponent(pathname)}`);
     };
     return desktop ? (
-      <Link href={loginHref} onClick={goLogin} className="inline-flex h-9 items-center gap-2 whitespace-nowrap rounded-full px-4 text-[13px] font-bold text-white ring-1 ring-white/90 transition hover:bg-white hover:text-navy">
+      <Link href={loginHref} onClick={goLogin} rel="nofollow" className="inline-flex h-9 items-center gap-2 whitespace-nowrap rounded-full px-4 text-[13px] font-bold text-white ring-1 ring-white/90 transition hover:bg-white hover:text-navy">
         <UserIcon className="size-4" />
         {t.loginSignup}
       </Link>
@@ -63,6 +63,7 @@ export function AuthButton({ lang, variant }: { lang: Locale; variant: "desktop"
       <Link
         href={loginHref}
         onClick={goLogin}
+        rel="nofollow"
         aria-label={t.loginSignup}
         className="inline-flex h-9 items-center gap-1.5 rounded-full px-2.5 text-[13px] font-bold text-navy ring-1 ring-navy/25 dark:text-white dark:ring-white/30"
       >
