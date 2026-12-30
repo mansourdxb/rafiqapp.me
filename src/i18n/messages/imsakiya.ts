@@ -1,6 +1,8 @@
 // Ramadan imsakiya page strings. Title, column names, Imsak/Iftar come from the app
 // (appT: more.imsakiya, alm.imsakiya.*).
-import type { Locale } from "../config";
+import type { Locale, LocaleA, LocaleB } from "../config";
+import { imsakiyaMsgA } from "./added/imsakiya.A";
+import { imsakiyaMsgB } from "./added/imsakiya.B";
 
 export type ImsakiyaMsg = {
   description: string;
@@ -255,7 +257,7 @@ const es: ImsakiyaMsg = {
   started: "Ramadán Mubarak",
 };
 
-export const imsakiyaMsg: Record<Locale, ImsakiyaMsg> = { ar, en, ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
+const imsakiyaMsg32: Omit<Record<Locale, ImsakiyaMsg>, LocaleA | LocaleB> = { ar, en, ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
 "az-Latn": {
   description:
     "Şəhəriniz üçün Ramazan imsakiyyəsi: Ramazanın hər günü üçün İmsak, Sübh, Zöhr, Əsr, Məğrib (iftar) və İşa vaxtları, çapa hazırdır.",
@@ -320,3 +322,5 @@ export const imsakiyaMsg: Record<Locale, ImsakiyaMsg> = { ar, en, ur, fa, ru, ms
   started: "ရမဇာန် မုဘာရက်",
   },
 };
+
+export const imsakiyaMsg: Record<Locale, ImsakiyaMsg> = { ...imsakiyaMsg32, ...imsakiyaMsgA, ...imsakiyaMsgB };

@@ -7,7 +7,7 @@ import { join } from "node:path";
 
 const OUT = "out";
 const SITE = "https://rafiqalmuslim.org";
-const LANGS = ["ar", "en", "ur", "fa", "ru", "ms", "tr", "id", "hi", "bn", "ha", "fr", "zh", "ps", "pa", "pnb", "uz", "uz-Cyrl", "so", "sw", "ku-Arab", "ku-Latn", "ml", "de", "es", "az-Latn", "om", "am", "kk-Cyrl", "ta", "gu", "my"]; // src/i18n/config.ts locales
+const LANGS = ["ar", "en", "ur", "fa", "ru", "ms", "tr", "id", "hi", "bn", "ha", "fr", "zh", "ps", "pa", "pnb", "uz", "uz-Cyrl", "so", "sw", "ku-Arab", "ku-Latn", "ml", "de", "es", "az-Latn", "om", "am", "kk-Cyrl", "ta", "gu", "my", "bs", "sq", "pt", "yo", "tg", "ky", "tl", "ug", "th", "nl", "ff", "bm", "mos", "aa", "rw", "rn", "ak", "ln", "as", "te", "kn", "si", "mdh", "ceb", "km", "vi", "ja", "sv", "ro", "sr", "hr", "mk", "lt", "ka"]; // src/i18n/config.ts locales
 const MAX_BYTES = 50 * 1024 * 1024; // Google's limits for one sitemap
 const MAX_URLS = 50000;
 

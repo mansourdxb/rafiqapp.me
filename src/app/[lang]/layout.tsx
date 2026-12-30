@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
-import { Almarai, Noto_Sans, Noto_Sans_Arabic, Noto_Sans_Bengali, Noto_Sans_Devanagari, Noto_Sans_Ethiopic, Noto_Sans_Gujarati, Noto_Sans_Gurmukhi, Noto_Sans_Malayalam, Noto_Sans_Myanmar, Noto_Sans_Tamil, Roboto } from "next/font/google";
+import { Almarai, Noto_Sans, Noto_Sans_Arabic, Noto_Sans_Bengali, Noto_Sans_Devanagari, Noto_Sans_Ethiopic, Noto_Sans_Gujarati, Noto_Sans_Gurmukhi, Noto_Sans_Malayalam, Noto_Sans_Myanmar, Noto_Sans_Tamil, Noto_Sans_Thai, Noto_Sans_Telugu, Noto_Sans_Kannada, Noto_Sans_Sinhala, Noto_Sans_Khmer, Noto_Sans_Georgian, Roboto } from "next/font/google";
 import "../globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
@@ -30,8 +30,15 @@ const notoEthi = Noto_Sans_Ethiopic({ subsets: ["ethiopic"], weight: ["400", "50
 const notoTaml = Noto_Sans_Tamil({ subsets: ["tamil"], weight: ["400", "500", "700", "900"], variable: "--font-noto-taml", display: "swap", preload: false });
 const notoGujr = Noto_Sans_Gujarati({ subsets: ["gujarati"], weight: ["400", "500", "700", "900"], variable: "--font-noto-gujr", display: "swap", preload: false });
 const notoMymr = Noto_Sans_Myanmar({ subsets: ["myanmar"], weight: ["400", "500", "700", "900"], variable: "--font-noto-mymr", display: "swap", preload: false });
+// Thai, Telugu, Kannada, Sinhala, Khmer, Georgian — Roboto has none of these scripts (used only on their own pages, globals.css).
+const notoThai = Noto_Sans_Thai({ subsets: ["thai"], weight: ["400", "500", "700", "900"], variable: "--font-noto-thai", display: "swap", preload: false });
+const notoTelu = Noto_Sans_Telugu({ subsets: ["telugu"], weight: ["400", "500", "700", "900"], variable: "--font-noto-telu", display: "swap", preload: false });
+const notoKnda = Noto_Sans_Kannada({ subsets: ["kannada"], weight: ["400", "500", "700", "900"], variable: "--font-noto-knda", display: "swap", preload: false });
+const notoSinh = Noto_Sans_Sinhala({ subsets: ["sinhala"], weight: ["400", "500", "700", "900"], variable: "--font-noto-sinh", display: "swap", preload: false });
+const notoKhmr = Noto_Sans_Khmer({ subsets: ["khmer"], weight: ["400", "500", "700", "900"], variable: "--font-noto-khmr", display: "swap", preload: false });
+const notoGeor = Noto_Sans_Georgian({ subsets: ["georgian"], weight: ["400", "500", "700", "900"], variable: "--font-noto-geor", display: "swap", preload: false });
 // Hausa — Roboto has no hooked letters (ɓ ɗ ƙ ƴ), so Hausa pages are set in Noto Sans, which has them.
-const notoLatin = Noto_Sans({ subsets: ["latin", "latin-ext"], weight: ["400", "500", "700", "900"], variable: "--font-noto-latin", display: "swap", preload: false });
+const notoLatin = Noto_Sans({ subsets: ["latin", "latin-ext", "vietnamese"], weight: ["400", "500", "700", "900"], variable: "--font-noto-latin", display: "swap", preload: false });
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -72,7 +79,7 @@ export default async function LangLayout({ children, params }: LayoutProps<"/[la
   if (!isLocale(lang)) notFound();
   const l = lang as Locale;
   return (
-    <html lang={langTag(l)} dir={dir(l)} className={`${roboto.variable} ${robotoCyrExt.variable} ${almarai.variable} ${notoAr.variable} ${notoDeva.variable} ${notoBeng.variable} ${notoGuru.variable} ${notoMlym.variable} ${notoEthi.variable} ${notoTaml.variable} ${notoGujr.variable} ${notoMymr.variable} ${notoLatin.variable}`} suppressHydrationWarning>
+    <html lang={langTag(l)} dir={dir(l)} className={`${roboto.variable} ${robotoCyrExt.variable} ${almarai.variable} ${notoAr.variable} ${notoDeva.variable} ${notoBeng.variable} ${notoGuru.variable} ${notoMlym.variable} ${notoEthi.variable} ${notoTaml.variable} ${notoGujr.variable} ${notoMymr.variable} ${notoThai.variable} ${notoTelu.variable} ${notoKnda.variable} ${notoSinh.variable} ${notoKhmr.variable} ${notoGeor.variable} ${notoLatin.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(siteJsonLd) }} />

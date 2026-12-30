@@ -1,6 +1,8 @@
 // Prayer-times page strings. Prayer names, method names, madhab and countdown labels come from the
 // app (appT: prayer.*, prayerSettings.*, alm.prayer.*, alm.mid.*).
-import type { Locale } from "../config";
+import type { Locale, LocaleA, LocaleB } from "../config";
+import { prayerMsgA } from "./added/prayer.A";
+import { prayerMsgB } from "./added/prayer.B";
 
 export type PrayerMsg = {
   title: string;
@@ -753,7 +755,7 @@ const es: PrayerMsg = {
   makkah: "La Meca",
 };
 
-export const prayerMsg: Record<Locale, PrayerMsg> = { ar, en, ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
+const prayerMsg32: Omit<Record<Locale, PrayerMsg>, LocaleA | LocaleB> = { ar, en, ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
 "az-Latn": {
   title: "Namaz vaxtları",
   description:
@@ -951,3 +953,5 @@ export const prayerMsg: Record<Locale, PrayerMsg> = { ar, en, ur, fa, ru, ms, tr
   makkah: "မက္ကာ",
   },
 };
+
+export const prayerMsg: Record<Locale, PrayerMsg> = { ...prayerMsg32, ...prayerMsgA, ...prayerMsgB };

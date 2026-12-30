@@ -1,8 +1,10 @@
-import type { Locale } from "../config";
+import type { Locale, LocaleA, LocaleB } from "../config";
+import { liveA } from "./added/live.A";
+import { liveB } from "./added/live.B";
 
-type Live = { title: string; subtitle: string; makkah: string; madinah: string; makkahSrc: string; madinahSrc: string; openYoutube: string };
+export type Live = { title: string; subtitle: string; makkah: string; madinah: string; makkahSrc: string; madinahSrc: string; openYoutube: string };
 
-export const live: Record<Locale, Live> = {
+const live32: Omit<Record<Locale, Live>, LocaleA | LocaleB> = {
   ar: {
     title: "البث المباشر",
     subtitle: "بث مباشر من المسجد الحرام والمسجد النبوي عبر القناتين الرسميتين.",
@@ -292,3 +294,5 @@ export const live: Record<Locale, Live> = {
     openYoutube: "YouTube တွင် ဖွင့်ရန်",
   },
 };
+
+export const live: Record<Locale, Live> = { ...live32, ...liveA, ...liveB };

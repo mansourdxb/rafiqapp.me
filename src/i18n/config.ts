@@ -1,9 +1,9 @@
-// The site's languages — the same thirty-two as the app, in the app's picker order.
-export const locales = ["ar", "en", "ur", "fa", "ru", "ms", "tr", "id", "hi", "bn", "ha", "fr", "zh", "ps", "pa", "pnb", "uz", "uz-Cyrl", "so", "sw", "ku-Arab", "ku-Latn", "ml", "de", "es", "az-Latn", "om", "am", "kk-Cyrl", "ta", "gu", "my"] as const;
+// The site's languages — the same sixty-six as the app, in the app's picker order.
+export const locales = ["ar", "en", "ur", "fa", "ru", "ms", "tr", "id", "hi", "bn", "ha", "fr", "zh", "ps", "pa", "pnb", "uz", "uz-Cyrl", "so", "sw", "ku-Arab", "ku-Latn", "ml", "de", "es", "az-Latn", "om", "am", "kk-Cyrl", "ta", "gu", "my", "bs", "sq", "pt", "yo", "tg", "ky", "tl", "ug", "th", "nl", "ff", "bm", "mos", "aa", "rw", "rn", "ak", "ln", "as", "te", "kn", "si", "mdh", "ceb", "km", "vi", "ja", "sv", "ro", "sr", "hr", "mk", "lt", "ka"] as const;
 export type Locale = (typeof locales)[number];
 export const defaultLocale: Locale = "ar";
 
-export const rtlLocales: readonly Locale[] = ["ar", "ur", "fa", "ps", "pnb", "ku-Arab"];
+export const rtlLocales: readonly Locale[] = ["ar", "ur", "fa", "ps", "pnb", "ku-Arab", "ug"];
 export const isRtl = (l: Locale) => rtlLocales.includes(l);
 export const dir = (l: Locale) => (isRtl(l) ? "rtl" : "ltr");
 
@@ -40,6 +40,40 @@ export const nativeName: Record<Locale, string> = {
   ta: "தமிழ்",
   gu: "ગુજરાતી",
   my: "မြန်မာ",
+  bs: "Bosanski",
+  sq: "Shqip",
+  pt: "Português",
+  yo: "Yorùbá",
+  tg: "Тоҷикӣ",
+  ky: "Кыргызча",
+  tl: "Filipino",
+  ug: "ئۇيغۇرچە",
+  th: "ไทย",
+  nl: "Nederlands",
+  ff: "Fulfulde",
+  bm: "Bamanankan",
+  mos: "Mòoré",
+  aa: "Qafar af",
+  rw: "Ikinyarwanda",
+  rn: "Ikirundi",
+  ak: "Asante Twi",
+  ln: "Lingála",
+  as: "অসমীয়া",
+  te: "తెలుగు",
+  kn: "ಕನ್ನಡ",
+  si: "සිංහල",
+  mdh: "Magindanawn",
+  ceb: "Binisaya",
+  km: "ខ្មែរ",
+  vi: "Tiếng Việt",
+  ja: "日本語",
+  sv: "Svenska",
+  ro: "Română",
+  sr: "Српски",
+  hr: "Hrvatski",
+  mk: "Македонски",
+  lt: "Lietuvių",
+  ka: "ქართული",
 };
 
 /** Flag shown next to each language in the language menu (public/flags/<code>.svg, from flag-icons, MIT). */
@@ -76,6 +110,40 @@ export const flag: Record<Locale, string> = {
   ta: "in",
   gu: "in",
   my: "mm",
+  bs: "ba",
+  sq: "al",
+  pt: "br",
+  yo: "ng",
+  tg: "tj",
+  ky: "kg",
+  tl: "ph",
+  ug: "cn",
+  th: "th",
+  nl: "nl",
+  ff: "gn",
+  bm: "ml",
+  mos: "bf",
+  aa: "dj",
+  rw: "rw",
+  rn: "bi",
+  ak: "gh",
+  ln: "cd",
+  as: "in",
+  te: "in",
+  kn: "in",
+  si: "lk",
+  mdh: "ph",
+  ceb: "ph",
+  km: "kh",
+  vi: "vn",
+  ja: "jp",
+  sv: "se",
+  ro: "ro",
+  sr: "rs",
+  hr: "hr",
+  mk: "mk",
+  lt: "lt",
+  ka: "ge",
 };
 
 export const ogLocale: Record<Locale, string> = {
@@ -111,6 +179,40 @@ export const ogLocale: Record<Locale, string> = {
   ta: "ta_IN",
   gu: "gu_IN",
   my: "my_MM",
+  bs: "bs_BA",
+  sq: "sq_AL",
+  pt: "pt_BR",
+  yo: "yo_NG",
+  tg: "tg_TJ",
+  ky: "ky_KG",
+  tl: "tl_PH",
+  ug: "ug_CN",
+  th: "th_TH",
+  nl: "nl_NL",
+  ff: "ff_SN",
+  bm: "bm_ML",
+  mos: "mos_BF",
+  aa: "aa_DJ",
+  rw: "rw_RW",
+  rn: "rn_BI",
+  ak: "ak_GH",
+  ln: "ln_CD",
+  as: "as_IN",
+  te: "te_IN",
+  kn: "kn_IN",
+  si: "si_LK",
+  mdh: "mdh_PH",
+  ceb: "ceb_PH",
+  km: "km_KH",
+  vi: "vi_VN",
+  ja: "ja_JP",
+  sv: "sv_SE",
+  ro: "ro_RO",
+  sr: "sr_RS",
+  hr: "hr_HR",
+  mk: "mk_MK",
+  lt: "lt_LT",
+  ka: "ka_GE",
 };
 
 /** BCP 47 tag for <html lang> and hreflang: Chinese is Simplified Chinese (zh-CN), so browsers pick Simplified glyphs;
@@ -140,3 +242,7 @@ export function localePath(lang: Locale, path = "/") {
 }
 
 export const SITE_URL = "https://rafiqalmuslim.org";
+
+/** The 34 languages added on 2026-12-30, in two halves: their strings live in messages/added/<file>.a.ts / .b.ts. */
+export type LocaleA = "bs" | "sq" | "pt" | "yo" | "tg" | "ky" | "tl" | "ug" | "th" | "nl" | "ff" | "bm" | "mos" | "aa" | "rw" | "rn" | "ak";
+export type LocaleB = "ln" | "as" | "te" | "kn" | "si" | "mdh" | "ceb" | "km" | "vi" | "ja" | "sv" | "ro" | "sr" | "hr" | "mk" | "lt" | "ka";

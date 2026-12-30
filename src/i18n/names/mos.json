@@ -1,0 +1,398 @@
+{
+  "1": {
+    "m": "Yols-yaleng Soaba (Yolsg Naaba)",
+    "d": "Yẽ la Soab ning sẽn rat neere la yolsg ne A bõn-naandsã fãa"
+  },
+  "2": {
+    "m": "Yolsda",
+    "d": "Yẽ la Soab ning sẽn maand nimbãaneg sẽn yɩɩda"
+  },
+  "3": {
+    "m": "Naaba / Naam-duumdg Soaba",
+    "d": "Yẽ la Naaba, naam fãa Soaba, A naamã yɩlga, kõnt-kõnt ka be a pʋgẽ"
+  },
+  "4": {
+    "m": "Yɩlgr Naaba",
+    "d": "Yẽ la Soab ning sẽn yɩlg ne kõnt-kõnt fãa, A ka tar kamb la A ka tar bɛɛba"
+  },
+  "5": {
+    "m": "Tɩlgr Naaba (Laafɩ Yiisda)",
+    "d": "Yẽ la Soab ning sẽn kõt laafɩ, sũ-mars la yam-yaoogo. D sã n tẽeg yʋʋr-kãngã, d sakda laafɩ ne d mens la neb nins sẽn gill-d."
+  },
+  "6": {
+    "m": "Bas-m-yam Soaba (Sɩd Kõta)",
+    "d": "Yʋʋr-kãngã maana yel-solg baa ne Ɩslaam rãmba, bala \\\"Al-Mu'min\\\" yita \\\"Al-iimaan\\\" yʋʋrẽ, sẽn yaa sɩd-kõobo; be la \\\"Al-Mu'minuun\\\" yita, sẽn yaa sɩd-kõtbã. Yaa Alkʋrãanã sẽn boond neb nins sẽn kõ sɩd ne bũmb a yoobe: Wẽnd sẽn yaa a yembre, Malɛgsã sẽn beẽ, A gaf-rãmbã (Tawreeta, Linjiila la Zabuura b sẽn pa toeemã la Alkʋrãanã), A Tẽn-tʋʋmbã, yaoolem daarã (bʋʋdã raare) la sẽn togs n gãnde, a wẽng la a sõma. Yʋʋr-kãngã võor sɩd-sɩdã toogame n na n bãng ne a sɩngrã võore, la nin tõe n wʋm-a ne yam sẽn tʋʋlg n kẽ pʋgẽ."
+  },
+  "7": {
+    "m": "Wilb Naaba",
+    "d": "Yẽ la Soab ning sẽn so A bõn-naandsã ne A pãng sẽn gũbg bũmb fãa; bũmb ka be dũni wã pʋgẽ bɩ yaoolem raarã pʋgẽ sẽn tõe n zoe n yi A tʋlsmã."
+  },
+  "8": {
+    "m": "Zɩslem Naaba / Pãng-kɛgeng Soaba",
+    "d": "A waoogame ne A pãng la A kãsenga. El-Aziz võor yaa me Soab ning sẽn yaa noog la toog A bõn-naandsã nifẽ. A pa bõn-naand baa a ye yamb ye, la bõn-naand baa a ye pa tõe n yeel-A A sẽn na n maane."
+  },
+  "9": {
+    "m": "Modgr Naaba",
+    "d": "Waoogr Soaba, pãng fãa Soaba ne A kãsengã la A pãng sẽn ka tar tɩɩsgo. A sã n sãam wẽg-n-dɛdbã (wẽng maandbã la zũnuub rãmbã), A bʋʋdã yaa tɩrg sɩd-sɩda."
+  },
+  "10": {
+    "m": "Waoog-m-meng Naaba",
+    "d": "Yẽ la Soab ning sẽn yɩɩd A bõn-naandsã; bõn-naand baa a ye ka tar sor n wilg tɩ yẽ yaa kãsenga ye."
+  },
+  "11": {
+    "m": "Naanda",
+    "d": "Bũmb fãa Naanda, sẽn vɩ la sẽn ki, sẽn kẽnd la sẽn ka kẽnd."
+  },
+  "12": {
+    "m": "Yẽbgda (Tɩrg Naanda)",
+    "d": "Yẽ la Soab ning sẽn zẽk A bõn-naandsã n yi tudgr la kõnt-kõnt fãa."
+  },
+  "13": {
+    "m": "Naaneg Kʋmda (Neng-kõta)",
+    "d": "Yẽ la Soab ning sẽn kõt bõn-naand fãa a neng la a ziirã, pʋgẽ la yĩngri. Larab-goam kʋdmẽ wã, gom-kãng võor yaa sẽn kʋʋmd bõn-naandse, la Larab-goam paalgẽ wã a võor yaa sẽn naand bũmb neng."
+  },
+  "14": {
+    "m": "Yaafda",
+    "d": "Yẽ la Soab ning sẽn yaafd A sẽn rat bũmb n kõ A sẽn rat a soaba."
+  },
+  "15": {
+    "m": "Tõogr Naaba",
+    "d": "Yẽ la Soab ning sẽn tõe n kɩt tɩ bõn-naandsã fãa sak A tʋlsmã."
+  },
+  "16": {
+    "m": "Kũun Kõta",
+    "d": "Yẽ la Soab ning sẽn kõt wʋsg n pa baood bũmb n lebs ye"
+  },
+  "17": {
+    "m": "Arzɛk Kõta",
+    "d": "Yẽ la Soab ning sẽn bʋʋd n kõ bõn-naand fãa a sẽn dat bũmbu."
+  },
+  "18": {
+    "m": "Pakda",
+    "d": "Yẽ la Soab ning sẽn yaa A yembr n mi beoog daar la bũmb sẽn solg pakr-dãmbã, ne A bãngr la A yam. Yʋʋr-kãngã naagdame wʋsg ne yʋʋr ning sẽn pʋgdã \"Al-‘Alīm\"."
+  },
+  "19": {
+    "m": "Bũmb fãa Mita",
+    "d": "Yẽ la Soab ning bũmb pa tõe n solg A ye, bala A mii bũmb fãa la A bãngd bũmb fãa."
+  },
+  "20": {
+    "m": "Yõkda",
+    "d": "Yẽ la Soab ning sẽn yõkd A neerã ne yam."
+  },
+  "21": {
+    "m": "Yalgda",
+    "d": "Yẽ la Soab ning sẽn yalgd A neerã, n paasd-a la A wʋsgd-a ne yam."
+  },
+  "22": {
+    "m": "Sigsda",
+    "d": "Yẽ la Soab ning sẽn bʋʋd tɩ wẽg-n-dɛdbã la waoog-m-mens rãmbã paam yãnde la namsgo."
+  },
+  "23": {
+    "m": "Zẽkda",
+    "d": "Yẽ la Soab ning sẽn zẽkd neda, n zẽkd a waoogr la a zĩig la a yʋʋre, dũni wã pʋgẽ la yaoolem raarã."
+  },
+  "24": {
+    "m": "Waoogr Kõta",
+    "d": "Soab ning sẽn kõt waoogr la yõod sẽn yaa toogo."
+  },
+  "25": {
+    "m": "Yãnd Kõta",
+    "d": "Yẽ la Soab ning sẽn tõe n kõ yãnde la n sigs pãng-soab fãa."
+  },
+  "26": {
+    "m": "Wʋmda",
+    "d": "Yẽ la Soab ning sẽn wʋmd koɛɛg fãa la zuubu fãa A naamã pʋgẽ, sẽn yit bõn-naand fãa nengẽ, la sẽn kelgd A bõn-naandsã pʋʋsg-bʋʋdu n leokd-ba."
+  },
+  "27": {
+    "m": "Neta",
+    "d": "Yẽ la Soab ning bũmb sẽn beẽ maa sẽn watẽ pa tõe n solg A ye, A pa tʋlsd nifu, bũmb a to bɩ yĩnga noor ye."
+  },
+  "28": {
+    "m": "Bʋʋd Naaba",
+    "d": "Yẽ la Soab ning sẽn bʋʋd n welgd bõn-naandsã sʋka, dũni wã pʋgẽ la yaoolem raarã, la sẽn kɩtd tɩ tẽeg-tɩrg be b sʋka; ned a to pa tõe n bʋ b sʋk ye; la yaoolem raarã bʋʋdã na n yɩɩ tẽeg-tɩrg sɩd-sɩda."
+  },
+  "29": {
+    "m": "Tẽeg-tɩrg Naaba",
+    "d": "Yẽ la Soab ning sẽn yɩlg ne wẽgr la modgr buud fãa."
+  },
+  "30": {
+    "m": "Bʋg-bʋg Soaba",
+    "d": "Yẽ la Soab ning sẽn kõt A bõn-naandsã A bʋg-bʋglem la A neerã."
+  },
+  "31": {
+    "m": "Kibar-mini Naaba",
+    "d": "Yẽ la Soab ning bũmb fãa sẽn beẽ sɩd-sɩdã pa tõe n solg A ye; bũmb baa fʋɩ pa yiisd A ye, bũmbã fãa bɩ a pʋʋsã fãa; la ned sẽn tẽed t'a tõe n solg bũmb n yi Naand ning sẽn naan bũmb fãa, yaa menemd la kɩfr-lebgo."
+  },
+  "32": {
+    "m": "Yam-yalem Soaba",
+    "d": "Yẽ la Soab ning A sugr ne zũnuub rãmbã kɩfrã yɩɩda tagsg fãa (b tõe n yaaf-b me)."
+  },
+  "33": {
+    "m": "Waooglem Naaba",
+    "d": "Yʋʋr-kãngã toog n lebgame, bala a tara võor wʋsg sẽn pa yembre, la d tõe n yeel woto: \"Al-Adhīm\" yaa Soab ning sẽn waoog n yaa kãsenga, sẽn yɩlg ne kõnt-kõnt fãa sẽn yaa yĩnga wall dũni bũmbu."
+  },
+  "34": {
+    "m": "Yaafg-kɛgeng Soaba",
+    "d": "Yẽ la Soab ning sẽn yaafd wʋsg naoor wʋsgo."
+  },
+  "35": {
+    "m": "Barka Keoor Kõta",
+    "d": "Yẽ la Soab ning sẽn kõt A yembsã keoor ne b tũudmã, baa a sã n yaa nana."
+  },
+  "36": {
+    "m": "Zẽkr-Naaba",
+    "d": "Yẽ la Soab ning sẽn zẽk A sẽn naan bũmb fãa zugu, zẽkr sẽn zems la tagsg sẽn ka tõe n tãag-a."
+  },
+  "37": {
+    "m": "Kãsem Naaba",
+    "d": "Kãsengã: Yẽ la Soab ning sẽn yɩɩd A bõn-naandsã ne kãsem sẽn yaa Yẽ bal n mi."
+  },
+  "38": {
+    "m": "Gũusda",
+    "d": "Yẽ la Soab ning sẽn gũusd la sẽn bĩngd A neerã."
+  },
+  "39": {
+    "m": "Rɩɩb Kõta",
+    "d": "Larab-goam kʋdmẽ wã gom-kãng menema; a toog n lebg baa ne Larab-goam paalgo. A võor tõe n yaa: Yẽ la Soab ning A sã n bʋʋd, A pa bas baa bũmb fʋɩ ye, baa sẽn yaa bilfu."
+  },
+  "40": {
+    "m": "Geelda / Sek-m-meng Soaba",
+    "d": "Yẽ la Soab ning sẽn na n geel A bõn-naandsã tʋʋmã fãa, n pa yĩmd la n pa tudgd ye."
+  },
+  "41": {
+    "m": "Zɩsg Naaba",
+    "d": "Yẽ la Soab ning sẽn yɩlg tɩ b ra makd-A ne A bõn-naandsã ye, la A pa wõnd b ye."
+  },
+  "42": {
+    "m": "Kũun Naaba / Waoogr Soaba",
+    "d": "Yẽ la Soab ning sẽn pid A bõn-naandsã ne A kũuni."
+  },
+  "43": {
+    "m": "Ges-n-gũus Naaba",
+    "d": "Yẽ la Soab ning sẽn gesd la sẽn get A sẽn naan bũmb fãa (la bõn-naandsã tʋʋmã me yaa A naanego)."
+  },
+  "44": {
+    "m": "Pʋʋsg-bʋʋdu Leokda",
+    "d": "Yẽ la Soab ning sẽn leokd A bõn-naandsã pʋʋsg-bʋʋdu, A sã n tʋll la A sẽn tʋll soaba."
+  },
+  "45": {
+    "m": "Yalem Naaba",
+    "d": "Yʋʋr-kãngã Larab-goamẽ võor yaa: sẽn yalg wʋsgo; la d sã n gomd Wẽnd yelle, a võor yaa tɩ A pid zĩig fãa la A gũbg bũmb fãa ne sor ning Yẽ bal sẽn mi."
+  },
+  "46": {
+    "m": "Bʋʋd-Mita",
+    "d": "Yẽ la Soab ning A bʋʋd-yamã yikda yam fãa sẽn tar bãngre la tagsgo."
+  },
+  "47": {
+    "m": "Nonglem Naaba",
+    "d": "Gom-kãng Larab-goamẽ võor yaa: Soab ning sẽn pẽneg A nong-n-taar ne yolsgo, nimbãanega la neere; la ned sã n karem yʋʋr-kãng \"Alkʋrãanã\" pʋgẽ, a wʋmda võor a taab sẽn toog n togs ne goama. D tõe n yeel woto: Soab ning sẽn pẽnegd A yembsã ne nimbãanega baa b sã n zãag b mens n yi A nengẽ la b pa pẽgd-A."
+  },
+  "48": {
+    "m": "Yɩɩdlem Naaba / Waoogr Soaba",
+    "d": "Yẽ la Soab ning b sẽn pẽgd-A, sẽn loog wã, rũndã la wakat fãa."
+  },
+  "49": {
+    "m": "Kũ-rãmb Vʋʋgda",
+    "d": "Yẽ la Soab ning sẽn vʋʋgd kũ-rãmba la sẽn kõt vɩɩm A sẽn tʋll bũmb pʋgẽ, baa yaa ninsaalba, rũmsa, maa tẽng bala."
+  },
+  "50": {
+    "m": "Kaset Naaba",
+    "d": "Kasetã: Wẽnd yaa kaset sẽn yɩɩd fãa la sẽn zems zãng ne bũmb fãa sẽn yɩɩ A naamã pʋgẽ, ne kaset-vẽenese, sẽn ka tar kõnt-kõnt baa fʋɩ."
+  },
+  "51": {
+    "m": "Sɩd Naaba",
+    "d": "Yẽ la Soab ning sẽn so sɩd sẽn zems zãngã."
+  },
+  "52": {
+    "m": "Bũmb fãa Bobenda",
+    "d": "Yẽ la Soab ning sẽn gũusd bõn-naandsã rɩɩbo, la b vɩɩmã zãng pa tõe n solg A ye"
+  },
+  "53": {
+    "m": "Pãng Naaba",
+    "d": "Pãng Soabã: Wẽnd la pãng soab sẽn yɩɩd fãa, A pãngã ka tar tɩɩsgo, la b pa togsd-a wa yĩng pãng ye."
+  },
+  "54": {
+    "m": "Pãng-kɛgeng Soaba",
+    "d": "Sẽn yãnes-a-meng wã: Pãng sẽn zems ne Yẽ, sẽn ka tar tɩɩsgo, sẽn pa yõsgd ye, sẽn ka tar bɛɛd-bɛɛdo, sẽn pa yãsd la sẽn pa kɩtd ye, la bũmb baa a ye pa tõe n booga."
+  },
+  "55": {
+    "m": "Sõngda (Zoa)",
+    "d": "Yẽ la Soab ning sẽn gũusd A yemb sẽn kõ sɩdɑ; rẽ n so tɩ Nabiyaam-dãmbã la neb nins sẽn pʋgd-bã yaa \"neb b sẽn gũusã\", bala b wĩnisa-b sor n tʋg sẽn yaa tilae wã, ne Soab ning sẽn kɩt tɩ b beẽ wã sõngre, rẽ yaa Wẽnde"
+  },
+  "56": {
+    "m": "Pẽgr Naaba",
+    "d": "Yẽ la Soab ning sẽn zems ne barka, pẽgre la yɩlgr n yɩɩd ned fãa"
+  },
+  "57": {
+    "m": "Geelda",
+    "d": "B lebgda-a tɩ \"geelda\", la a võor yaa Soab ning sẽn geel bõn-naand fãa, tʋʋm fãa, la tom-tom fãa A naamã pʋgẽ, la bũmb baa fʋɩ pa yiisd A bãngrã ye"
+  },
+  "58": {
+    "m": "Sɩngda",
+    "d": "Yẽ la Soab ning sẽn sɩngd bũmb sẽn ka ra be, n pa tar makr ye, rẽ yaa Soab ning sẽn naand bõn-naandse"
+  },
+  "59": {
+    "m": "Lebsda",
+    "d": "Yẽ la Soab ning sẽn lebsd sẽn vɩ wã kũumẽ vɩɩm poore, la sẽn lebsd kũ-rãmbã vɩɩmẽ kũum poore"
+  },
+  "60": {
+    "m": "Vɩɩm Kõta",
+    "d": "Yẽ la Soab ning sẽn kõt vɩɩm koom-zũnd (maniyy) sẽn ka tar sɩɩga, n kɩtd t'a lebg vɩɩm-soaba, la sẽn kõt ninsaalbã, zĩnã la Malɛgsã yĩnsã vɩɩm ne b sɩɩsã lebsg vʋʋgr daarã"
+  },
+  "61": {
+    "m": "Kũum Kõta",
+    "d": "Yẽ la Soab ning sẽn kʋʋd vɩɩm-rãmba la sẽn sãamd dũni wã pãng-rãmbã pãng ne kũumã"
+  },
+  "62": {
+    "m": "Vɩta",
+    "d": "Vɩta: Yẽ la Soab ning sẽn pa wa n beẽ ye la A beẽ, la A tara vɩɩm (hayaat) sẽn pa wõnd bõn-naandsã vɩɩm sẽn yaa sɩɩga, nemdo la zɩɩm sẽn naag taab ye. Imaam At-Tahawiyy yeelame a gaf ning sẽn gomd sɩd-kõobã yellã pʋgẽ tɩ: \"ned ning sẽn kõ Wẽnd togs-n-taar ne võor ning b sẽn togsd ninsaalba, yaa kɩfre\""
+  },
+  "63": {
+    "m": "Maan-m-toor Soaba",
+    "d": "Yẽ la Soab ning sẽn beẽ, sẽn duumda, sẽn pa toeemd ye, la sẽn ka beebo bɩ sãoong ne-A, la bõn-naandsã tʋʋm sẽn so-A la A sẽn naand-a wã pa wẽgd-A baa fʋɩ"
+  },
+  "64": {
+    "m": "Paamda",
+    "d": "Yẽ la Soab ning sẽn ka tar baa bũmb fʋɩ tʋlsem, la tʋlsem bɩ bũmb kãnde pa paamd-A ye"
+  },
+  "65": {
+    "m": "Kũun-kɛgeng Soaba",
+    "d": "Yẽ la Soab ning sẽn yɩɩd ned fãa, la sẽn kõt neer sẽn ka sõore, wʋsg-wʋsgo, n pa baood keoor ye"
+  },
+  "66": {
+    "m": "A Yembr Naaba",
+    "d": "A Yembrã: Yẽ la Soab ning sẽn ka tar wõnda, A Meng pʋgẽ bɩ A Tʋʋmẽ bɩ A Togs-n-taarẽ. Bũmb baa fʋɩ pa wõnd-A ye"
+  },
+  "67": {
+    "m": "Yend Tãa",
+    "d": "A Yembrã: Yẽ la Soab ning yembr sẽn yaa A togs-n-taare"
+  },
+  "68": {
+    "m": "Tikr-Naaba",
+    "d": "Yẽ la Soab ning d sẽn tõe n tik yell fãa pʋgẽ la d boond-A d tʋlsem fãa yĩnga; A ka tar kamba, A ka tar roagdba, A ka tar wõnda wall sẽn zems ne-A, wa Al-Hakim sẽn wilgã; A pa tʋls baa bũmb fʋɩ, la bũmb fãa tʋlsda Yẽ n na n beẽ, la a taaba."
+  },
+  "69": {
+    "m": "Tõoda",
+    "d": "Yẽ la Soab ning sẽn ka tar yõsgre, A pãngã ka tar tɩɩsgo la a so bõn-naandsã fãa, la bũmb baa fʋɩ pa tõe n yõsg-A ye"
+  },
+  "70": {
+    "m": "Tõog-m-meng Soaba",
+    "d": "Yẽ la Soab ning sẽn tõe bũmb fãa la A tõogã ka tar tɩɩsgo"
+  },
+  "71": {
+    "m": "Taoor-Kɩtda",
+    "d": "Yẽ la Soab ning sẽn yɩlg ne bõn-naandsã togs-n-taar la sẽn yɩɩd bõn-naand fãa; Soab ning sẽn bʋʋd yɛlã yaoog yaoogre, n yaoogd bũmb kẽer nebã nifẽ ne sẽn togs n gãnde, la n kõt bũmb fãa a yõodo, a zĩigã, a wakatã la a togs-n-taar sẽn zems ne yam"
+  },
+  "72": {
+    "m": "Poor-Kɩtda",
+    "d": "Yẽ la Soab ning sẽn yɩlg ne bõn-naandsã togs-n-taar la sẽn yɩɩd bõn-naand fãa; Soab ning sẽn rat tɩ yɛlã maan bɛɛlem, n kɩtd tɩ bũmb kẽer zĩnd nebã nifẽ ne sẽn togs n gãnde, la n kõt bũmb fãa a yõodo, a zĩigã, a wakatã la a togs-n-taar sẽn zems ne yam (ges no 71)"
+  },
+  "73": {
+    "m": "Rẽenema",
+    "d": "Rẽenemã: Yẽ la Soab ning sẽn ra beẽ bõn-naandsã ka ra be, n ka tar sɩngre la n ka tar wakate; Soab ning sẽn yɩlg ne b sẽn naane, ne togs-n-taar-paal sẽn puk la toeembo, Soab ning sẽn beẽ n pa wa n beẽ ye"
+  },
+  "74": {
+    "m": "Yaoolema",
+    "d": "Yaoolemã: Yẽ la Soab ning sẽn beẽ n ka tar kɩdgre, la bõn-naandsã sãamd wakat fãa; Yẽ la Soab ning sẽn duumda, sẽn sãamd la sẽn yɩlg ne sãoong la togs-n-taar a yembr maa a wʋsg menemdo; Soab ning sẽn beẽ, tɩ sɛɛb la sãoong yell pa paamd-A ye"
+  },
+  "75": {
+    "m": "Sẽn Vẽnega",
+    "d": "Yẽ la Soab ning A sẽn beẽ wã vẽnegd bũmb fãa pʋgẽ ne kaset-dãmba, pãng la naam pʋgẽ, la pa wa sẽn be yĩng pʋgẽ, zĩig, neng la woto ye"
+  },
+  "76": {
+    "m": "Sẽn be Pʋgẽ",
+    "d": "Yẽ la Soab ning sẽn yɩlg ne bõn-naandsã tagsgã sẽn baood n kõ Naandã ninsaalb bɩ bõn-naandsã togs-n-taare, la Soab ning sẽn naand bõn-naandsã togs-n-taar la b nengã"
+  },
+  "77": {
+    "m": "Bũmb fãa Soaba",
+    "d": "Yẽ la Soab ning sẽn so bũmb fãa, sẽn naafd-a la sẽn gũusd-a, la sẽn naand bũmb fãa ne yam"
+  },
+  "78": {
+    "m": "Zẽk-m-meng Soaba",
+    "d": "Yẽ la Soab ning sẽn yɩlg ne bõn-naandsã togs-n-taare, la A pãng sẽn so bõn-naandsã ka tar tɩɩsgo"
+  },
+  "79": {
+    "m": "Manegr Naaba",
+    "d": "Yẽ la Soab ning sẽn tõe n kõ sɩd-kõobo la barka bõn-naandsã fãa, la b pʋgẽ, kẽer pẽgda la kẽer pa pẽgd ye: rẽenem rãmbã b boondame tɩ Ɩslaam rãmba bɩ sɩd-kõtba, la a taabã b boondame tɩ sẽn pa Ɩslaam rãmba bɩ sẽn pa sɩd-kõtba"
+  },
+  "80": {
+    "m": "Tuubg Rɛɛgda",
+    "d": "Yẽ la Soab ning sẽn yaafd neb nins sẽn tuubdẽ, naoor fãa b sẽn tuubdẽ"
+  },
+  "81": {
+    "m": "Yaoob Lebsda",
+    "d": "Yẽ la yaoob lebsda"
+  },
+  "82": {
+    "m": "Yaaf-n-bas Soaba",
+    "d": "Yẽ la Soab ning sẽn basd zũnuubu n yaafd-a, la sẽn bĩngd yel fãa sẽn wõnd tɩ tẽeb ka be pʋgẽ, kɩlẽng sẽn tʋgd waoogre, rɩɩbo la barka, bɩ tuubg sẽn yaa ne yaoogo"
+  },
+  "83": {
+    "m": "Nimbãan-kɛgeng Soaba",
+    "d": "Yẽ la Soab ning sẽn tõe n kõ neer wʋsg-wʋsgo n pa baood keoor la n pa tʋlsd ye"
+  },
+  "84": {
+    "m": "Naam fãa Soaba",
+    "d": "Yẽ la Soab ning sẽn naand la sẽn kõt naam fãa, pãng, arzɛk la pãng kãsems b sẽn kõ bõn-naand kẽere dũni wã pʋgẽ, ne sẽn togs n gãnde"
+  },
+  "85": {
+    "m": "Waoogr la Kũun Soaba",
+    "d": "Rẽ võor yaa tɩ Wẽnd la Soab ning sẽn yɩɩd ned fãa sɩd-sɩda, la kaset-dãmbã fãa wilgdame n kɩɩsd a kɩɩsgo, rẽnd ka sõma ne zɩlb n kɩɩs yell-kãngã ye; Yẽ la Soab ning sẽn pidsd neb nins sẽn wʋm yell-kãngã ne barka, b sẽn na n paam tũudum, n tõog la n paam sor-tɩrg bʋʋdã raare"
+  },
+  "86": {
+    "m": "Tẽeg-tɩrg Bʋʋda",
+    "d": "Yẽ la Soab ning sẽn bʋʋd ne tẽeg-tɩrg sẽn yɩɩd fãa, Soab ning sẽn yɩlg ne wẽgr la modgr buud fãa, la ned baa a ye pa sokd-A sokre ye"
+  },
+  "87": {
+    "m": "Tigimsda",
+    "d": "Yẽ la Soab ning sẽn na n tigims bõn-naandsã daar ning sik-sik sẽn ka be a pʋgẽ, rẽ yaa bʋʋdã raare"
+  },
+  "88": {
+    "m": "Sek-m-meng Soaba",
+    "d": "Yẽ la Soab ning sẽn ka tʋlsd bõn-naandsã ye, la A bõn-naandsã pa tõe n bas al-Ghaniyy ye [Yẽ la Soab ning sẽn kɩt tɩ b beẽ, n bĩngd-b vɩɩmẽ la n toeemd-b wakat fãa]"
+  },
+  "89": {
+    "m": "Sekr Kõta",
+    "d": "Yẽ la Soab ning sẽn pidsd bõn-naandsã tʋlsem la sẽn kõt-b b rɩɩbo"
+  },
+  "90": {
+    "m": "Wẽng Gɩdgda",
+    "d": "Yẽ la Soab ning sẽn bʋʋd bõn-naand fãa a tõogo la a gũudum, la Soab ning b sẽn segd n gũus b mens wakat fãa ne sẽn togs n gãnde"
+  },
+  "91": {
+    "m": "Nams Naanda",
+    "d": "Yẽ la Soab ning sẽn tõe n wa ne wẽng ning sẽn segd n paam bõn-naand ne sẽn togs n gãnde, tɩ ned pa tõe n gɩdg ye"
+  },
+  "92": {
+    "m": "Naf Kõta",
+    "d": "Yẽ la Soab ning sẽn tõe n wa ne naf ning bõn-naand sẽn segd n paam ne sẽn togs n gãnde, tɩ ned pa tõe n gɩdg ye"
+  },
+  "93": {
+    "m": "Vẽenem",
+    "d": "Vẽenemã: Yẽ la Soab ning sẽn wĩnisd neb nins makr sẽn yõk n tʋg b sẽn baoodã n kɩtd-b sor-tɩrgẽ ne sẽn togs n gãnde; Wẽnd la Soab ning sẽn wĩnisd sɩd-kõtbã n tʋg sɩd-kõobã vẽenmẽ, sẽn naand vẽenem, la A pa vẽenem sẽn yaa bõn-naand ye"
+  },
+  "94": {
+    "m": "Sor-wĩnisda",
+    "d": "Yẽ la Soab ning sẽn bʋʋd tɩ bõn-naand kẽer paam sor-tɩrg la b bãng tɩrlem"
+  },
+  "95": {
+    "m": "Naand sẽn ka to",
+    "d": "Yẽ la Soab ning sẽn kɩt tɩ bõn-naandsã la dũni wã beẽ, pa ne bũmb sẽn da reng n beẽ bɩ makr sẽn deng ye, la sẽn ka tar sẽn deng-A, makre, bɩ sẽn wõnd-a"
+  },
+  "96": {
+    "m": "Kaal-n-duum Soaba",
+    "d": "Yẽ la Soab ning A sẽn beẽ wã ka sãoong la toeemb ye, la yam sẽn yaa sõma pa tõe n kɩɩs-a ye"
+  },
+  "97": {
+    "m": "Faadda",
+    "d": "Yẽ la Soab ning sẽn beẽ n pa toeemd ye, la bõn-naandsã sãamd"
+  },
+  "98": {
+    "m": "Sor-tɩrg Wĩnisda",
+    "d": "Yẽ la Soab ning sẽn wĩnisd bõn-naandsã n tʋg b naf sẽn be zĩig ning"
+  },
+  "99": {
+    "m": "Sugr-kɛgeng Soaba",
+    "d": "Yẽ la Soab ning sẽn yaoogd zũnuub rãmbã namsgã, n geegd ned fãa sokr n tãag daar ning sẽn tõ, la A kõt-b sor la wakat n tãag wakat ning b fãa sẽn pa mi a raarã."
+  }
+}

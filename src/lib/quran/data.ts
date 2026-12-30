@@ -46,7 +46,8 @@ export function surahName(lang: Locale, n: number): string {
   const s = SURAHS[n - 1];
   if (!s) return "";
   if (lang === "ar") return s.ar;
-  if (lang === "en" || lang === "ms") return s.lat || s.ar;
+  // Latin transliteration, as the app (surahLocale: name_en for these languages)
+  if (["en", "ms", "pt", "yo", "tl", "nl", "ff", "bm", "mos", "aa", "rw", "rn", "ak", "ln", "mdh", "ceb", "vi", "sv", "ro", "hr", "lt"].includes(lang)) return s.lat || s.ar;
   return s.names[lang] || s.ar;
 }
 

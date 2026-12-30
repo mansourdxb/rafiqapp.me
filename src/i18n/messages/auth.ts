@@ -1,6 +1,8 @@
 // Login / sign-up / profile copy. The app's own wording (alm.auth.*, alm.profile.*) comes from
 // appT(); this file holds only what the app doesn't have.
-import type { Locale } from "../config";
+import type { Locale, LocaleA, LocaleB } from "../config";
+import { authA } from "./added/auth.A";
+import { authB } from "./added/auth.B";
 
 export type AuthMsgs = {
   loginTitle: string;
@@ -57,7 +59,7 @@ export type AuthMsgs = {
   };
 };
 
-export const auth: Record<Locale, AuthMsgs> = {
+const auth32: Omit<Record<Locale, AuthMsgs>, LocaleA | LocaleB> = {
   en: {
     loginTitle: "Log in",
     loginMeta: "Sign in to Rafiq Al Muslim with Google or your email to see your khatmas, deeds and benefits synced from the app.",
@@ -1723,3 +1725,5 @@ export const auth: Record<Locale, AuthMsgs> = {
     },
   },
 };
+
+export const auth: Record<Locale, AuthMsgs> = { ...auth32, ...authA, ...authB };

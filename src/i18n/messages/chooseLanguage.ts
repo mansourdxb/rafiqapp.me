@@ -1,7 +1,9 @@
-import type { Locale } from "../config";
+import type { Locale, LocaleA, LocaleB } from "../config";
+import { chooseLanguageA } from "./added/chooseLanguage.A";
+import { chooseLanguageB } from "./added/chooseLanguage.B";
 
 /** "Choose your language", shown above the home page's language list. */
-export const chooseLanguage: Record<Locale, string> = {
+const chooseLanguage32: Omit<Record<Locale, string>, LocaleA | LocaleB> = {
   ar: "اختر لغتك",
   en: "Choose your language",
   ur: "اپنی زبان منتخب کریں",
@@ -35,3 +37,5 @@ export const chooseLanguage: Record<Locale, string> = {
   gu: "તમારી ભાષા પસંદ કરો",
   my: "သင့်ဘာသာစကားကို ရွေးပါ",
 };
+
+export const chooseLanguage: Record<Locale, string> = { ...chooseLanguage32, ...chooseLanguageA, ...chooseLanguageB };

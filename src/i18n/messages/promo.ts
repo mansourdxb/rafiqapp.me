@@ -1,9 +1,11 @@
 // "Download the app" pop-up shown a few seconds after a visit starts.
-import type { Locale } from "../config";
+import type { Locale, LocaleA, LocaleB } from "../config";
+import { promoA } from "./added/promo.A";
+import { promoB } from "./added/promo.B";
 
-type Promo = { before: string; name: string; after: string; body: string; close: string; later: string };
+export type Promo = { before: string; name: string; after: string; body: string; close: string; later: string };
 
-export const promo: Record<Locale, Promo> = {
+const promo32: Omit<Record<Locale, Promo>, LocaleA | LocaleB> = {
   ar: {
     before: "حمّل تطبيق ",
     name: "رفيق المسلم",
@@ -261,3 +263,5 @@ export const promo: Record<Locale, Promo> = {
     later: "ယခု မလုပ်သေးပါ",
   },
 };
+
+export const promo: Record<Locale, Promo> = { ...promo32, ...promoA, ...promoB };

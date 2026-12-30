@@ -1,0 +1,398 @@
+{
+  "1": {
+    "m": "Àjọkẹ́-ayé",
+    "d": "Ẹni tí Ó fẹ́ ohun rere àti ìkẹ́ fún gbogbo ẹ̀dá Rẹ̀"
+  },
+  "2": {
+    "m": "Àṣàkẹ́-ọ̀run",
+    "d": "Ẹni tí Ó ń ṣe àánú tó pọ̀ jùlọ"
+  },
+  "3": {
+    "m": "Ọba / Olúwa Àìnípẹ̀kun",
+    "d": "Olúwa Ọba, Ẹni tí ìjọba Rẹ̀ pé pérépéré, Ẹni tí ìjọba Rẹ̀ mọ́ kúrò nínú àbùkù"
+  },
+  "4": {
+    "m": "Ẹni Mímọ́ Jùlọ",
+    "d": "Ẹni tí Ó mọ́ kúrò nínú àbùkù kankan, tí kò ní ọmọ, tí kò sì ní alátakò"
+  },
+  "5": {
+    "m": "Orísun Àlàáfíà",
+    "d": "Ẹni tí Ó ń fúnni ní àlàáfíà, ìfọ̀kànbalẹ̀ àti ìdákẹ́rọ́rọ́. Tí a bá ń dárúkọ yìí, a ń kéde àlàáfíà fún ara wa àti fún àwọn tó yí wa ká."
+  },
+  "6": {
+    "m": "Olùfúnni ní ìgbàgbọ́",
+    "d": "Orúkọ yìí jẹ́ àwámárídìí kódà fún àwọn Mùsùlùmí nítorí pé \\\"Al-Mu'min\\\" wá láti inú \\\"Al-iman\\\" tó túmọ̀ sí ìgbàgbọ́, láti ibẹ̀ ni orúkọ \\\"Al-Mu'minoune\\\" ti wá, tó túmọ̀ sí àwọn onígbàgbọ́; òun ni orúkọ tí Al-Ƙur'ān fi ń pe àwọn tó gba nǹkan mẹ́fà gbọ́: ìṣọ̀kan Ọlọ́hun, wíwà àwọn mọ̀lẹ́kà, àwọn tírà mímọ́ (Taorah, Injīl àti Zabūr tí wọn kò yí padà, àti Al-Ƙur'ān), àwọn ànábì, ọjọ́ ìkẹyìn (ọjọ́ ìdájọ́) àti kádàrá, aburú rẹ̀ àti dáadáa rẹ̀. Ìtumọ̀ orúkọ yìí gan-an ṣòro láti tọ́ka sí ní ìtumọ̀ ìpilẹ̀ṣẹ̀ rẹ̀, ṣùgbọ́n a lè lóye rẹ̀ láti ojú ìwòye tó jinlẹ̀ tó sì jẹ́ ti ẹ̀mí."
+  },
+  "7": {
+    "m": "Olùṣọ́",
+    "d": "Ẹni tí Ó jọba lórí ẹ̀dá Rẹ̀ pẹ̀lú agbára Rẹ̀ tí kò lópin ní gbogbo ọ̀nà; kò sí ipò tàbí ọ̀nà kankan ní ayé yìí tàbí ní ọ̀run tó lè bọ́ lọ́wọ́ ìfẹ́ Rẹ̀."
+  },
+  "8": {
+    "m": "Ẹni Iyebíye / Alágbára Jùlọ",
+    "d": "Ẹni Ògo nípa gíga àti títóbi Rẹ̀; Al-Aziz túmọ̀ ní apá kan sí Ẹni tó wọ́n tó sì jẹ́ iyebíye lójú àwọn ẹ̀dá Rẹ̀. Òun kì í ṣe ẹrú ẹ̀dá kankan, kò sì sí ẹ̀dá tó lè pàṣẹ ohun tí Ó máa ṣe fún Un."
+  },
+  "9": {
+    "m": "Olùmúnipá",
+    "d": "Ẹni Títóbi, Alágbára pátápátá nípa títóbi Rẹ̀ àti agbára Rẹ̀ tí kò lópin. Nígbà tí Ó bá pa àwọn alábòsí run (àwọn aláìṣòdodo àti ẹlẹ́ṣẹ̀), Ó ń ṣe ìdájọ́ Rẹ̀ pẹ̀lú òdodo."
+  },
+  "10": {
+    "m": "Ẹni Tó Tóbi Jùlọ",
+    "d": "Ẹni tí Ó ga ju àwọn ẹ̀dá Rẹ̀ lọ; kò sí ẹ̀dá kankan tó ní ẹ̀tọ́ láti sọ pé òun tóbi."
+  },
+  "11": {
+    "m": "Ẹlẹ́dàá",
+    "d": "Ẹlẹ́dàá gbogbo ohun tó wà, alààyè tàbí òkú, èyí tó ń rìn tàbí èyí tó dúró jẹ́ẹ́."
+  },
+  "12": {
+    "m": "Olùṣètò",
+    "d": "Ẹni tí Ó gbé ẹ̀dá Rẹ̀ ga kúrò nínú gbogbo àṣìṣe tàbí àbùkù."
+  },
+  "13": {
+    "m": "Olùyà-àwòrán ẹwà",
+    "d": "Ẹni tí Ó ń fún ẹ̀dá kọ̀ọ̀kan ní ìrísí àti ìwò rẹ̀, láti inú àti láti òde. Nínú èdè Lárúbáwá àtijọ́ tó ti sọnù, ọ̀rọ̀ yìí túmọ̀ ní tààrà sí agbẹ́gilére, nínú èdè Lárúbáwá òde-òní, ó túmọ̀ ní tààrà sí olùṣe-àwòṣe."
+  },
+  "14": {
+    "m": "Aláforíjìn",
+    "d": "Òun ni Ẹni tí Ó ń forí ohun tí Ó bá fẹ́ jìn ẹni tí Ó bá fẹ́."
+  },
+  "15": {
+    "m": "Olùborí",
+    "d": "Òun ni Ẹni tí Ó ní gbogbo agbára láti mú gbogbo ẹ̀dá tẹríba fún ìfẹ́ Rẹ̀."
+  },
+  "16": {
+    "m": "Olùfúnni ní ohun gbogbo",
+    "d": "Òun ni Ẹni tí Ó ń fúnni lọ́pọ̀lọpọ̀ láìgba nǹkan kan padà"
+  },
+  "17": {
+    "m": "Olùpèsè",
+    "d": "Òun ni Ẹni tí Ó ń pín ohun tí ẹ̀dá kọ̀ọ̀kan nílò fún un."
+  },
+  "18": {
+    "m": "Olùṣínà",
+    "d": "Òun ni Ẹni tí Òun nìkan mọ àwọn kọ́kọ́rọ́ ọjọ́ iwájú àti ohun ìkọ̀kọ̀, nípa ìmọ̀ Rẹ̀ àti ọgbọ́n Rẹ̀. Wọ́n sábà máa ń so orúkọ yìí pọ̀ mọ́ orúkọ tó tẹ̀lé e, \"Al-‘Alīm\"."
+  },
+  "19": {
+    "m": "Olùmọ̀ ohun gbogbo",
+    "d": "Ẹni tí kò sí ohun tó lè fara pamọ́ fún, nítorí pé Ó mọ ohun gbogbo, Ó sì ń rí ohun gbogbo."
+  },
+  "20": {
+    "m": "Olùdínkù",
+    "d": "Òun ni Ẹni tí Ó ń dín oore Rẹ̀ kù gẹ́gẹ́ bí ọgbọ́n."
+  },
+  "21": {
+    "m": "Olùtẹ́lọ́rùn",
+    "d": "Òun ni Ẹni tí Ó ń tú sílẹ̀, tí Ó ń ṣe àlékún, tí Ó sì ń ṣe ìlọ́po oore Rẹ̀ gẹ́gẹ́ bí ọgbọ́n."
+  },
+  "22": {
+    "m": "Olùrẹ̀sílẹ̀",
+    "d": "Òun ni Ẹni tí Ó kọ ìrẹ̀sílẹ̀ àti ìyà mọ́ àwọn alábòsí àti àwọn onígbèéraga."
+  },
+  "23": {
+    "m": "Olùgbéga",
+    "d": "Olùgbéga ní ìtumọ̀ gbígbé sókè: Ẹni tí Ó ń gbé ọlá, ipò àti iyì ẹ̀dá ga ní ayé yìí àti ní ọ̀run."
+  },
+  "24": {
+    "m": "Olùfúnni ní ọlá",
+    "d": "Ẹni tí Ó ń fúnni ní ọlá àti iyì iyebíye."
+  },
+  "25": {
+    "m": "Olùdójútì",
+    "d": "Òun ni Ẹni tí Ó lè dójú ti akíkanjú èyíkéyìí, kí Ó sì sọ ọ́ di aláìníyì."
+  },
+  "26": {
+    "m": "Olùgbọ́ ohun gbogbo",
+    "d": "Ẹni tí Ó ń gbọ́ ariwo tàbí ohùn èyíkéyìí nínú ìjọba Rẹ̀ láti ọ̀dọ̀ ẹ̀dá èyíkéyìí, Ẹni tí Ó sì ń gbọ́ àdúà àwọn ẹ̀dá Rẹ̀ láti dá wọn lóhùn."
+  },
+  "27": {
+    "m": "Olùrí ohun gbogbo",
+    "d": "Òun ni Ẹni tí kò sí ohun tó wà tàbí tó ń bọ̀ wá sí ayé tó lè bọ́ lọ́wọ́ Rẹ̀, láìlo ojú, irinṣẹ́ tàbí ẹ̀yà ara rárá."
+  },
+  "28": {
+    "m": "Onídàájọ́",
+    "d": "Òun ni Ẹni tí Ó ń dájọ́, tí Ó sì ń pinnu láàárín àwọn ẹ̀dá ní ayé yìí àti ní ọ̀run, Ẹni tí Ó ń rí sí i pé ẹ̀tọ́ wà láàárín àwọn ẹ̀dá; kò sí ẹlòmíràn tí yóò lè pinnu láàárín wọn kí ó sì dá wọn lẹ́jọ́; ìdájọ́ ọ̀run yóò jẹ́ òdodo pátápátá, yóò sì yẹ."
+  },
+  "29": {
+    "m": "Olùṣòdodo",
+    "d": "Òun ni Ẹni tí Ó mọ́ kúrò nínú gbogbo onírúurú àbòsí àti/tàbí ìnilára."
+  },
+  "30": {
+    "m": "Ẹni Ẹlẹ́gẹ̀ẹ́",
+    "d": "Òun ni Ẹni tí Ó ń fún àwọn ẹ̀dá Rẹ̀ ní ìwà jẹ̀lẹ́ńkẹ́ àti oore Rẹ̀."
+  },
+  "31": {
+    "m": "Olùmọ̀ ohun gbogbo ní àmọ̀dájú",
+    "d": "Òun ni Ẹni tí òtítọ́ ohun gbogbo tó wà kò lè pamọ́ fún, ìyẹn ni òtítọ́ àwọn nǹkan; kò sí kúlẹ̀kúlẹ̀ kan tó bọ́ lọ́wọ́ Rẹ̀, yálà nǹkan náà lódindi tàbí apá rẹ̀ kọ̀ọ̀kan; kí ènìyàn sì sọ pé òun lè fi nǹkan pamọ́ fún Ẹni tí Ó dá ohun gbogbo jẹ́ ìtànjẹ àti àìgbàgbọ́."
+  },
+  "32": {
+    "m": "Onísùúrù",
+    "d": "Òun ni Ẹni tí sùúrù Rẹ̀ lórí àìgbàgbọ́ àwọn ẹlẹ́ṣẹ̀ ju gbogbo èrò lọ (ó ṣeé ṣe kí Ó forí jìn wọ́n)."
+  },
+  "33": {
+    "m": "Ẹni Títóbi Lọ́lá",
+    "d": "Orúkọ yìí ṣòro láti túmọ̀ nítorí pé ó ní ọ̀pọ̀ ọ̀rọ̀ Faransé nínú tí kò ní ìtumọ̀ ẹ̀mí kan náà, ṣùgbọ́n a lè sún mọ́ ọn báyìí: \"Al-Adhīm\" Ẹni tí Ó tóbi, tí Ó lọ́lá, tí títóbi Rẹ̀ jẹ́ ìyanu, tí Ó jìnnà sí àbùkù ara tàbí ti ohun-èlò èyíkéyìí"
+  },
+  "34": {
+    "m": "Aláforíjìn Títóbi",
+    "d": "Òun ni Ẹni tí Ó ń forí jìn lọ́pọ̀lọpọ̀, léraléra."
+  },
+  "35": {
+    "m": "Olùsan-ẹ̀san ìdúpẹ́",
+    "d": "Òun ni Ẹni tí Ó ń fi ìmọrírì Rẹ̀ hàn fún àwọn olùjọsìn, bí iṣẹ́ wọn tilẹ̀ rọrùn láti ṣe."
+  },
+  "36": {
+    "m": "Ẹni Gíga Jùlọ",
+    "d": "Òun ni Ẹni tí Ó ga ju gbogbo ohun tí Ó dá lọ, ní ọ̀nà pípé tí ọkàn kò lè rò."
+  },
+  "37": {
+    "m": "Ẹni Tó Tóbi Jùlọ",
+    "d": "Ẹni Títóbi: Ẹni tí Ó tóbi ju ẹ̀dá Rẹ̀ lọ, títóbi tí Òun nìkan mọ̀."
+  },
+  "38": {
+    "m": "Olùpamọ́",
+    "d": "Òun ni Ẹni tí Ó ń dáàbò bo oore Rẹ̀, tí Ó sì ń pa á mọ́."
+  },
+  "39": {
+    "m": "Olùgbọ́-bùkátà",
+    "d": "Ọ̀rọ̀ yìí wà lára àwọn ọ̀rọ̀ tó ti sọnù nínú èdè Lárúbáwá àtijọ́; ó ṣòro gan-an láti túmọ̀ kódà nínú èdè Lárúbáwá òde-òní. Ó lè túmọ̀ sí: Òun ni Ẹni tí kì í fi kúlẹ̀kúlẹ̀ kankan sílẹ̀ nígbà tí Ó bá ń dájọ́, kódà èyí tó kéré jùlọ."
+  },
+  "40": {
+    "m": "Olùṣírò, Ẹni tó tó",
+    "d": "Òun ni Ẹni tí yóò ka gbogbo iṣẹ́ àwọn ẹ̀dá Rẹ̀ láìgbàgbé àti láìṣe àṣìṣe."
+  },
+  "41": {
+    "m": "Ẹni Ọlọ́lá Ńlá",
+    "d": "Òun ni Ẹni tí Ó mọ́ pátápátá kúrò nínú kí a fi Í wé àwọn ẹ̀dá Rẹ̀ tàbí kí wọ́n jọ Ọ́."
+  },
+  "42": {
+    "m": "Ọ̀làwọ́ Jùlọ, Ẹni Ọ̀wọ̀ Jùlọ",
+    "d": "Òun ni Ẹni tí Ó fi ọ̀làwọ́ Rẹ̀ kún ẹ̀dá Rẹ̀ bámúbámú."
+  },
+  "43": {
+    "m": "Olùṣọ́-ẹ̀ṣọ́",
+    "d": "Òun ni Ẹni tí Ó ń wo, tí Ó sì ń ṣàkíyèsí gbogbo ohun tí Ó dá (iṣẹ́ àwọn ẹ̀dá náà jẹ́ ohun tí Ó dá)."
+  },
+  "44": {
+    "m": "Olùdáhùn àdúà",
+    "d": "Òun ni Ẹni tí Ó ń dáhùn àdúà àwọn ẹ̀dá Rẹ̀ tí Ó bá fẹ́, àti fún ẹni tí Ó bá fẹ́."
+  },
+  "45": {
+    "m": "Ẹni tó gbòòrò, Ẹni Àìlálà",
+    "d": "Orúkọ yìí nínú èdè Lárúbáwá túmọ̀ sí: ẹni tó fẹ̀ lọ́pọ̀lọpọ̀, ṣùgbọ́n nígbà tí a bá fi ṣàpèjúwe Ọlọ́hun, a lóye pé Ó ti kún gbogbo àlàfo, Ó sì ká ohun gbogbo mọ́ ní ọ̀nà tí Òun nìkan mọ̀."
+  },
+  "46": {
+    "m": "Ọlọ́gbọ́n Pípé",
+    "d": "Ẹni tí ọgbọ́n Rẹ̀ ti ya, tí ń ya, tí yóò sì máa ya gbogbo ọkàn tó ní làákàyè lẹ́nu."
+  },
+  "47": {
+    "m": "Olùfẹ́ni Jùlọ",
+    "d": "Ọ̀rọ̀ yìí nínú èdè Lárúbáwá túmọ̀ sí: Ẹni tí Ó ń sún mọ́ olùfẹ́ Rẹ̀ pẹ̀lú àánú, ìkáàánú àti oore; ṣùgbọ́n nígbà tí ènìyàn bá ka orúkọ yìí nínú \"Al-Ƙur'ān\", ó máa ń rí onírúurú ìtumọ̀ ní ìgbà kọ̀ọ̀kan, tí ó ṣòro láti fi ọ̀rọ̀ sọ. A lè gbìyànjú láti túmọ̀ rẹ̀ báyìí: Ẹni tí Ó ń sún mọ́ àwọn ẹrú Rẹ̀ nítorí àánú, bí wọ́n tilẹ̀ ń jìnnà sí I, tí wọn kò sì ń ṣe ìyìn Rẹ̀."
+  },
+  "48": {
+    "m": "Ẹni Ògo, Ẹni Ọlá Jùlọ",
+    "d": "Òun ni Ẹni tí a ń ṣe ògo fún láti ìgbà àtijọ́ àìlópin, nísisìyí àti títí láéláé."
+  },
+  "49": {
+    "m": "Olùgbé-dìde",
+    "d": "Òun ni Ẹni tí Ó ń jí òkú dìde, tí Ó sì ń fi ìyè sínú ohunkóhun tí Ó bá fẹ́, yálà ènìyàn, ẹranko tàbí ilẹ̀ lásán."
+  },
+  "50": {
+    "m": "Ẹlẹ́rìí",
+    "d": "Ẹlẹ́rìí: Allāhu ni ẹlẹ́rìí tó ga jùlọ tí Ó sì pé lórí gbogbo ohun tó ṣẹlẹ̀ nínú ìjọba Rẹ̀, pẹ̀lú ẹ̀rí tó hàn kedere, tí kò ní àbùkù kankan rárá."
+  },
+  "51": {
+    "m": "Òdodo",
+    "d": "Òun ni Ẹni tí Ó ni Òdodo pátápátá."
+  },
+  "52": {
+    "m": "Olùfọkàntán",
+    "d": "Òun ni Ẹni tí Ó ń ṣe onídùúró fún ìjẹ-ìmu àwọn ẹ̀dá, Ẹni tí kò sí ohun kan nínú gbogbo ipò wọn tó lè pamọ́ fún"
+  },
+  "53": {
+    "m": "Olúwa gbogbo agbára",
+    "d": "Alágbára: Allāhu ni Ẹni tó lágbára jùlọ, tó lókun jùlọ; agbára Rẹ̀ kò lópin, a kò sì lè fi àpèjúwe agbára ara ṣàpèjúwe rẹ̀."
+  },
+  "54": {
+    "m": "Ẹni Akíkanjú",
+    "d": "Ẹni Afaradà: ìfaradà tó yẹ Ẹ́, tí kò lópin, tí kì í ṣàárẹ̀, tí àìlera kankan kò bà jẹ́, láìdúró, láìdánudúró, tí kò sí ohun tó lè dín in kù."
+  },
+  "55": {
+    "m": "Aláàbò",
+    "d": "Òun ni Ẹni tí Ó ń pa àwọn ẹrú Rẹ̀ onígbàgbọ́ mọ́; àwọn ànábì àti àwọn tó tẹ̀lé wọn ni \"àwọn ènìyàn tí a pa mọ́\", ní ìtumọ̀ pé a ti tọ́ wọn sọ́nà sí ohun tó jẹ́ ọ̀ranyàn, nípasẹ̀ Ẹni tí Ó mú wọn wà, ìyẹn ni Allāhu"
+  },
+  "56": {
+    "m": "Ẹni Ẹyìn",
+    "d": "Òun ni Ẹni tí Ó yẹ fún ìdúpẹ́, ìyìn àti orin ẹyìn ju ẹnikẹ́ni lọ"
+  },
+  "57": {
+    "m": "Olùkà-ohun gbogbo, Olùkà",
+    "d": "Ní tààrà ó túmọ̀ sí olùkà, ṣùgbọ́n ó túmọ̀ sí Ẹni tí Ó ka gbogbo ẹ̀dá, gbogbo iṣẹ́, gbogbo èérún eruku nínú ìjọba Rẹ̀, tí kò sí ohun tó bọ́ lọ́wọ́ ìmọ̀ Rẹ̀"
+  },
+  "58": {
+    "m": "Olùpilẹ̀ṣẹ̀",
+    "d": "Òun ni Ẹni tí Ó ń fún ohun tí kò sí ní ìbẹ̀rẹ̀, láìsí àpẹẹrẹ tẹ́lẹ̀, ìyẹn ni Ẹni tí Ó ń dá àwọn ẹ̀dá"
+  },
+  "59": {
+    "m": "Olùdá-padà",
+    "d": "Òun ni Ẹni tí Ó ń mú alààyè padà sí ikú lẹ́yìn ìyè, Ẹni tí Ó sì ń mú òkú padà sí ìyè lẹ́yìn ikú"
+  },
+  "60": {
+    "m": "Olùfúnni ní ìyè",
+    "d": "Òun ni Ẹni tí Ó ń fún àdàlù maniyy, ìyẹn omi àtọ̀ tí kò ní ẹ̀mí, ní ìyè, tí Ó sì sọ ọ́ di ẹ̀dá alààyè; Ẹni tí Ó sì ń fún ara àwọn ènìyàn, àlùjànnú àti mọ̀lẹ́kà ní ìyè nípa dídá wọn pọ̀ mọ́ ẹ̀mí wọn nígbà àjíǹde"
+  },
+  "61": {
+    "m": "Olùgba ẹ̀mí",
+    "d": "Òun ni Ẹni tí Ó ń pa àwọn alààyè, Ẹni tí Ó sì ń fi ikú pa agbára àwọn alágbára ayé yìí rẹ́"
+  },
+  "62": {
+    "m": "Alààyè Títí Láé",
+    "d": "Alààyè: Òun ni Ẹni tí kò bẹ̀rẹ̀ sí í wà síbẹ̀ Ó wà, Ẹni tí Ó ní hayah, ìròyìn yìí kì í sì í ṣe ìyè bí hayah àwọn ẹ̀dá tí a fi ẹ̀mí, ẹran ara àti ẹ̀jẹ̀ pa pọ̀ ṣe. Imām At-Tahawiyy sọ nínú ìwé rẹ̀ lórí àdìsọ́kàn pé \"ẹni tí ó bá fi ìròyìn kan fún Allāhu ní ìtumọ̀ tí a lè fi fún ènìyàn, aláìgbàgbọ́ ni\""
+  },
+  "63": {
+    "m": "Ẹni tó dá dúró fúnra Rẹ̀",
+    "d": "Òun ni Ẹni tí Ó wà, tí Ó jẹ́ àìnípẹ̀kun, tí kì í yí padà, Ẹni tí àìsí tàbí ìparun kò kàn, tí ṣíṣàkóso àti dídá iṣẹ́ àwọn ènìyàn kò sì kàn Án ní ọ̀nà kankan"
+  },
+  "64": {
+    "m": "Olùrí-nǹkan",
+    "d": "Òun ni Ẹni tí kò nílò nǹkan kan, tí àìní, àìtó tàbí bùkátà kò kàn Án"
+  },
+  "65": {
+    "m": "Ẹni Ògo",
+    "d": "Òun ni Ẹni tí Ó dára ju ẹnikẹ́ni lọ, Ẹni tí Ó ń fúnni ní àǹfààní àìníye lọ́pọ̀lọpọ̀ láìgba ẹ̀san"
+  },
+  "66": {
+    "m": "Ẹnì kan ṣoṣo",
+    "d": "Àìlẹ́gbẹ́: Òun ni Ẹni tí kò ní ẹlẹgbẹ́, yálà nínú Ẹ̀dá Rẹ̀, nínú Iṣẹ́ Rẹ̀ tàbí nínú Àwọn Ìròyìn Rẹ̀. Kò sí ohun tó jọ Ọ́"
+  },
+  "67": {
+    "m": "Ọ̀kan ṣoṣo",
+    "d": "Ọ̀kan ṣoṣo: Òun ni Ẹni tí ìdáwà jẹ́ ìròyìn Rẹ̀"
+  },
+  "68": {
+    "m": "Olùpèsè Gíga Jùlọ",
+    "d": "Òun ni Ẹni tí a lè gbára lé fún ọ̀rọ̀ èyíkéyìí, tí a lè pè fún gbogbo bùkátà wa; Ẹni tí kò ní ọmọ tàbí òbí, kò ní ẹni tó jọ Ọ́ tàbí ẹlẹgbẹ́, gẹ́gẹ́ bí àlàyé Al-Hakim; Ẹni tí kò nílò nǹkan kan, tí ohun gbogbo sì nílò Rẹ̀ láti wà, àti bẹ́ẹ̀ bẹ́ẹ̀ lọ."
+  },
+  "69": {
+    "m": "Alágbára",
+    "d": "Òun ni Ẹni tí àìlera kò kàn, Ẹni tí agbára Rẹ̀ pé pátápátá tó sì borí gbogbo ẹ̀dá, Ẹni tí kò sí ohun kankan tó lè sọ Ọ́ di aláìlera"
+  },
+  "70": {
+    "m": "Ẹlẹ́dàá gbogbo agbára",
+    "d": "Òun ni Ẹni tí Ó ní agbára lórí ohun gbogbo, Ẹni tí agbára Rẹ̀ kò lópin rárá"
+  },
+  "71": {
+    "m": "Olùṣáájú",
+    "d": "Òun ni Ẹni tí Ó mọ́ kúrò nínú àwọn ìròyìn ẹ̀dá, tí Ó sì dára ju ẹ̀dá èyíkéyìí lọ; Ẹni tí Ó ń pinnu bí àwọn ìṣẹ̀lẹ̀ ṣe máa yára tó, tí Ó ń mú àwọn nǹkan kan yá lójú àwọn ènìyàn gẹ́gẹ́ bí kádàrá, tí Ó sì ń fún nǹkan kọ̀ọ̀kan ní iyì, ipò, àsìkò àti ìròyìn tó yẹ gẹ́gẹ́ bí ọgbọ́n"
+  },
+  "72": {
+    "m": "Olùfalẹ̀",
+    "d": "Òun ni Ẹni tí Ó mọ́ kúrò nínú àwọn ìròyìn ẹ̀dá, tí Ó sì dára ju ẹ̀dá èyíkéyìí lọ; Ẹni tí Ó ń fẹ́ kí àwọn ìṣẹ̀lẹ̀ falẹ̀, tí Ó ń mú àwọn nǹkan kan falẹ̀ lójú àwọn ènìyàn gẹ́gẹ́ bí kádàrá, tí Ó sì ń fún nǹkan kọ̀ọ̀kan ní iyì, ipò, àsìkò àti ìròyìn tó yẹ ẹ́ gẹ́gẹ́ bí ọgbọ́n (wo nọ́mbà 71)"
+  },
+  "73": {
+    "m": "Ẹni Àkọ́kọ́",
+    "d": "Ẹni Àkọ́kọ́: Òun ni Ẹni tí Ó wà láìsí ẹ̀dá, láìní ìbẹ̀rẹ̀ àti láìní àsìkò; Ẹni tí Ó mọ́ kúrò nínú kí a dá A, kúrò nínú kí ìròyìn tuntun yọ, àti kúrò nínú ìyípadà; Ẹni tí Ó wà láìbẹ̀rẹ̀ sí í wà"
+  },
+  "74": {
+    "m": "Ẹni Ìkẹyìn",
+    "d": "Ẹni Ìkẹyìn: Òun ni Ẹni tí Ó wà láìdáwọ́dúró nígbà tí àwọn ẹ̀dá ń parun ní gbogbo ìṣẹ́jú; Ẹni Àìnípẹ̀kun, Ẹni tí Ó ń pa run tí ìparun kò sì kàn Án, tàbí pípòórá ìròyìn kan tàbí jù bẹ́ẹ̀ lọ; Ẹni tí Ó wà láìsí pé èrò òpin àti ìparun kàn Án"
+  },
+  "75": {
+    "m": "Ẹni Gbangba",
+    "d": "Òun ni Ẹni tí wíwà Rẹ̀ hàn nínú ohun gbogbo nípasẹ̀ àwọn ẹ̀rí, láti ojú ìwòye agbára àti ìjọba, kì í ṣe bí ohun tó wà nínú ara kan láti ojú ìwòye ààyè, àwòrán àti bí ó ṣe rí"
+  },
+  "76": {
+    "m": "Ẹni Ìkọ̀kọ̀",
+    "d": "Òun ni Ẹni tí a pa mọ́ kúrò nínú ìtànjẹ àwọn ẹ̀dá tí wọ́n ń gbìyànjú láti fi ìwà ènìyàn tàbí ìwà ẹ̀dá fún Ẹlẹ́dàá, Ẹni tí Ó sì ń dá ìwà àwọn ẹ̀dá àti àwòrán wọn"
+  },
+  "77": {
+    "m": "Olùṣàkóso",
+    "d": "Òun ni Ẹni tí Ó ni ohun gbogbo, tí Ó ń ṣe ètò rẹ̀, tí Ó sì ń darí rẹ̀, Ẹni tí Ó ń dá ohun gbogbo gẹ́gẹ́ bí ọgbọ́n"
+  },
+  "78": {
+    "m": "Ẹni Gíga Jùlọ",
+    "d": "Òun ni Ẹni tí Ó mọ́ kúrò nínú àwọn ìròyìn ẹ̀dá, Ẹni tí agbára Rẹ̀ lórí àwọn ẹ̀dá kò ní ààlà"
+  },
+  "79": {
+    "m": "Olùṣe-rere",
+    "d": "Òun ni Ẹni tí Ó ní agbára láti fún gbogbo ẹ̀dá ní ìgbàgbọ́ àti ìbùkún; lára wọn, àwọn kan ń dúpẹ́, àwọn kan kò dúpẹ́: wọ́n ń pe àwọn àkọ́kọ́ ní Mùsùlùmí tàbí onígbàgbọ́, wọ́n sì ń pe àwọn yòókù ní àwọn tí kì í ṣe Mùsùlùmí tàbí àwọn tí kì í ṣe onígbàgbọ́"
+  },
+  "80": {
+    "m": "Olùtọ́ni sí ìronúpìwàdà",
+    "d": "Òun ni Ẹni tí Ó ń forí jìn àwọn tó ronú pìwàdà ní gbogbo ìgbà tí wọ́n bá ronú pìwàdà"
+  },
+  "81": {
+    "m": "Olùgbẹ̀san",
+    "d": "Òun ni Olùgbẹ̀san"
+  },
+  "82": {
+    "m": "Olùpẹ̀ṣẹ̀rẹ́",
+    "d": "Òun ni Ẹni tí Ó ń pa ẹ̀ṣẹ̀ tì, tí Ó sì ń forí rẹ̀ jìn, Ẹni tí Ó ń pa ilẹ̀kùn ọlá, ìtọ́jú àti ìbùkún mọ́, tàbí ti ìronúpìwàdà kíákíá, nínú gbogbo ipò tó dàbí èyí tí kò ní ìrètí"
+  },
+  "83": {
+    "m": "Oníyọ̀ọ́nú Jùlọ",
+    "d": "Òun ni Ẹni tí Ó lè fúnni ní àǹfààní tó pọ̀ jọjọ láìgba ẹ̀san àti láìsí ọ̀ranyàn"
+  },
+  "84": {
+    "m": "Olúwa / Ọba ohun gbogbo",
+    "d": "Òun ni Ẹni tí Ó ń dá, tí Ó sì ń pín gẹ́gẹ́ bí kádàrá gbogbo ìjọba, àṣẹ, dúkìá àti gbogbo agbára gbígbòòrò tí a fún àwọn ẹ̀dá kan ní ayé yìí"
+  },
+  "85": {
+    "m": "Olúwa Ọlá-ńlá àti Àpọ́nlé",
+    "d": "Ìyẹn ni pé, Allāhu ni Ẹni tí Ó dára ju ẹnikẹ́ni lọ ní òtítọ́, gbogbo ẹ̀rí sì fìdí èyí múlẹ̀, wọ́n sì tako òdì kejì rẹ̀; nítorí náà kò tọ́ láti jiyàn lórí ọ̀rọ̀ yìí, láti sẹ́ ẹ tàbí láti ṣe ọ̀tá sí i; Òun ni Ẹni tí Ó ń fi ìbùkún kún àwọn tó bá lóye èyí, tí wọ́n mọ ìwà mímọ́ gbogbogbò, tí wọ́n bá ṣe àṣeyọrí, tí wọ́n sì rí ìmọ̀nà dáadáa ní Ọjọ́ Ìdájọ́"
+  },
+  "86": {
+    "m": "Olùṣẹ̀tọ́",
+    "d": "Òun ni Ẹni tí Ó ń dájọ́ pẹ̀lú òdodo tó ga jùlọ, Ẹni tí Ó mọ́ kúrò nínú gbogbo onírúurú àbòsí àti ìjẹgàba, Ẹni tí a kò lè bi ní ìbéèrè rárá"
+  },
+  "87": {
+    "m": "Olùkójọ",
+    "d": "Òun ni Ẹni tí Ó ń kó àwọn ẹ̀dá jọ ní ọjọ́ kan tí kò sí iyèméjì nínú rẹ̀, Ọjọ́ Ìdájọ́"
+  },
+  "88": {
+    "m": "Ọlọ́rọ̀",
+    "d": "Òun ni Ẹni tí kò nílò àwọn ẹ̀dá, tí àwọn ẹ̀dá Rẹ̀ kò sì lè ṣe láìsí al-Ghaniyy [Òun ni Ẹni tí Ó mú wọn wà, tí Ó ń pa wọ́n mọ́ nínú wíwà, tí Ó sì ń yí wọn padà nígbà gbogbo]"
+  },
+  "89": {
+    "m": "Olùsọni-dọlọ́rọ̀",
+    "d": "Òun ni Ẹni tí Ó ń tẹ́ bùkátà àwọn ẹ̀dá lọ́rùn, Ẹni tí Ó sì ń mú ìjẹ-ìmu wọn wá fún wọn"
+  },
+  "90": {
+    "m": "Olùdènà aburú",
+    "d": "Òun ni Ẹni tí Ó ń fẹ́ ìṣẹ́gun àti ààbò fún ẹ̀dá kọ̀ọ̀kan, Ẹni tí a gbọ́dọ̀ máa wá ààbò lọ́dọ̀ Rẹ̀ nígbà gbogbo gẹ́gẹ́ bí kádàrá"
+  },
+  "91": {
+    "m": "Ẹlẹ́dàá ohun ìnira",
+    "d": "Òun ni Ẹni tí Ó ní gbogbo agbára láti mú ìnira tí ó gbọ́dọ̀ ṣẹlẹ̀ sí ẹ̀dá kan wá láìsí àyẹ̀sẹ̀, gẹ́gẹ́ bí kádàrá"
+  },
+  "92": {
+    "m": "Olùfúnni ní àǹfààní",
+    "d": "Òun ni Ẹni tí Ó ní gbogbo agbára láti mú àǹfààní tí ẹ̀dá kan gbọ́dọ̀ rí gbà wá láìsí àyẹ̀sẹ̀, gẹ́gẹ́ bí kádàrá"
+  },
+  "93": {
+    "m": "Ìmọ́lẹ̀",
+    "d": "Ìmọ́lẹ̀: Òun ni Ẹni tí Ó ń tọ́ àwọn tí ìdẹwò ń bá jà sọ́nà sí àfojúsùn wọn, tí Ó sì ń fi wọ́n sí ojú ọ̀nà tààrà gẹ́gẹ́ bí kádàrá; Allāhu ni Ẹni tí Ó ń tọ́ àwọn onígbàgbọ́ sí ìmọ́lẹ̀ ìgbàgbọ́, Ó ń dá ìmọ́lẹ̀, Òun kì í sì í ṣe ìmọ́lẹ̀ tó jẹ́ ẹ̀dá lásán"
+  },
+  "94": {
+    "m": "Olùtọ́nisọ́nà",
+    "d": "Òun ni Ẹni tí Ó ń fẹ́ àǹfààní ìmọ̀nà rere àti mímọ òdodo fún àwọn ẹ̀dá kan"
+  },
+  "95": {
+    "m": "Olùpilẹ̀ṣẹ̀ Àìlẹ́gbẹ́",
+    "d": "Òun ni Ẹni tí Ó mú àwọn ẹ̀dá àti ayé yìí wà, kì í ṣe láti inú ohun tó ti wà tẹ́lẹ̀ tàbí ní àwòrán àpẹẹrẹ kan tẹ́lẹ̀, bí kò ṣe láìsí aṣáájú, láìsí àpẹẹrẹ àti láìsí irú rẹ̀ rí"
+  },
+  "96": {
+    "m": "Ẹni Àìnípẹ̀kun",
+    "d": "Òun ni Ẹni tí wíwà Rẹ̀ tí ìparun àti ìyípadà kò kàn, jẹ́ ohun tí làákàyè tó péye gbà, tí kò sì lè sọ òdì kejì rẹ̀"
+  },
+  "97": {
+    "m": "Olùjogún",
+    "d": "Òun ni Ẹni tí Ó wà, tí kì í yí padà nígbà tí àwọn ẹ̀dá ń parun"
+  },
+  "98": {
+    "m": "Atọ́nà Olódodo Jùlọ",
+    "d": "Òun ni Ẹni tí Ó ń tọ́ àwọn ẹ̀dá sí ohun tí ó dára jùlọ fún wọn"
+  },
+  "99": {
+    "m": "Onísùúrù Púpọ̀",
+    "d": "Òun ni Ẹni tí Ó ń sún ìyà àwọn ẹlẹ́ṣẹ̀ síwájú, tí Ó ń ṣètò ìṣirò ẹnì kọ̀ọ̀kan títí di ọjọ́ kan tí a ti yàn, tí Ó sì ń fún wọn ní ìdẹ̀rùn àti àsìkò títí di àkókò kan tí gbogbo wọn kò mọ ọjọ́ rẹ̀."
+  }
+}

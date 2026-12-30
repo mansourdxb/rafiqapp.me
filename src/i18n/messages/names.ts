@@ -1,5 +1,7 @@
 // 99 Names pages (/names/, /names/[n]/). Title/search follow the app (asmaAlHusna.*).
-import type { Locale } from "../config";
+import type { Locale, LocaleA, LocaleB } from "../config";
+import { namesA } from "./added/names.A";
+import { namesB } from "./added/names.B";
 
 export type NamesMessages = {
   title: string;
@@ -421,7 +423,7 @@ const es: NamesMessages = {
   nth: "Nombre {n} de 99",
 };
 
-export const names: Record<Locale, NamesMessages> = { ar, en, ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
+const names32: Omit<Record<Locale, NamesMessages>, LocaleA | LocaleB> = { ar, en, ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
 "az-Latn": {
   title: "Allahın 99 adı",
   verseRef: "Əl-Əraf 7:180",
@@ -528,3 +530,5 @@ export const names: Record<Locale, NamesMessages> = { ar, en, ur, fa, ru, ms, tr
   nth: "နာမတော် 99 ပါးအနက် {n} ပါးမြောက်",
   },
 };
+
+export const names: Record<Locale, NamesMessages> = { ...names32, ...namesA, ...namesB };

@@ -1,0 +1,398 @@
+{
+  "1": {
+    "m": "Ang Napakamaawain",
+    "d": "Siya na nagnanais ng kabutihan at awa para sa lahat ng Kanyang nilikha"
+  },
+  "2": {
+    "m": "Ang Maawain",
+    "d": "Siya na kumikilos nang may lubos na kagandahang-loob"
+  },
+  "3": {
+    "m": "Ang Hari / Ang Walang-hanggang Panginoon",
+    "d": "Ang Soberanong Panginoon, ang May ganap na Paghahari, ang Isa na ang Paghahari ay malaya sa anumang kakulangan"
+  },
+  "4": {
+    "m": "Ang Kabanal-banalan",
+    "d": "Ang Isa na dalisay mula sa anumang kakulangan at malaya sa pagkakaroon ng anak at mga katunggali"
+  },
+  "5": {
+    "m": "Ang Pinagmumulan ng Kapayapaan",
+    "d": "Ang Isa na nagbibigay ng kapayapaan, kapanatagan at katahimikan. Sa pagbanggit sa pangalang ito, ipinapahayag natin ang kapayapaan para sa ating sarili at para sa mga nasa paligid natin."
+  },
+  "6": {
+    "m": "Ang Tagapagpasampalataya",
+    "d": "Ang pangalang ito ay mahiwaga kahit para sa mga Muslim dahil ang \\\"Al-Mu'min\\\" ay nagmula sa salitang \\\"Al-iman\\\" na ang ibig sabihin ay sumampalataya, at mula rito nagmula ang salitang \\\"Al-Mu'minoune\\\" na ang ibig sabihin ay mga mananampalataya. Ito ang tawag ng Qur'an sa mga taong sumasampalataya sa 6 na bagay: ang kaisahan ng Diyos, ang pag-iral ng mga anghel, ang mga banal na kasulatan (ang Torah, ang Ebanghelyo at ang Salmo (Zabor) na hindi binago, at ang Qur'an), ang mga propeta, ang Huling Araw (ang Araw ng Paghuhukom) at ang tadhana, ang masama at mabuti nito. Ang eksaktong kahulugan ng pangalang ito ay napakahirap tukuyin sa orihinal na kahulugan nito ngunit maaaring maunawaan mula sa mas malalim at mas espirituwal na pananaw."
+  },
+  "7": {
+    "m": "Ang Tagapagbantay",
+    "d": "Siya na nangingibabaw sa Kanyang nilikha sa pamamagitan ng Kanyang lubos na kapangyarihan sa lahat ng aspeto; walang kalagayan o aspeto sa mundong ito o sa kabilang buhay ang nakatatakas sa Kanyang kalooban."
+  },
+  "8": {
+    "m": "Ang Mahalaga / Ang Pinakamakapangyarihan",
+    "d": "Ang Maluwalhati sa Kanyang kataas-taasang kapangyarihan at kadakilaan. Ang El-Aziz ay nangangahulugan din, sa isang diwa, ng Isa na mahal at mahalaga sa paningin ng Kanyang mga nilikha. Hindi Siya alipin ng anumang nilikha, at walang nilikhang nag-uutos sa Kanya kung ano ang gagawin."
+  },
+  "9": {
+    "m": "Ang Palasupil",
+    "d": "Ang Napakadakila, ang lubos na makapangyarihan dahil sa Kanyang kadakilaan at walang hangganang lakas. Kapag winawasak Niya ang mga mapang-api (mga di-makatarungan at makasalanan), ipinatutupad Niya ang Kanyang hatol nang may katarungan."
+  },
+  "10": {
+    "m": "Ang Pinakadakila",
+    "d": "Siya na mas mataas sa Kanyang mga nilikha; walang nilikha ang may karapatang mag-angkin ng kadakilaan."
+  },
+  "11": {
+    "m": "Ang Tagalikha",
+    "d": "Ang Lumikha ng lahat ng umiiral, buhay man o patay, gumagalaw man o hindi."
+  },
+  "12": {
+    "m": "Ang Tagapaglalang",
+    "d": "Siya na nag-aangat sa Kanyang nilikha nang higit sa lahat ng kamalian o kakulangan."
+  },
+  "13": {
+    "m": "Ang Tagapag-anyo",
+    "d": "Ang Isa na nagbibigay ng hitsura at anyo sa bawat nilikha, sa loob man o sa labas. Sa sinaunang Arabe, literal na ang ibig sabihin ng salitang ito ay manlililok, at sa makabagong Arabe ay literal na nangangahulugang tagadisenyo."
+  },
+  "14": {
+    "m": "Ang Mapagpatawad",
+    "d": "Siya ang nagpapatawad ng anumang naisin Niya sa sinumang naisin Niya."
+  },
+  "15": {
+    "m": "Ang Tagalupig",
+    "d": "Siya ang Makapangyarihan sa lahat na nagpapasailalim sa buong nilikha sa Kanyang kalooban."
+  },
+  "16": {
+    "m": "Ang Mapagbigay ng Lahat",
+    "d": "Siya ang nagbibigay nang napakalaki nang walang tinatanggap na anumang kapalit"
+  },
+  "17": {
+    "m": "Ang Tagatustos",
+    "d": "Siya ang namamahagi sa bawat nilikha ng kailangan nito."
+  },
+  "18": {
+    "m": "Ang Tagapagbukas",
+    "d": "Siya lamang ang nakaaalam ng mga susi ng hinaharap at ng nakalingid, sa pamamagitan ng Kanyang kaalaman at karunungan. Ang pangalang ito ay madalas na kaugnay ng kasunod na pangalan, \"Al-‘Alīm\"."
+  },
+  "19": {
+    "m": "Ang Maalam sa Lahat",
+    "d": "Ang Isa na walang anumang naitatago sa Kanya, sapagkat alam Niya ang lahat at batid Niya ang lahat."
+  },
+  "20": {
+    "m": "Ang Tagapagpigil",
+    "d": "Siya ang naglilimita sa Kanyang biyaya ayon sa karunungan."
+  },
+  "21": {
+    "m": "Ang Tagapagpaluwag",
+    "d": "Siya ang nagpapalaya, nagdaragdag at nagpaparami ng Kanyang biyaya ayon sa karunungan."
+  },
+  "22": {
+    "m": "Ang Tagapagbaba",
+    "d": "Siya ang nagtatakda sa mga mapang-api at mapagmataas ng kababaan at kaparusahan."
+  },
+  "23": {
+    "m": "Ang Tagapagtaas",
+    "d": "Ang Tagapag-angat, ang Isa na nagtataas ng karangalan, katayuan at dangal ng isang nilalang sa mundong ito at sa kabilang buhay."
+  },
+  "24": {
+    "m": "Ang Tagapagbigay ng Karangalan",
+    "d": "Ang Isa na nagbibigay ng karangalan at mahalagang halaga."
+  },
+  "25": {
+    "m": "Ang Tagapagpahamak",
+    "d": "Siya ang may kakayahang magpahamak at magpababa sa sinumang magiting."
+  },
+  "26": {
+    "m": "Ang Nakaririnig sa Lahat",
+    "d": "Ang Isa na nakaririnig sa anumang ingay o tunog sa Kanyang kaharian mula sa anumang nilikha, at ang Isa na nakikinig sa mga panalangin ng Kanyang mga nilikha upang tugunin ang mga ito."
+  },
+  "27": {
+    "m": "Ang Nakakikita sa Lahat",
+    "d": "Siya ang Isa na walang anumang umiiral o nagkakaroon ng pag-iral ang nakatatakas sa Kanya, nang hindi nangangailangan ng mata, kasangkapan o organo."
+  },
+  "28": {
+    "m": "Ang Hukom",
+    "d": "Siya ang humahatol at nagpapasya sa pagitan ng mga nilikha sa mundong ito at sa kabilang buhay, at Siya ang nagtitiyak ng pagkakapantay-pantay sa pagitan ng mga nilikha; walang iba ang makapagpapasya at makahahatol sa kanila; at ang Paghuhukom sa kabilang buhay ay lubos na makatarungan at angkop."
+  },
+  "29": {
+    "m": "Ang Makatarungan",
+    "d": "Siya ang malaya sa lahat ng uri ng kawalang-katarungan at/o pang-aapi."
+  },
+  "30": {
+    "m": "Ang Mabait",
+    "d": "Siya ang nagkakaloob sa Kanyang mga nilikha ng Kanyang kabaitan at kagandahang-loob."
+  },
+  "31": {
+    "m": "Ang Nakababatid sa Lahat",
+    "d": "Siya ang Isa na hindi maitatago sa Kanya ang katotohanan ng lahat ng umiiral; walang detalye ang nakaliligtas sa Kanya, maging ang kabuuan ng bagay o ang bawat bahagi nito; at ang pag-aakalang maitatago ang anuman sa Isa na lumikha ng lahat ay isang kahibangan at kawalang-pananampalataya."
+  },
+  "32": {
+    "m": "Ang Matimpiin",
+    "d": "Siya ang Isa na ang pagtitiis sa kawalang-pananampalataya ng mga makasalanan ay higit sa lahat ng maiisip (maaaring sila ay patawarin)."
+  },
+  "33": {
+    "m": "Ang Sukdulang Dakila",
+    "d": "Mahirap isalin ang pangalang ito dahil saklaw nito ang ilang salita na hindi magkakapareho ng espirituwal na kahulugan, ngunit maaari itong ilarawan nang ganito: \"Al-Adhīm\" ang Isa na Napakalaki, Marangal at Lubhang Dakila, malayo sa anumang kakulangang pangkatawan o materyal"
+  },
+  "34": {
+    "m": "Ang Lubhang Mapagpatawad",
+    "d": "Siya ang nagpapatawad nang napakalaki nang paulit-ulit."
+  },
+  "35": {
+    "m": "Ang Tagapagpasalamat",
+    "d": "Siya ang nagpapakita ng Kanyang pagpapahalaga sa mga sumasamba, gaano man kadali ang kanilang ginawa."
+  },
+  "36": {
+    "m": "Ang Kataas-taasan",
+    "d": "Siya ang nasa itaas ng lahat ng Kanyang nilikha, nang ganap at hindi maiisip."
+  },
+  "37": {
+    "m": "Ang Malaki",
+    "d": "Ang Dakila: ang Isa na mas dakila kaysa sa Kanyang nilikha, isang kadakilaang Siya lamang ang nakaaalam."
+  },
+  "38": {
+    "m": "Ang Tagapag-ingat",
+    "d": "Siya ang nag-iingat at nangangalaga sa Kanyang biyaya."
+  },
+  "39": {
+    "m": "Ang Tagapagpakain",
+    "d": "Ang salitang ito ay kabilang sa mga nawalang salita ng sinaunang wikang Arabe; napakahirap itong isalin kahit sa makabagong Arabe. Maaaring ang ibig sabihin nito ay: Siya ang Isa na walang nililigtaang detalye kapag Siya ay humahatol, kahit ang pinakamaliit."
+  },
+  "40": {
+    "m": "Ang Tagatuos, Ang Sapat",
+    "d": "Siya ang magbibilang ng lahat ng gawa ng Kanyang mga nilikha nang walang nakalilimutan o pagkakamali."
+  },
+  "41": {
+    "m": "Ang Marilag",
+    "d": "Siya ang lubos na malaya sa pagkakatulad sa Kanyang mga nilikha o sa pagiging tulad nila."
+  },
+  "42": {
+    "m": "Ang Pinakamapagbigay, Ang Pinakapinagpipitagan",
+    "d": "Siya ang bumaha sa Kanyang nilikha ng Kanyang kabutihang-loob."
+  },
+  "43": {
+    "m": "Ang Mapagmasid",
+    "d": "Siya ang nagmamasid at nakakikita sa lahat ng Kanyang nilikha (at ang mga gawa ng mga nilikha ay mga nilikha rin)."
+  },
+  "44": {
+    "m": "Ang Tumutugon sa Panalangin",
+    "d": "Siya ang tumutugon sa mga panalangin ng Kanyang mga nilikha kung naisin Niya at sa sinumang naisin Niya."
+  },
+  "45": {
+    "m": "Ang Sumasaklaw sa Lahat, Ang Walang Hangganan",
+    "d": "Ang pangalang ito sa Arabe ay nangangahulugang: napakalawak, ngunit kapag inilalarawan nito ang Diyos, nauunawaan na pinuno Niya ang bawat kawalan at sinaklaw ang lahat ng bagay sa paraang Siya lamang ang nakaaalam."
+  },
+  "46": {
+    "m": "Ang Ganap na Marunong",
+    "d": "Siya na ang Karunungan ay nakamangha, nakamamangha at makamamangha sa sinumang may malay at matalinong isip."
+  },
+  "47": {
+    "m": "Ang Mapagmahal",
+    "d": "Ang salitang ito sa Arabe ay nangangahulugang: ang Isa na lumalapit sa Kanyang minamahal nang may awa, habag at kabutihan, ngunit kapag binabasa ang pangalang ito sa Qur'an, nadarama sa bawat pagkakataon ang iba't ibang kahulugan na mahirap isalin sa mga salita. Maaari nating subukang isalin ito: ang Isa na lumalapit sa Kanyang mga lingkod dahil sa habag kahit sila ay lumalayo sa Kanya at hindi Siya niluluwalhati."
+  },
+  "48": {
+    "m": "Ang Maluwalhati, Ang Pinakamarangal",
+    "d": "Siya ang niluluwalhati sa walang hanggang nakaraan, kasalukuyan at walang hanggan."
+  },
+  "49": {
+    "m": "Ang Tagapagbuhay-muli",
+    "d": "Siya ang bumubuhay sa mga patay at naglalagay ng buhay sa anumang naisin Niya, tao man, hayop o lupa lamang."
+  },
+  "50": {
+    "m": "Ang Saksi",
+    "d": "Ang Saksi: si Allāh ang sukdulan at ganap na saksi sa lahat ng nangyari sa Kanyang kaharian, na may malinaw at lantad na mga patunay, na ganap na walang maipipintas."
+  },
+  "51": {
+    "m": "Ang Katotohanan",
+    "d": "Siya ang may hawak ng ganap na Katotohanan."
+  },
+  "52": {
+    "m": "Ang Pinagkakatiwalaan",
+    "d": "Siya ang gumagarantiya sa ikabubuhay ng mga nilikha at ang Isa na walang anumang naitatago sa Kanya sa bawat kalagayan nila"
+  },
+  "53": {
+    "m": "Ang May-ari ng Lahat ng Lakas",
+    "d": "Ang Malakas: si Allāh ang pinakamakapangyarihan, ang pinakamalakas; ang Kanyang lakas ay walang hangganan at hindi inilalarawan sa mga kahulugan ng pisikal na lakas."
+  },
+  "54": {
+    "m": "Ang Matatag",
+    "d": "Ang Matibay: isang tibay na karapat-dapat sa Kanya, walang hangganan, hindi napapagod, at hindi nadudungisan ng anumang kahinaan, walang hinto, walang patlang at hindi mapahihina ng anumang bagay."
+  },
+  "55": {
+    "m": "Ang Tagapagtangkilik",
+    "d": "Siya ang nangangalaga sa mga lingkod na mananampalataya; kaya ang mga propeta at ang mga sumusunod sa kanila ang mga \"taong iniingatan\", sa diwa na sila ay ginabayan sa mga isinatungkulin dahil sa Kanya na nagpairal sa kanila, ibig sabihin, may kaugnayan kay Allāh"
+  },
+  "56": {
+    "m": "Ang Pinupuri",
+    "d": "Siya ang karapat-dapat sa pasasalamat, pagluluwalhati at awit ng papuri nang higit sa sinuman"
+  },
+  "57": {
+    "m": "Ang Tagabilang sa Lahat",
+    "d": "Literal na isinasalin bilang tagabilang ngunit nangangahulugang ang Isa na nagbibilang sa bawat nilikha, bawat gawa, bawat butil ng alikabok sa Kanyang kaharian, at walang anumang nakaliligtas sa Kanyang kaalaman"
+  },
+  "58": {
+    "m": "Ang Nagpasimula",
+    "d": "Siya ang nagbibigay ng simula sa hindi umiiral, nang walang naunang halimbawa o huwaran; ibig sabihin, ang Isa na lumilikha ng mga nilikha"
+  },
+  "59": {
+    "m": "Ang Tagapagpanumbalik",
+    "d": "Siya ang nagbabalik sa mga buhay sa kamatayan matapos ang buhay at ang nagbabalik sa mga patay sa buhay matapos ang kamatayan"
+  },
+  "60": {
+    "m": "Ang Tagapagbigay-buhay",
+    "d": "Siya ang nagbibigay ng buhay sa isang halo ng maniyy, ibig sabihin, likidong punlay na walang kaluluwa, at ginagawa itong isang nilalang na buhay; at ang nagbibigay ng buhay sa mga katawan ng mga tao, jinn at anghel sa pamamagitan ng muling pagsasama sa kanila at sa kanilang mga kaluluwa sa pagkabuhay na muli"
+  },
+  "61": {
+    "m": "Ang Tagapagbawi ng Buhay",
+    "d": "Siya ang nagpapapatay sa mga nilalang na buhay at ang nag-aalis sa kapangyarihan ng mga makapangyarihan sa mundong ito sa pamamagitan ng kamatayan"
+  },
+  "62": {
+    "m": "Ang Laging Buhay",
+    "d": "Ang Buhay: Siya ang hindi nagkaroon ng simula ng pag-iral ngunit umiiral, at ang may hayah (buhay), at ang katangiang ito ay hindi isang buhay na gaya ng hayah ng mga nilikha na binubuo ng kaluluwa, laman at dugo. Sinabi ni Imam At-Tahawiyy sa kanyang aklat tungkol sa paniniwala na \"ang sinumang nag-uugnay kay Allāh ng isang katangian sa kahulugang maiuugnay sa mga tao ay isang tagatangging sumampalataya\""
+  },
+  "63": {
+    "m": "Ang Kusang Umiiral",
+    "d": "Siya ang umiiral, walang hanggan at hindi nagbabago, at ang hindi naaapektuhan ng kawalan o pagkalipol, at hindi kailanman naaapektuhan ng pamamahala at paglikha sa mga gawa ng mga tao"
+  },
+  "64": {
+    "m": "Ang Nakatatagpo",
+    "d": "Siya ang hindi nangangailangan ng anuman at hindi naaabot o naaapektuhan ng pangangailangan, kakulangan o kasalatan"
+  },
+  "65": {
+    "m": "Ang Maluwalhati",
+    "d": "Siya ang higit na mabuti kaysa sa sinuman at ang nagkakaloob ng di-mabilang na biyaya nang napakalawak at walang kapalit"
+  },
+  "66": {
+    "m": "Ang Iisa",
+    "d": "Ang Natatangi: Siya ang walang katulad, sa Kanyang Pagkatao man, sa Kanyang Gawa, o sa Kanyang mga Katangian. Walang anumang katulad Niya"
+  },
+  "67": {
+    "m": "Ang Kaisa-isa",
+    "d": "Ang Kaisa-isa: Siya ang may kaisahan bilang katangian"
+  },
+  "68": {
+    "m": "Ang Dulugan",
+    "d": "Siya ang maaasahan natin sa anumang bagay at matatawagan sa lahat ng ating pangangailangan; ang Isa na walang anak o magulang, walang katulad o kapantay, ayon sa paliwanag ni Al-Hakim; ang Isa na hindi nangangailangan ng anuman at ang Isa na kailangan ng lahat upang umiral, atbp."
+  },
+  "69": {
+    "m": "Ang May-kakayahan",
+    "d": "Siya ang hindi naaapektuhan ng kahinaan, ang Isa na ang kapangyarihan ay ganap at nangingibabaw sa lahat ng nilikha, at ang Isa na walang anumang makapagpapahina"
+  },
+  "70": {
+    "m": "Ang Lumikha ng Lahat ng Kapangyarihan",
+    "d": "Siya ang makapangyarihan sa lahat ng bagay at ang Isa na ang mga kakayahan ay ganap na walang hangganan"
+  },
+  "71": {
+    "m": "Ang Tagapagpauna",
+    "d": "Siya ang malaya sa mga katangian ng mga nilikha at higit na mabuti kaysa sa anumang nilikha; ang nagtatakda ng bilis ng mga pangyayari, nagpapabilis ng ilang bagay sa paningin ng mga tao ayon sa isang tadhana, at nagbibigay sa bawat bagay ng halaga, antas, panahon at mga katangiang naaangkop ayon sa karunungan"
+  },
+  "72": {
+    "m": "Ang Tagapagpahuli",
+    "d": "Siya ang malaya sa mga katangian ng mga nilikha at higit na mabuti kaysa sa anumang nilikha; ang nagtatakda ng kabagalan ng mga pangyayari at nagpapabagal ng ilang bagay sa paningin ng mga tao ayon sa isang tadhana, at nagbibigay sa bawat bagay ng halaga, antas, panahon at mga katangiang naaangkop dito ayon sa karunungan (tingnan ang blg. 71)"
+  },
+  "73": {
+    "m": "Ang Una",
+    "d": "Ang Una: Siya ang umiiral nang walang mga nilikha, walang simula at walang panahon; ang Isa na malaya sa pagiging nilikha, sa paglitaw ng bagong katangian at sa pagbabago; ang Isa na umiiral nang hindi nagkaroon ng simula ng pag-iral"
+  },
+  "74": {
+    "m": "Ang Huli",
+    "d": "Ang Huli: Siya ang umiiral nang walang patid habang ang mga nilikha ay nalilipol sa bawat sandali; Siya na walang hanggan, Siya na nagpapalipol at malaya sa pagkalipol at sa pagkawala ng isa o higit pang katangian; ang Isa na umiiral nang hindi saklaw ng konsepto ng wakas at pagkalipol"
+  },
+  "75": {
+    "m": "Ang Hayag",
+    "d": "Siya ang Isa na ang pag-iral ay nahahayag sa lahat ng bagay sa pamamagitan ng mga patunay, mula sa pananaw ng kapangyarihan at pangingibabaw, at hindi bilang isang bagay na naroroon sa anumang katawan mula sa pananaw ng lugar, anyo at paraan"
+  },
+  "76": {
+    "m": "Ang Nakatago",
+    "d": "Siya ang iniingatan mula sa mga maling akala ng mga nilikha na nagtatangkang iugnay sa Tagalikha ang mga katangian ng tao o ng mga nilikha, at ang Isa na lumilikha ng mga katangian at anyo ng mga nilikha"
+  },
+  "77": {
+    "m": "Ang Namamahala",
+    "d": "Siya ang nagmamay-ari, namamahala at kumokontrol sa lahat ng bagay at ang lumilikha ng lahat ayon sa karunungan"
+  },
+  "78": {
+    "m": "Ang Kataas-taasan",
+    "d": "Siya ang malaya sa mga katangian ng mga nilikha at ang Isa na ang kapangyarihan sa mga nilikha ay walang hangganan"
+  },
+  "79": {
+    "m": "Ang Gumagawa ng Kabutihan",
+    "d": "Siya ang may kakayahang magkaloob ng pananampalataya at mga biyaya sa lahat ng nilikha, at sa kanila ay may nagpapasalamat at may hindi: ang una ay tinatawag na mga Muslim o mga mananampalataya at ang iba ay tinatawag na hindi Muslim o hindi mananampalataya"
+  },
+  "80": {
+    "m": "Ang Tagatanggap ng Pagbabalik-loob",
+    "d": "Siya ang nagkakaloob ng kapatawaran sa mga nagsisisi sa tuwing sila ay nagsisisi"
+  },
+  "81": {
+    "m": "Ang Tagapaghiganti",
+    "d": "Siya ang tagapaghiganti"
+  },
+  "82": {
+    "m": "Ang Mapagpaumanhin",
+    "d": "Siya ang nagpapalampas at nagpapatawad ng kasalanan at ang nag-iiwan, sa bawat tila walang pag-asang kalagayan, ng isang pinto tungo sa karangalan, ikabubuhay at mga biyaya o sa agarang pagsisisi"
+  },
+  "83": {
+    "m": "Ang Pinakamahabagin",
+    "d": "Siya ang maaaring magkaloob ng napakaraming biyaya nang walang kapalit at nang walang pangangailangan"
+  },
+  "84": {
+    "m": "Ang May-ari / Soberano ng Lahat",
+    "d": "Siya ang lumilikha at nagkakaloob ayon sa isang tadhana ng lahat ng soberanya, pangingibabaw, pag-aari at malawak na kapangyarihan na ipinagkakaloob sa ilang nilikha sa mundong ito"
+  },
+  "85": {
+    "m": "Ang May Kamahalan at Kagandahang-loob",
+    "d": "Ibig sabihin, si Allāh ang Isa na tunay na higit na mabuti kaysa sa sinuman, at pinagtitibay ito ng lahat ng patunay at itinatanggi ang salungat, kaya hindi wasto ang pagtalunan, itanggi o kalabanin ang puntong ito; Siya ang pumupuno ng mga biyaya sa mga nakauunawa nito, na makakikilala sa pangkalahatang kabanalan, magtatagumpay at mabuting gagabayan sa Araw ng Paghuhukom"
+  },
+  "86": {
+    "m": "Ang Patas",
+    "d": "Siya ang humahatol ayon sa pinakadakilang katarungan, ang malaya sa lahat ng uri ng kawalang-katarungan at paniniil, at ang Isa na hindi mananagot kaninuman"
+  },
+  "87": {
+    "m": "Ang Tagatipon",
+    "d": "Siya ang magtitipon sa mga nilikha sa isang araw na walang pag-aalinlangan, ang Araw ng Paghuhukom"
+  },
+  "88": {
+    "m": "Ang Mayaman",
+    "d": "Siya ang hindi nangangailangan sa mga nilikha at hindi mabubuhay ang Kanyang mga nilikha nang wala si al-Ghaniyy [ang Isa na nagpairal sa kanila, nagpapanatili sa kanilang pag-iral at patuloy na nagbabago sa kanila]"
+  },
+  "89": {
+    "m": "Ang Tagapagpayaman",
+    "d": "Siya ang tumutugon sa mga pangangailangan ng mga nilikha at ang nagdadala sa kanila ng kanilang ikabubuhay"
+  },
+  "90": {
+    "m": "Ang Tagapigil ng Pinsala",
+    "d": "Siya ang nagtatakda para sa bawat nilikha ng kanyang mga tagumpay at proteksyon, at ang Isa na sa Kanya sila laging iniingatan ayon sa isang tadhana"
+  },
+  "91": {
+    "m": "Ang Lumikha ng Nakapipinsala",
+    "d": "Siya ang makapangyarihan sa lahat na tiyak na nagdadala ng pinsalang dapat umabot sa isang nilikha ayon sa isang tadhana"
+  },
+  "92": {
+    "m": "Ang Tagapagkaloob ng Pakinabang",
+    "d": "Siya ang makapangyarihan sa lahat na tiyak na nagdadala ng pakinabang na dapat matanggap ng isang nilikha ayon sa isang tadhana"
+  },
+  "93": {
+    "m": "Ang Liwanag",
+    "d": "Ang Liwanag: Siya ang gumagabay sa kanilang layunin sa mga natutukso at naglalagay sa kanila sa tamang direksyon ayon sa isang tadhana; si Allāh ang gumagabay sa mga mananampalataya tungo sa liwanag ng pananampalataya, lumilikha ng liwanag, at hindi isang liwanag na isang nilikha lamang"
+  },
+  "94": {
+    "m": "Ang Tagapatnubay",
+    "d": "Siya ang nagtatakda para sa ilang nilikha ng biyaya ng mabuting patnubay at ng pagkakilala sa katuwiran"
+  },
+  "95": {
+    "m": "Ang Walang-katulad na Nagpasimula",
+    "d": "Siya ang nagpairal sa mga nilikha at sa mundong ito, hindi mula sa dating umiiral na bagay o sa larawan ng isang naunang huwaran, kundi nang walang nauna, walang huwaran at walang katulad"
+  },
+  "96": {
+    "m": "Ang Nananatili Magpakailanman",
+    "d": "Siya ang Isa na ang pag-iral na malaya sa pagkalipol at pagbabago ay tinatanggap ng matinong pag-iisip na hindi makapagsasabi ng salungat"
+  },
+  "97": {
+    "m": "Ang Tagapagmana",
+    "d": "Siya ang umiiral at hindi nagbabago habang nalilipol ang mga nilikha"
+  },
+  "98": {
+    "m": "Ang Pinakamatuwid na Gabay",
+    "d": "Siya ang gumagabay sa mga nilikha tungo sa kung ano ang pinakamabuti para sa kanila"
+  },
+  "99": {
+    "m": "Ang Matiisin",
+    "d": "Siya ang nagpapaliban sa parusa ng mga makasalanan, itinatakda ang pagtutuos ng bawat isa hanggang sa isang tiyak na araw, at binibigyan sila ng luwag at panahon hanggang sa isang oras na hindi nila alam ang petsa."
+  }
+}

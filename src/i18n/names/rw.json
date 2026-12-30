@@ -1,0 +1,398 @@
+{
+  "1": {
+    "m": "Nyirimpuhwe",
+    "d": "Ushaka ineza n’impuhwe ku biremwa bye byose"
+  },
+  "2": {
+    "m": "Nyirimbabazi",
+    "d": "Ukorana ineza ihebuje"
+  },
+  "3": {
+    "m": "Umwami / Nyagasani uhoraho",
+    "d": "Nyagasani w’ikirenga, ufite ubutegetsi bwuzuye, kandi ubutegetsi bwe buzira inenge"
+  },
+  "4": {
+    "m": "Umutagatifu uhebuje",
+    "d": "Uzira inenge iyo ari yo yose, utagira abana kandi utagira abo bahanganye"
+  },
+  "5": {
+    "m": "Isoko ry’amahoro",
+    "d": "Utanga amahoro, ituze n’umutuzo. Iyo tuvuze iri zina, tuba twifuriza amahoro twe ubwacu n’abadukikije."
+  },
+  "6": {
+    "m": "Utanga ukwemera",
+    "d": "Iri zina riragoye kurisobanukirwa ndetse no ku Bayisilamu, kuko \\\"Al-Mu'min\\\" rikomoka ku ijambo \\\"Al-iman\\\" risobanura kwemera, ari na ryo rikomokaho izina \\\"Al-Mu'minoune\\\" risobanura abemera. Ni izina Qur’an yita abantu bemera ibintu 6: ubumwe bw’Imana, kubaho kw’abamalayika, ibitabo bitagatifu (Tawurati, Injili na Zaburi bitahinduwe, na Qur’an), intumwa, umunsi w’imperuka (umunsi w’ibarura) n’igeno, ibibi byaryo n’ibyiza byaryo. Igisobanuro nyacyo cy’iri zina mu nkomoko yaryo kiragoye kugisobanura neza, ariko gishobora kumvikana mu buryo bwimbitse kurushaho."
+  },
+  "7": {
+    "m": "Umurinzi",
+    "d": "Utegeka ibiremwa bye n’ubushobozi bwe busesuye mu buryo bwose; nta mimerere cyangwa ikintu na kimwe kuri iyi si cyangwa ku mperuka gicika ugushaka kwe."
+  },
+  "8": {
+    "m": "Uw’agaciro / Umunyacyubahiro uhebuje",
+    "d": "Ufite ikuzo kubera ubusumbe n’ubuhangange bwe. El-Aziz bisobanura, mu buryo bumwe, ukundwa kandi w’agaciro mu maso y’ibiremwa bye. Si umugaragu w’ikiremwa na kimwe, kandi nta kiremwa kimutegeka icyo akora."
+  },
+  "9": {
+    "m": "Umunyembaraga bihebuje",
+    "d": "Umuhangange, ufite ububasha buhebuje kubera ubuhangange bwe n’imbaraga ze zitagira urugero. Iyo arimbuye abarenganya (abahemu n’abanyabyaha), ashyira mu bikorwa igihano cye mu butabera."
+  },
+  "10": {
+    "m": "Ukwiye ikuzo",
+    "d": "Usumba ibiremwa bye; nta kiremwa gifite uburenganzira bwo kwiyitirira ubuhangange."
+  },
+  "11": {
+    "m": "Umuremyi",
+    "d": "Umuremyi w’ibiriho byose, ibifite ubuzima n’ibidafite, ibigenda n’ibitanyeganyega."
+  },
+  "12": {
+    "m": "Utunganya ibiremwa",
+    "d": "Uzamura ibiremwa bye hejuru y’amakosa yose n’inenge."
+  },
+  "13": {
+    "m": "Utanga ishusho nziza",
+    "d": "Uha buri kiremwa isura n’imiterere yacyo, imbere n’inyuma. Mu Cyarabu cya kera, iri jambo risobanura umubaji w’amashusho, naho mu Cyarabu cy’ubu risobanura uhanga imiterere."
+  },
+  "14": {
+    "m": "Ubabarira",
+    "d": "Ni We ubabarira icyo ashaka uwo ashaka."
+  },
+  "15": {
+    "m": "Utsinda byose",
+    "d": "Ni We ufite ububasha bwo gutegeka ibiremwa byose gukurikiza ugushaka kwe."
+  },
+  "16": {
+    "m": "Utanga byose",
+    "d": "Ni We utanga byinshi atagize icyo yakira mu cyimbo"
+  },
+  "17": {
+    "m": "Utunga ibiremwa",
+    "d": "Ni We uha buri kiremwa icyo gikeneye."
+  },
+  "18": {
+    "m": "Ufungura",
+    "d": "Ni We wenyine uzi imfunguzo z’ejo hazaza n’ibitagaragara, ku bumenyi bwe n’ubugenge bwe. Iri zina rikunze kujyana n’iririkurikira \"Al-‘Alīm\"."
+  },
+  "19": {
+    "m": "Uzi byose",
+    "d": "Utagira icyo ahishwa, kuko azi byose kandi amenya byose."
+  },
+  "20": {
+    "m": "Ugabanya",
+    "d": "Ni We ugabanya ibyiza bye akurikije ubugenge."
+  },
+  "21": {
+    "m": "Wagura",
+    "d": "Ni We urekura, wongera kandi ugwiza ibyiza bye akurikije ubugenge."
+  },
+  "22": {
+    "m": "Ucisha bugufi",
+    "d": "Ni We ugenera abarenganya n’abibone gusuzugurika n’igihano."
+  },
+  "23": {
+    "m": "Uzamura",
+    "d": "Uzamura, mu buryo bwo guhesha agaciro: ni We uzamura icyubahiro, urwego n’ishema ry’ikiremwa kuri iyi si no ku mperuka."
+  },
+  "24": {
+    "m": "Uhesha icyubahiro",
+    "d": "Utanga icyubahiro n’agaciro gakomeye."
+  },
+  "25": {
+    "m": "Usuzuguza",
+    "d": "Ni We ushobora gusuzuguza no kwambura agaciro buri wese, n’uwiyita intwari."
+  },
+  "26": {
+    "m": "Wumva byose",
+    "d": "Wumva urusaku n’ijwi ryose mu bwami bwe biva ku kiremwa icyo ari cyo cyose, kandi wumva ubusabe bw’ibiremwa bye kugira ngo abusubize."
+  },
+  "27": {
+    "m": "Ubona byose",
+    "d": "Ni We udacikwa n’ikiriho cyangwa ikizabaho, atifashishije ijisho, igikoresho cyangwa urugingo."
+  },
+  "28": {
+    "m": "Umucamanza",
+    "d": "Ni We ucira imanza kandi agakiranura ibiremwa hano ku isi no ku mperuka, akabigirira ubutabera; nta wundi uzashobora kubikiranura no kubicira imanza; kandi urubanza rwo ku mperuka ruzaba rutabera kandi rukwiriye rwose."
+  },
+  "29": {
+    "m": "Utabera",
+    "d": "Ni We uzira akarengane n’igitugu by’uburyo bwose."
+  },
+  "30": {
+    "m": "Umugwaneza",
+    "d": "Ni We uha ibiremwa bye ubugwaneza n’ineza ye."
+  },
+  "31": {
+    "m": "Uzi byose by’imbere",
+    "d": "Ni We udashobora guhishwa ukuri kw’ibiriho byose; nta kantu na gato kamucika, haba ikintu cyose uko cyakabaye cyangwa ibice byacyo; kandi kwibwira ko umuntu yahisha ikintu Uwaremye byose ni ukwibeshya n’ubuhakanyi."
+  },
+  "32": {
+    "m": "Ufite ukwihangana",
+    "d": "Ni We ukwihangana kwe ku buhakanyi bw’abanyabyaha kurenze ibyo umuntu yatekereza (bishoboka ko bazababarirwa)."
+  },
+  "33": {
+    "m": "Umuhangange",
+    "d": "Iri zina riragoye kurisobanura kuko rikubiyemo amagambo menshi y’Igifaransa adafite igisobanuro kimwe cyo mu mutima, ariko ryasobanurwa gutya: \"Al-Adhīm\" ni Umuhangange, Nyiricyubahiro, Ukomeye bihebuje, uzira inenge iyo ari yo yose y’umubiri cyangwa y’ibintu"
+  },
+  "34": {
+    "m": "Ubabarira cyane",
+    "d": "Ni We ubabarira cyane, inshuro nyinshi."
+  },
+  "35": {
+    "m": "Uhemba ishimwe",
+    "d": "Ni We ushimira abamusenga, n’iyo ibikorwa byabo byoroshye cyane."
+  },
+  "36": {
+    "m": "Usumba byose",
+    "d": "Ni We uri hejuru y’ibyo yaremye byose mu buryo butunganye kandi budashobora gutekerezwa."
+  },
+  "37": {
+    "m": "Umukuru uhebuje",
+    "d": "Umukuru: usumba ibiremwa bye, ubukuru buzwi na We wenyine."
+  },
+  "38": {
+    "m": "Urinda",
+    "d": "Ni We urinda kandi akabungabunga ibyiza bye."
+  },
+  "39": {
+    "m": "Utunga",
+    "d": "iri jambo ni rimwe mu magambo yazimiye y’Icyarabu cya kera; riragoye kurisobanura ndetse no mu Cyarabu cy’ubu}. Ryasobanura: Ni We udasiga akantu na gato iyo aca urubanza, n’agato cyane."
+  },
+  "40": {
+    "m": "Ubarura, Uhagije",
+    "d": "Ni We uzabarura ibikorwa byose by’ibiremwa bye atibagiwe kandi atibeshye."
+  },
+  "41": {
+    "m": "Nyiricyubahiro",
+    "d": "Ni We uzira rwose kugereranywa n’ibiremwa bye cyangwa kumera nka byo."
+  },
+  "42": {
+    "m": "Nyirubuntu uhebuje, Ukwiye icyubahiro",
+    "d": "Ni We wuzuje ibiremwa bye ubuntu bwe."
+  },
+  "43": {
+    "m": "Umugenzuzi",
+    "d": "Ni We ugenzura kandi akabona ibyo yaremye byose (n’ibikorwa by’ibiremwa na byo ni ibiremwa)."
+  },
+  "44": {
+    "m": "Usubiza ubusabe",
+    "d": "Ni We usubiza ubusabe bw’ibiremwa bye iyo abishaka, n’uwo ashaka."
+  },
+  "45": {
+    "m": "Ugera hose, Utagira imbibi",
+    "d": "Iri zina mu Cyarabu risobanura: mugari cyane; ariko ku Mana byumvikana ko yageze hose kandi ikubiye ibintu byose mu buryo buzwi na Yo yonyine."
+  },
+  "46": {
+    "m": "Nyirubugenge butunganye",
+    "d": "Ni We ubugenge bwe bwatangaje, butangaza kandi buzatangaza ubwenge bwose buzi kandi bujijutse."
+  },
+  "47": {
+    "m": "Ukunda cyane",
+    "d": "Iri jambo mu Cyarabu risobanura: Uwegera uwo akunda abikesha impuhwe, imbabazi n’ineza; ariko iyo umuntu asoma iri zina muri \"Qur’an\", yumva buri gihe ibisobanuro bitandukanye bigoye gusobanura mu magambo}. Twagerageza kurisobanura gutya: Uwegera abagaragu be kubera impuhwe, n’ubwo bo bamwitarura kandi ntibamusingize."
+  },
+  "48": {
+    "m": "Nyirikuzo, Ukwiye icyubahiro gihebuje",
+    "d": "Ni We usingizwa mu bihe byashize bitagira iherezo, iby’ubu n’ibihoraho."
+  },
+  "49": {
+    "m": "Uzura abapfuye",
+    "d": "Ni We uzura abapfuye kandi agatanga ubuzima ku cyo ashaka, baba abantu, inyamaswa cyangwa ubutaka gusa."
+  },
+  "50": {
+    "m": "Umuhamya",
+    "d": "Umuhamya: Allah ni Umuhamya wa nyuma kandi utunganye w’ibyabaye byose mu bwami bwe, afite ibimenyetso bigaragara kandi bidashidikanywaho, bitagira amakemwa."
+  },
+  "51": {
+    "m": "Ukuri",
+    "d": "Ni We ufite Ukuri kuzuye."
+  },
+  "52": {
+    "m": "Uwiringirwa",
+    "d": "Ni We wishingira amafunguro y’ibiremwa, kandi utagira icyo ahishwa ku mimerere yabyo yose"
+  },
+  "53": {
+    "m": "Nyirimbaraga zose",
+    "d": "Umunyambaraga: Allah ni We ufite ububasha kurusha byose, ukomeye kurusha byose; imbaraga ze nta mbibi zigira kandi ntizisobanurwa nk’imbaraga z’umubiri."
+  },
+  "54": {
+    "m": "Ukomeye",
+    "d": "Udacogora: ukomera kumukwiriye, kutagira imbibi, kutaruha, kutagira intege nke, kudahagarara, kudacika, kandi nta kintu cyakugabanya."
+  },
+  "55": {
+    "m": "Umurinzi n’Inshuti",
+    "d": "Ni We urinda abagaragu bemera; bityo intumwa n’abazikurikira ni bo \"bantu barinzwe\", mu buryo bw’uko bayobowe ku byo bategetswe ku bw’Uwabaremye, ari we Allah"
+  },
+  "56": {
+    "m": "Ushimwa",
+    "d": "Ni We ukwiye gushimirwa, gusingizwa no kuririmbirwa ibisingizo kurusha undi wese"
+  },
+  "57": {
+    "m": "Ubarura byose",
+    "d": "Bisobanurwa ijambo ku rindi ngo \"ubara\", ariko bivuga Ubara buri kiremwa, buri gikorwa, buri gakungugu mu bwami bwe, kandi nta kintu gicika ubumenyi bwe"
+  },
+  "58": {
+    "m": "Utangiza ibiremwa",
+    "d": "Ni We uha intangiriro ibitabagaho, nta ntangiriro ibanza, nta cyitegererezo; ni ukuvuga Umuremyi w’ibiremwa"
+  },
+  "59": {
+    "m": "Usubizaho",
+    "d": "Ni We usubiza ibifite ubuzima mu rupfu nyuma y’ubuzima, kandi agasubiza abapfuye mu buzima nyuma y’urupfu"
+  },
+  "60": {
+    "m": "Utanga ubuzima",
+    "d": "Ni We uha ubuzima ivangwa rya maniyy, ni ukuvuga intanga, ritagira roho, akarigira ikiremwa kizima; kandi ni We usubiza ubuzima imibiri y’abantu, amajini n’abamalayika ubwo azabahuza na roho zabo ku izuka"
+  },
+  "61": {
+    "m": "Utanga urupfu",
+    "d": "Ni We wica ibifite ubuzima, kandi akuraho ububasha bw’abanyamaboko b’iyi si binyuze mu rupfu"
+  },
+  "62": {
+    "m": "Uhoraho",
+    "d": "Uhoraho: Ni We utarigeze atangira kubaho nyamara ariho, kandi ufite hayah (ubuzima) ariko uwo muco si ubuzima nk’ubw’ibiremwa bigizwe na roho, umubiri n’amaraso. Imam At-Tahawiyy yavuze mu gitabo cye cy’imyemerere ko \"uwitirira Allah umuco mu buryo bushobora kwitirirwa abantu aba ari umuhakanyi\""
+  },
+  "63": {
+    "m": "Uwigize",
+    "d": "Ni We uriho, uhoraho kandi udahinduka, utagerwaho no kutabaho cyangwa kurimbuka, kandi ntaterwa ingaruka n’uko ategeka kandi akarema ibikorwa by’abantu"
+  },
+  "64": {
+    "m": "Ufite byose",
+    "d": "Ni We udakeneye ikintu na kimwe kandi utagerwaho n’ubukene, ibura cyangwa ugukenera"
+  },
+  "65": {
+    "m": "Nyirikuzo",
+    "d": "Ni We usumba abandi bose kandi utanga ibyiza bitabarika mu buryo bugari kandi nta ngurane"
+  },
+  "66": {
+    "m": "Rukumbi",
+    "d": "Rukumbi: Ni We utagira umusa, haba mu Kubaho kwe, mu Bikorwa bye cyangwa mu Mico ye. Nta kintu na kimwe kimeze nka We"
+  },
+  "67": {
+    "m": "Umwe",
+    "d": "Umwe: Ni We ufite ubumwe nk’umuco we"
+  },
+  "68": {
+    "m": "Uwo byose byishingikirizaho",
+    "d": "Ni We twishingikirizaho mu kintu cyose kandi twiyambaza mu byo dukeneye byose; Utagira abana cyangwa ababyeyi, utagira usa na We cyangwa ungana na We, nk’uko Al-Hakim yabisobanuye; Utagira icyo akeneye kandi byose bimukeneye kugira ngo bibeho, n’ibindi."
+  },
+  "69": {
+    "m": "Ushoboye byose",
+    "d": "Ni We utagerwaho n’intege nke, ububasha bwe bukaba busesuye kandi butegeka ibiremwa byose, kandi nta kintu na kimwe cyamucogoza"
+  },
+  "70": {
+    "m": "Nyirububasha bwose",
+    "d": "Ni We ushoboye ibintu byose kandi ubushobozi bwe nta mbibi rwose"
+  },
+  "71": {
+    "m": "Wihutisha",
+    "d": "Ni We uzira imico y’ibiremwa kandi usumba ikiremwa cyose; Ugena umuvuduko w’ibibaho, akihutisha ibintu bimwe mu maso y’abantu akurikije igeno, kandi agaha buri kintu agaciro, urwego, igihe n’imiterere bimukwiriye akurikije ubugenge"
+  },
+  "72": {
+    "m": "Utinza",
+    "d": "Ni We uzira imico y’ibiremwa kandi usumba ikiremwa cyose; Ushaka ko ibibaho bitinda kandi agatinza ibintu bimwe mu maso y’abantu akurikije igeno, kandi agaha buri kintu agaciro, urwego, igihe n’imiterere bigikwiriye akurikije ubugenge (reba no 71)"
+  },
+  "73": {
+    "m": "Uwa mbere",
+    "d": "Uwa mbere: Ni We wabayeho nta biremwa, nta ntangiriro kandi nta gihe; Uzira kuremwa, kwaduka kw’umuco mushya no guhinduka; Uriho atarigeze atangira kubaho"
+  },
+  "74": {
+    "m": "Uwa nyuma",
+    "d": "Uwa nyuma: Ni We uriho ubudahagarara mu gihe ibiremwa birimbuka buri kanya; Uhoraho, urimbura ariko we utarimbuka kandi utabura umuco n’umwe; Uriho atagerwaho n’iherezo cyangwa kurimbuka"
+  },
+  "75": {
+    "m": "Ugaragara",
+    "d": "Ni We ukubaho kwe kugaragarira muri buri kintu binyuze mu bimenyetso, mu rwego rw’ububasha n’ubutegetsi, atari nk’ikintu kiri mu mubiri runaka mu rwego rw’ahantu, ishusho cyangwa uburyo"
+  },
+  "76": {
+    "m": "Uwihishe",
+    "d": "Ni We urinzwe ibitekerezo bipfuye by’ibiremwa bigerageza kwitirira Umuremyi imico y’abantu cyangwa y’ibiremwa, kandi ni We urema imico y’ibiremwa n’amashusho yabyo"
+  },
+  "77": {
+    "m": "Umutegetsi",
+    "d": "Ni We utunze, ucunga kandi ugenga ibintu byose, kandi urema byose akurikije ubugenge"
+  },
+  "78": {
+    "m": "Uwikirenga",
+    "d": "Ni We uzira imico y’ibiremwa kandi ububasha bwe ku biremwa nta mbibi"
+  },
+  "79": {
+    "m": "Ukora ineza",
+    "d": "Ni We ushoboye guha ibiremwa byose ukwemera n’ingabire; muri byo bimwe birashima ibindi ntibishime: ibya mbere byitwa Abayisilamu cyangwa abemera, naho ibindi byitwa abatari Abayisilamu cyangwa abatemera"
+  },
+  "80": {
+    "m": "Wakira ukwicuza",
+    "d": "Ni We ubabarira abicuza igihe cyose bicujije"
+  },
+  "81": {
+    "m": "Uhana abanyabyaha",
+    "d": "Ni We uhana abanyabyaha"
+  },
+  "82": {
+    "m": "Usiba ibyaha",
+    "d": "Ni We wirengagiza kandi akababarira icyaha, kandi usigira buri mimerere isa n’iyihebye umuryango w’icyubahiro, w’amafunguro n’ingabire cyangwa w’ukwicuza kwihuse"
+  },
+  "83": {
+    "m": "Umunyampuhwe",
+    "d": "Ni We ushobora gutanga ibyiza byinshi bitagira ingurane kandi atabitegetswe"
+  },
+  "84": {
+    "m": "Nyir’ubwami bwose",
+    "d": "Ni We urema kandi agatanga akurikije igeno ubutegetsi bwose, ububasha, umutungo n’ubushobozi bwose bugari bihabwa bimwe mu biremwa kuri iyi si"
+  },
+  "85": {
+    "m": "Nyiricyubahiro n’Ubuntu",
+    "d": "Ni ukuvuga ko Allah ari We usumba abandi bose mu kuri, kandi ibimenyetso byose bibyemeza kandi bigahakana ibinyuranye na byo; bityo ntibikwiye kubijyaho impaka, kubihakana cyangwa kubirwanya; ni We wuzuza ingabire abazaba barabyumvise, bakamenya ubutagatifu rusange, bakagira intsinzi kandi bakayoborwa neza ku munsi w’imperuka"
+  },
+  "86": {
+    "m": "Utabera mu kuri",
+    "d": "Ni We uca imanza mu butabera buhebuje, uzira akarengane n’igitugu by’uburyo bwose, kandi utagira uwo abazwa"
+  },
+  "87": {
+    "m": "Ukoranya",
+    "d": "Ni We uzakoranya ibiremwa ku munsi udashidikanywaho, ari wo munsi w’imperuka"
+  },
+  "88": {
+    "m": "Umukire",
+    "d": "Ni We udakeneye ibiremwa kandi ibiremwa bye bidashobora kubaho bitamufite, al-Ghaniyy [ni We ubiha kubaho, akabikomeza mu kubaho kandi akabihindura ubudahwema]"
+  },
+  "89": {
+    "m": "Ukungahaza",
+    "d": "Ni We uhaza ibyo ibiremwa bikeneye kandi akabiha amafunguro yabyo"
+  },
+  "90": {
+    "m": "Urinda ibibi",
+    "d": "Ni We ugenera buri kiremwa intsinzi zacyo n’uburinzi bwacyo, kandi ni We ukirinda akurikije igeno"
+  },
+  "91": {
+    "m": "Urema ibibangamira",
+    "d": "Ni We ushoboye kuzana byanze bikunze ibibangamira bigomba kugera ku kiremwa akurikije igeno"
+  },
+  "92": {
+    "m": "Utanga ibyiza",
+    "d": "Ni We ushoboye kuzana byanze bikunze inyungu ikiremwa kigomba kubona akurikije igeno"
+  },
+  "93": {
+    "m": "Urumuri",
+    "d": "Urumuri: Ni We uyobora ku ntego yabo abari mu bigeragezo kandi akabashyira mu nzira nziza akurikije igeno; Allah ni We uyobora abemera ku rumuri rw’ukwemera, urema urumuri, kandi si urumuri rw’ikiremwa gusa"
+  },
+  "94": {
+    "m": "Uyobora",
+    "d": "Ni We ugenera ibiremwa bimwe ingabire yo kuyoborwa neza no kumenya ukuri"
+  },
+  "95": {
+    "m": "Umuhanzi utagereranywa",
+    "d": "Ni We uzana ibiremwa n’iyi si mu kubaho, atari mu bintu byari bisanzweho cyangwa ku isura y’icyitegererezo cyabanje, ahubwo nta wamubanjirije, nta cyitegererezo kandi nta cyabayeho mbere"
+  },
+  "96": {
+    "m": "Uhoraho iteka",
+    "d": "Ni We ukubaho kwe kuzira kurimbuka no guhinduka, ibyo ubwenge buzima bwemera kandi budashobora guhakana"
+  },
+  "97": {
+    "m": "Uzungura byose",
+    "d": "Ni We uriho kandi udahinduka mu gihe ibiremwa birimbuka"
+  },
+  "98": {
+    "m": "Uyobora mu nzira igororotse",
+    "d": "Ni We uyobora ibiremwa ku bibifitiye akamaro"
+  },
+  "99": {
+    "m": "Uwihangana",
+    "d": "Ni We utinza igihano cy’abanyabyaha, akabara konti za buri wese kugeza ku munsi wagenwe, akabaha umwanya n’igihe kugeza ku gihe batazi itariki yacyo"
+  }
+}

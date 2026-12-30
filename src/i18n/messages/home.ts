@@ -1,5 +1,7 @@
 // Home page copy, in the order of the page. The other languages are in home.more.ts.
-import type { Locale } from "../config";
+import type { Locale, LocaleA, LocaleB } from "../config";
+import { homeA } from "./added/home.A";
+import { homeB } from "./added/home.B";
 import { more } from "./home.more";
 
 type Slide = { before: string; highlight: string; after: string; body: string };
@@ -97,4 +99,4 @@ const ar: Home = {
   },
 };
 
-export const home: Record<Locale, Home> = { en, ar, ...more };
+export const home: Record<Locale, Home> = { en, ar, ...more, ...homeA, ...homeB };

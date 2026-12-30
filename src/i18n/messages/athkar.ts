@@ -1,5 +1,7 @@
 // Adhkar pages (/athkar/, /athkar/[id]/). Wording follows the app (alm.azkar.*, hisn.*) where it has it.
-import type { Locale } from "../config";
+import type { Locale, LocaleA, LocaleB } from "../config";
+import { athkarA } from "./added/athkar.A";
+import { athkarB } from "./added/athkar.B";
 
 export type AthkarMessages = {
   title: string;
@@ -911,7 +913,7 @@ const es: AthkarMessages = {
   cats: { morning: "Adhkar de la mañana", evening: "Adhkar de la tarde", afterPrayer: "Adhkar después de la oración", sleep: "Adhkar antes de dormir", wake: "Adhkar al despertar" },
 };
 
-export const athkar: Record<Locale, AthkarMessages> = { ar, en, ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
+const athkar32: Omit<Record<Locale, AthkarMessages>, LocaleA | LocaleB> = { ar, en, ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
 "az-Latn": {
   title: "Zikrlər",
   subtitle: "Bilin ki, qəlblər yalnız Allahı zikr etməklə rahatlıq tapar.",
@@ -1161,3 +1163,5 @@ export const READER_LABELS = [
   "copy", "copied", "share", "reset", "done", "allDone", "allDoneSub", "restart", "back",
 ] as const satisfies readonly (keyof AthkarMessages)[];
 export type ReaderLabels = Pick<AthkarMessages, (typeof READER_LABELS)[number]>;
+
+export const athkar: Record<Locale, AthkarMessages> = { ...athkar32, ...athkarA, ...athkarB };

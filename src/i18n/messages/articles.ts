@@ -1,6 +1,8 @@
 // Articles library copy. One object per language. Category names that exist in the app come from the
 // app's own strings (src/generated/articles-<lang>.json); `cat` holds the two the app has no name for.
-import type { Locale } from "../config";
+import type { Locale, LocaleA, LocaleB } from "../config";
+import { articlesA } from "./added/articles.A";
+import { articlesB } from "./added/articles.B";
 
 export type CategoryId = "seerah" | "prophets" | "fiqh" | "hajj" | "prayer" | "duas" | "ruqyah" | "tajweed";
 
@@ -1137,7 +1139,7 @@ const es: Articles = {
   },
 };
 
-export const articles: Record<Locale, Articles> = { ar, en, ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
+const articles32: Omit<Record<Locale, Articles>, LocaleA | LocaleB> = { ar, en, ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
 "az-Latn": {
   title: "Məqalələr",
   heroTitle: "Oxuyun, öyrənin və düşünün",
@@ -1443,3 +1445,5 @@ export const articles: Record<Locale, Articles> = { ar, en, ur, fa, ru, ms, tr, 
 
 export const fill = (s: string, params: Record<string, string | number>) =>
   Object.entries(params).reduce((acc, [k, v]) => acc.replaceAll(`{${k}}`, String(v)), s);
+
+export const articles: Record<Locale, Articles> = { ...articles32, ...articlesA, ...articlesB };
