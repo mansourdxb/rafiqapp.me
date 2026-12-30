@@ -1,7 +1,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 
-export const LOCALES = ["ar", "en", "ur", "fa", "ru", "tr", "id", "ms", "hi", "bn", "ha", "fr", "zh", "ps", "pa", "pnb", "uz", "uz-Cyrl", "so", "sw", "ku-Arab", "ku-Latn", "ml", "de", "es", "az-Latn", "om", "am", "kk-Cyrl", "ta", "gu", "my"];
+export const LOCALES = ["ar", "en", "ur", "fa", "ru", "tr", "id", "ms", "hi", "bn", "ha", "fr", "zh", "ps", "pa", "pnb", "uz", "uz-Cyrl", "so", "sw", "ku-Arab", "ku-Latn", "ml", "de", "es", "az-Latn", "om", "am", "kk-Cyrl", "ta", "gu", "my", "bs", "sq", "pt", "yo", "tg", "ky", "tl", "ug", "th", "nl", "ff", "bm", "mos", "aa", "rw", "rn", "ak", "ln", "as", "te", "kn", "si", "mdh", "ceb", "km", "vi", "ja", "sv", "ro", "sr", "hr", "mk", "lt", "ka"];
 
 export function readJson(p) {
   return JSON.parse(readFileSync(p, "utf8"));
