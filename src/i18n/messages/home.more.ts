@@ -1,4 +1,4 @@
-import type { Locale } from "../config";
+import type { Locale, LocaleA, LocaleB } from "../config";
 import type { Home } from "./home";
 
 const ur: Home = {
@@ -887,7 +887,7 @@ const es: Home = {
   },
 };
 
-export const more: Record<Exclude<Locale, "en" | "ar">, Home> = { ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
+export const more: Record<Exclude<Locale, "en" | "ar" | LocaleA | LocaleB>, Home> = { ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
 "az-Latn": {
   strip: { tagline: "İbadətdə yol yoldaşınız", sub: "Quran · Hədis · Zikrlər · Namaz — pulsuz, reklamsız" },
   hero: {

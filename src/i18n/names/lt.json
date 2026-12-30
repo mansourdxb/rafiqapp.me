@@ -1,0 +1,398 @@
+{
+  "1": {
+    "m": "Maloningiausiasis",
+    "d": "Tas, kuris trokšta gėrio ir gailestingumo visiems savo kūriniams."
+  },
+  "2": {
+    "m": "Gailestingiausiasis",
+    "d": "Tas, kuris elgiasi be galo maloniai."
+  },
+  "3": {
+    "m": "Valdovas, Amžinasis Viešpats",
+    "d": "Suverenus Valdovas, turintis visišką valdžią; Tas, kurio valdžia yra be jokio trūkumo."
+  },
+  "4": {
+    "m": "Šventas, Tyriausiasis",
+    "d": "Tas, kuris yra tyras nuo bet kokio netobulumo, neturi nei vaikų, nei priešininkų."
+  },
+  "5": {
+    "m": "Tobulas, Ramybės Šaltinis",
+    "d": "Tas, kuris suteikia ramybę, nusiraminimą ir giedrumą. Minėdami šį vardą, skelbiame ramybę sau ir aplinkiniams."
+  },
+  "6": {
+    "m": "Saugumo Suteikėjas, Tikėjimo Įkvėpėjas",
+    "d": "Šis vardas paslaptingas net musulmonams, nes „Al-Mu'min“ kilęs iš žodžio „al-iman“, reiškiančio tikėjimą; iš jo kilęs ir žodis „al-mu'minun“ – tikintieji. Taip Koranas vadina žmones, tikinčius šešis dalykus: Dievo vienumą, angelų buvimą, apreikštąsias knygas (nepakeistas Torą, Evangeliją ir Psalmes (Zaburą) bei Koraną), pranašus, Paskutiniąją dieną (Teismo dieną) ir likimą – jo blogį ir gėrį. Tikslią pirminę šio vardo reikšmę apibrėžti labai sunku, tačiau ją galima suvokti iš gilesnio, dvasinio požiūrio."
+  },
+  "7": {
+    "m": "Globėjas",
+    "d": "Tas, kuris viešpatauja savo kūrinijai ir savo visagalybe apima visus dalykus; joks būvis ir joks dalykas nei šiame, nei aname pasaulyje neišvengia Jo valios."
+  },
+  "8": {
+    "m": "Visagalis, Brangusis",
+    "d": "Šlovingas savo viršenybe ir didybe; Al-Aziz tam tikra prasme reiškia Tą, kuris yra mielas ir brangus savo kūrinių akyse. Jis netarnauja jokiam kūriniui, ir joks kūrinys Jam nenurodo, ką daryti."
+  },
+  "9": {
+    "m": "Priverčiantis paklusti",
+    "d": "Didingasis, galingiausias savo didybe ir beribe jėga. Kai Jis sunaikina engėjus (neteisiuosius ir nusidėjėlius), savo nuosprendį įvykdo teisingai."
+  },
+  "10": {
+    "m": "Didingas",
+    "d": "Tas, kuris yra aukščiau savo kūrinių; joks kūrinys neturi teisės savintis didybės."
+  },
+  "11": {
+    "m": "Kūrėjas",
+    "d": "Visų esinių – gyvų ir negyvų, judančių ir nejudančių – Kūrėjas."
+  },
+  "12": {
+    "m": "Pradininkas",
+    "d": "Tas, kuris iškelia savo kūriniją aukščiau visų trūkumų ir netobulumų."
+  },
+  "13": {
+    "m": "Formuotojas",
+    "d": "Tas, kuris kiekvienam kūriniui suteikia išvaizdą ir pavidalą – tiek vidinį, tiek išorinį. Senąja arabų kalba šis žodis pažodžiui reiškia skulptorių, o šiuolaikine – kūrėją, dizainerį."
+  },
+  "14": {
+    "m": "Atlaidusis",
+    "d": "Tas, kuris atleidžia, ką nori ir kam nori."
+  },
+  "15": {
+    "m": "Nugalintysis",
+    "d": "Tas, kuris yra visagalis savo valiai palenkti visą kūriniją."
+  },
+  "16": {
+    "m": "Dovanotojas",
+    "d": "Tas, kuris dosniai dovanoja, nieko nereikalaudamas mainais."
+  },
+  "17": {
+    "m": "Aprūpintojas",
+    "d": "Tas, kuris kiekvienam kūriniui paskirsto tai, ko jam reikia."
+  },
+  "18": {
+    "m": "Atvėrėjas",
+    "d": "Tas, kuris vienintelis savo žinojimu ir išmintimi žino ateities ir to, kas nežinoma, raktus. Šis vardas dažnai minimas kartu su kitu vardu – „Al-‘Alīm“."
+  },
+  "19": {
+    "m": "Visa Žinantis",
+    "d": "Tas, nuo kurio niekas negali pasislėpti, nes Jis žino viską ir viską suvokia."
+  },
+  "20": {
+    "m": "Suvaržantysis",
+    "d": "Tas, kuris pagal savo išmintį suvaržo savo gėrybes."
+  },
+  "21": {
+    "m": "Praplečiantysis",
+    "d": "Tas, kuris pagal savo išmintį dosniai išskleidžia, didina ir daugina savo gėrybes."
+  },
+  "22": {
+    "m": "Pažeminantysis",
+    "d": "Tas, kuris engėjams ir išdidiesiems skiria pažeminimą ir bausmę."
+  },
+  "23": {
+    "m": "Išaukštintojas",
+    "d": "Tas, kuris pakelia būtybės garbę, padėtį ir orumą šiame žemiškame pasaulyje ir Amžinybėje."
+  },
+  "24": {
+    "m": "Garbės Suteikėjas",
+    "d": "Tas, kuris suteikia garbę ir brangią vertę."
+  },
+  "25": {
+    "m": "Žeminantysis",
+    "d": "Tas, kuris gali pažeminti ir nuvertinti bet kurį galiūną."
+  },
+  "26": {
+    "m": "Visa Girdintis",
+    "d": "Tas, kuris girdi kiekvieną garsą savo karalystėje, sklindantį iš bet kurio kūrinio, ir išklauso savo kūrinių maldavimus, į juos atsiliepdamas."
+  },
+  "27": {
+    "m": "Visa Matantis",
+    "d": "Tas, nuo kurio negali pasislėpti niekas, kas egzistuoja ar atsiranda, ir tam Jam nereikia nei akies, nei prietaiso, nei organo."
+  },
+  "28": {
+    "m": "Teisėjas",
+    "d": "Tas, kuris teisia ir sprendžia tarp kūrinių šiame pasaulyje ir Amžinybėje bei užtikrina teisingumą tarp jų; niekas kitas nesprendžia ir negalės spręsti tarp jų bei jų teisti, o Teismas Amžinybėje bus visiškai teisingas ir tinkamas."
+  },
+  "29": {
+    "m": "Teisingasis",
+    "d": "Tas, kuris yra laisvas nuo bet kokios neteisybės ir priespaudos."
+  },
+  "30": {
+    "m": "Švelnusis, Subtilusis",
+    "d": "Tas, kuris savo kūriniams dovanoja savo švelnumą ir geranoriškumą."
+  },
+  "31": {
+    "m": "Visa Suvokiantis",
+    "d": "Tas, nuo kurio negali būti paslėpta viso, kas egzistuoja, tikrovė, t. y. dalykų tiesa; Jam neišsprūsta jokia smulkmena – nei visas dalykas, nei jo dalys. Manyti, kad galima ką nors paslėpti nuo To, kuris visa sukūrė, yra apgaulė ir netikėjimas."
+  },
+  "32": {
+    "m": "Pakantusis",
+    "d": "Tas, kurio kantrybė nusidėjėlių netikėjimui pranoksta bet kokią vaizduotę (gali būti, kad jiems bus atleista)."
+  },
+  "33": {
+    "m": "Didybingasis",
+    "d": "Šį vardą sunku išversti, nes jis apima kelias reikšmes, kurias vienas žodis sunkiai perteikia, tačiau jį galima apibūdinti taip: „Al-Azīm“ – Tas, kuris yra be galo didis, didingas ir nuostabiai didžiulis, laisvas nuo bet kokio kūniško ar materialaus netobulumo."
+  },
+  "34": {
+    "m": "Didysis Atleidėjas",
+    "d": "Tas, kuris gausiai atleidžia vėl ir vėl."
+  },
+  "35": {
+    "m": "Dėkingumo Atlygintojas",
+    "d": "Tas, kuris atlygina už garbinimą, net ir už labai lengvai atliekamus darbus."
+  },
+  "36": {
+    "m": "Aukščiausiasis",
+    "d": "Tas, kuris tobulai ir nesuvokiamai yra aukščiau visko, ką sukūrė."
+  },
+  "37": {
+    "m": "Didysis",
+    "d": "Didysis: Tas, kuris yra didesnis už savo kūriniją; tokios didybės, kurią žino tik Jis."
+  },
+  "38": {
+    "m": "Saugotojas",
+    "d": "Tas, kuris saugo ir globoja savo gėrybes."
+  },
+  "39": {
+    "m": "Maitintojas, Palaikytojas",
+    "d": "Šis žodis yra vienas iš senosios arabų kalbos žodžių, sunkiai išverčiamų net į šiuolaikinę arabų kalbą. Jis reikštų: Tas, kuris teisdamas nepraleidžia jokios, net menkiausios smulkmenos."
+  },
+  "40": {
+    "m": "Atsiskaitymo Vykdytojas, Pakankamasis",
+    "d": "Tas, kuris suskaičiuos visus savo kūrinių darbus be užmaršties ir be klaidų."
+  },
+  "41": {
+    "m": "Majestotingasis",
+    "d": "Tas, kuris yra visiškai laisvas nuo palyginimo su savo kūriniais ir nuo panašumo į juos."
+  },
+  "42": {
+    "m": "Dosniausiasis, Garbingiausiasis",
+    "d": "Tas, kuris savo dosnumu apipylė savo kūriniją."
+  },
+  "43": {
+    "m": "Budrusis Stebėtojas",
+    "d": "Tas, kuris stebi ir regi visa, ką sukūrė (ir kūrinių veiksmai taip pat yra Jo kūriniai)."
+  },
+  "44": {
+    "m": "Atsiliepiantis į maldas",
+    "d": "Tas, kuris atsiliepia į savo kūrinių maldavimus, jei nori ir kam nori."
+  },
+  "45": {
+    "m": "Visa Apimantis, Beribis",
+    "d": "Arabiškai šis vardas reiškia „be galo platus“, o apibūdinant Dievą suprantama, kad Jis viską apima taip, kaip žino tik Jis."
+  },
+  "46": {
+    "m": "Išmintingiausiasis",
+    "d": "Tas, kurio Išmintis stulbino, stulbina ir stulbins kiekvieną sąmoningą ir protingą protą."
+  },
+  "47": {
+    "m": "Mylintysis",
+    "d": "Arabiškai šis žodis reiškia: Tas, kuris priartėja prie savo mylimojo gailestingumu, užuojauta ir geradarystėmis; tačiau skaitant šį vardą Korane kaskart jaučiamos vis kitos reikšmės, kurias sunku išreikšti žodžiais. Galima bandyti išversti taip: Tas, kuris iš užuojautos priartėja prie savo tarnų, nors jie nuo Jo tolsta ir Jo nešlovina."
+  },
+  "48": {
+    "m": "Šlovingasis, Garbingiausiasis",
+    "d": "Tas, kuris yra šlovinamas be galo tolimoje praeityje, dabartyje ir amžinybėje."
+  },
+  "49": {
+    "m": "Prikėlėjas",
+    "d": "Tas, kuris prikelia mirusiuosius ir suteikia gyvybę kam tik nori – žmonėms, gyvūnams ar net žemei."
+  },
+  "50": {
+    "m": "Liudytojas",
+    "d": "Liudytojas: Allahas yra galutinis ir tobulas liudytojas visko, kas įvyko Jo karalystėje, su aiškiais ir neginčijamais, visiškai nepriekaištingais įrodymais."
+  },
+  "51": {
+    "m": "Tiesa",
+    "d": "Tas, kuriam priklauso absoliuti Tiesa."
+  },
+  "52": {
+    "m": "Patikėtinis",
+    "d": "Tas, kuris laiduoja kūrinių išlaikymą ir nuo kurio negali būti paslėpta nė viena jų būsena."
+  },
+  "53": {
+    "m": "Visos jėgos Savininkas",
+    "d": "Galingasis: Allahas yra galingiausias, stipriausias; Jo jėga neturi ribų ir nėra apibūdinama fizinės jėgos sąvokomis."
+  },
+  "54": {
+    "m": "Tvirtasis",
+    "d": "Ištvermingasis: Jo vertos ištvermės, beribės, nepailstančios, nesuteptos jokio silpnumo, be pertraukos ir be paliovos, kurios jokie veiksniai negali susilpninti."
+  },
+  "55": {
+    "m": "Užtarėjas, Artimasis Globėjas",
+    "d": "Tas, kuris saugo tikinčiuosius tarnus; todėl pranašai ir jų sekėjai yra „saugomi žmonės“ ta prasme, kad jie buvo nuvesti prie to, kas privaloma, dėka To, kuris juos sukūrė, t. y. Allaho."
+  },
+  "56": {
+    "m": "Šlovinamasis",
+    "d": "Tas, kuris labiau už bet ką kitą nusipelno padėkos, šlovinimo ir giesmės."
+  },
+  "57": {
+    "m": "Visa Suskaičiuojantis",
+    "d": "Pažodžiui verčiama „skaičiuotojas“, bet reiškia Tą, kuris suskaičiuoja kiekvieną kūrinį, kiekvieną veiksmą, kiekvieną dulkelę savo karalystėje ir nuo kurio žinojimo niekas neišsprūsta."
+  },
+  "58": {
+    "m": "Pradėjėjas",
+    "d": "Tas, kuris suteikia pradžią tam, kas neegzistuoja, be pavyzdžio ir be modelio, t. y. Tas, kuris kuria kūrinius."
+  },
+  "59": {
+    "m": "Atkūrėjas",
+    "d": "Tas, kuris gyvuosius po gyvenimo grąžina į mirtį, o mirusiuosius po mirties – į gyvenimą."
+  },
+  "60": {
+    "m": "Gyvybės Davėjas",
+    "d": "Tas, kuris suteikia gyvybę bedvasiam sėklos skysčio (maniyy) mišiniui ir paverčia jį gyva būtybe, ir Tas, kuris prisikėlimo metu atgaivina žmonių, džinų ir angelų kūnus, vėl sujungdamas juos su jų sielomis."
+  },
+  "61": {
+    "m": "Gyvybės Atėmėjas",
+    "d": "Tas, kuris numarina gyvas būtybes ir mirtimi panaikina šio pasaulio galingųjų galią."
+  },
+  "62": {
+    "m": "Amžinai Gyvasis",
+    "d": "Gyvasis: Tas, kuris neatsirado, tačiau egzistuoja, ir kuriam būdingas gyvumas (hayah), tačiau šis požymis nėra toks gyvenimas kaip kūrinių, sudarytų iš sielos, kūno ir kraujo. Imamas At-Tahawi savo traktate apie tikėjimą sakė: „Tas, kuris Allahui priskiria požymį tokia prasme, kokia gali būti priskiriama žmonėms, yra netikintysis.“"
+  },
+  "63": {
+    "m": "Savaime Egzistuojantis",
+    "d": "Tas, kuris egzistuoja, yra amžinas ir nesikeičia, kurio nepaliečia nebūtis ar sunaikinimas ir kuriam nė kiek nekenkia žmonių veiksmų valdymas ir kūrimas."
+  },
+  "64": {
+    "m": "Turintysis, Nieko Nestokojantis",
+    "d": "Tas, kuriam nieko nereikia ir kurio nepasiekia nei trūkumas, nei stygius, nei poreikis."
+  },
+  "65": {
+    "m": "Didžiai Kilnusis",
+    "d": "Tas, kuris yra geresnis už bet ką kitą ir kuris gausiai, nesuskaičiuojamai ir nieko nereikalaudamas mainais dovanoja gėrybes."
+  },
+  "66": {
+    "m": "Vienintelis",
+    "d": "Unikalusis: Tas, kuris neturi sau lygaus nei savo Esybe, nei savo Veiksmais, nei savo Požymiais. Niekas nėra panašus į Jį."
+  },
+  "67": {
+    "m": "Vienas",
+    "d": "Vienas: Tas, kurio požymis yra vienatinumas."
+  },
+  "68": {
+    "m": "Amžinas Prieglobstis",
+    "d": "Tas, kuriuo galime pasikliauti bet kokiame reikale ir kurio galime šauktis visais savo poreikiais; pasak Al-Hakimo aiškinimo, Tas, kuris neturi nei vaikų, nei tėvų, nei sau panašaus, nei lygaus; Tas, kuriam nieko nereikia ir kurio reikia viskam, kad egzistuotų."
+  },
+  "69": {
+    "m": "Galingasis",
+    "d": "Tas, kurio neliečia silpnumas, kurio galia yra absoliuti ir viešpatauja visiems kūriniams ir kurio visiškai niekas negali susilpninti."
+  },
+  "70": {
+    "m": "Visos galios Kūrėjas",
+    "d": "Tas, kuris yra galingas viskam ir kurio galimybės visiškai beribės."
+  },
+  "71": {
+    "m": "Tas, kuris iškelia į priekį",
+    "d": "Tas, kuris yra laisvas nuo kūrinių savybių ir geresnis už bet kurį kūrinį; Tas, kuris nustato įvykių greitį, pagal likimą žmonių akyse paspartina tam tikrus dalykus ir pagal išmintį kiekvienam dalykui suteikia jam tinkamą vertę, rangą, laiką ir savybes."
+  },
+  "72": {
+    "m": "Tas, kuris atideda",
+    "d": "Tas, kuris yra laisvas nuo kūrinių savybių ir geresnis už bet kurį kūrinį; Tas, kuris skiria įvykiams lėtumą, pagal likimą žmonių akyse sulėtina tam tikrus dalykus ir pagal išmintį kiekvienam dalykui suteikia jam tinkamą vertę, rangą, laiką ir savybes."
+  },
+  "73": {
+    "m": "Pirmas",
+    "d": "Pirmas: Tas, kuris egzistuoja be kūrinių, be pradžios ir be laiko; Tas, kuris laisvas nuo sukurtumo, nuo naujų požymių atsiradimo ir nuo kitimo; Tas, kuris egzistuoja neatsiradęs."
+  },
+  "74": {
+    "m": "Paskutinis",
+    "d": "Paskutinis: Tas, kuris egzistuoja be pertrūkio, kai kūriniai kiekvieną akimirką nyksta; Amžinasis, kuris sunaikina, o pats yra laisvas nuo sunaikinimo ir nuo vieno ar kelių požymių išnykimo; Tas, kurio nepaliečia pabaigos ir sunaikinimo sąvoka."
+  },
+  "75": {
+    "m": "Akivaizdusis",
+    "d": "Tas, kurio buvimas visame kame apsireiškia įrodymais – galios ir viešpatavimo prasme, o ne kaip kažkas, kas būtų kokiame nors kūne vietos, pavidalo ar būdo prasme."
+  },
+  "76": {
+    "m": "Paslėptasis",
+    "d": "Tas, kuris yra apsaugotas nuo kūrinių klaidingų bandymų priskirti Kūrėjui žmogiškas ar kūrinių savybes, ir Tas, kuris sukuria kūrinių savybes bei jų pavidalus."
+  },
+  "77": {
+    "m": "Valdytojas",
+    "d": "Tas, kuriam priklauso viskas, kuris visa tvarko ir valdo ir kuris visa kuria pagal išmintį."
+  },
+  "78": {
+    "m": "Aukščiausiai Išaukštintasis",
+    "d": "Tas, kuris yra laisvas nuo kūrinių požymių ir kurio galia kūriniams yra beribė."
+  },
+  "79": {
+    "m": "Geradarys",
+    "d": "Tas, kuris gali suteikti tikėjimą ir palaimą visiems kūriniams; vieni iš jų būna dėkingi, kiti – ne: pirmieji vadinami musulmonais arba tikinčiaisiais, o kiti – nemusulmonais arba netikinčiaisiais."
+  },
+  "80": {
+    "m": "Atgailos Priėmėjas",
+    "d": "Tas, kuris suteikia atleidimą atgailaujantiems kiekvieną kartą, kai jie atgailauja."
+  },
+  "81": {
+    "m": "Atpildo Vykdytojas",
+    "d": "Tas, kuris vykdo atpildą."
+  },
+  "82": {
+    "m": "Atleidžiantysis",
+    "d": "Tas, kuris nuodėmę pamiršta ir ją atleidžia, ir Tas, kuris kiekvienoje iš pažiūros beviltiškoje padėtyje palieka atviras duris į garbę, išlaikymą ir palaimas ar į neatidėliotiną atgailą."
+  },
+  "83": {
+    "m": "Maloniausiasis",
+    "d": "Tas, kuris gali suteikti begalę gėrybių nieko nereikalaudamas mainais ir be jokios būtinybės."
+  },
+  "84": {
+    "m": "Visos valdžios Savininkas",
+    "d": "Tas, kuris kuria ir pagal likimą paskirsto visą suverenumą, viešpatavimą, nuosavybę ir plačią galią, suteikiamą kai kuriems kūriniams šiame žemiškame pasaulyje."
+  },
+  "85": {
+    "m": "Didybės ir Dosnumo Savininkas",
+    "d": "Tai reiškia, kad Allahas iš tiesų yra geresnis už bet ką kitą – tai patvirtina visi įrodymai ir paneigia priešingą teiginį, todėl šio dalyko neverta ginčyti, neigti ar jam priešintis; Jis yra Tas, kuris apdovanoja palaimomis tuos, kurie tai suprato: jie pažins Jo šventumą, pasieks sėkmę ir Teismo dieną bus teisingai vedami."
+  },
+  "86": {
+    "m": "Teisingai Atlyginantis",
+    "d": "Tas, kuris teisia didžiausiu teisingumu, kuris yra laisvas nuo bet kokios neteisybės ir tironijos ir kuris niekam neprivalo atsiskaityti."
+  },
+  "87": {
+    "m": "Surinkėjas",
+    "d": "Tas, kuris surinks kūrinius dieną, dėl kurios nėra jokių abejonių – Teismo dieną."
+  },
+  "88": {
+    "m": "Turtingasis",
+    "d": "Tas, kuriam nereikia kūrinių ir be kurio – al-Ghaniyy – kūriniai negali išsiversti [Jis yra Tas, kuris juos sukūrė, palaiko jų buvimą ir nuolat juos keičia]."
+  },
+  "89": {
+    "m": "Praturtintojas",
+    "d": "Tas, kuris patenkina kūrinių poreikius ir suteikia jiems išlaikymą."
+  },
+  "90": {
+    "m": "Žalos Sulaikytojas",
+    "d": "Tas, kuris kiekvienam kūriniui skiria jo pergales ir apsaugą ir kuris pagal likimą juos visada saugo."
+  },
+  "91": {
+    "m": "Žalos Kūrėjas",
+    "d": "Tas, kuris yra visagalis neišvengiamai atnešti negandą, kuri pagal likimą turi ištikti kūrinį."
+  },
+  "92": {
+    "m": "Naudos Teikėjas",
+    "d": "Tas, kuris yra visagalis neišvengiamai atnešti naudą, kurią pagal likimą turi gauti kūrinys."
+  },
+  "93": {
+    "m": "Šviesa",
+    "d": "Šviesa: Tas, kuris pagal likimą veda į tikslą tuos, kurie yra pagundų grobis, ir nukreipia juos teisingu keliu; Allahas yra Tas, kuris veda tikinčiuosius į tikėjimo šviesą, kuria šviesą ir nėra šviesa, kuri būtų tik kūrinys."
+  },
+  "94": {
+    "m": "Vedlys",
+    "d": "Tas, kuris kai kuriems kūriniams skiria malonę būti teisingai vedamiems ir pažinti teisingumą."
+  },
+  "95": {
+    "m": "Neprilygstamasis Kūrėjas",
+    "d": "Tas, kuris sukuria kūrinius ir šį pasaulį ne iš anksčiau buvusios medžiagos ir ne pagal ankstesnį modelį, o be pirmtako, be pavyzdžio ir be precedento."
+  },
+  "96": {
+    "m": "Amžinai Išliekantis",
+    "d": "Tas, kurio buvimą, laisvą nuo sunaikinimo ir kitimo, pripažįsta sveikas protas ir negali teigti priešingai."
+  },
+  "97": {
+    "m": "Paveldėtojas",
+    "d": "Tas, kuris egzistuoja ir nesikeičia, kai kūriniai išnyksta."
+  },
+  "98": {
+    "m": "Teisingiausias Vedlys",
+    "d": "Tas, kuris veda kūrinius į tai, kas jiems naudingiausia."
+  },
+  "99": {
+    "m": "Kantrusis",
+    "d": "Tas, kuris atideda nusidėjėlių bausmę iki nustatytos dienos ir suteikia jiems palengvėjimą bei laiko iki meto, kurio datos nė vienas iš jų nežino."
+  }
+}

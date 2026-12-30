@@ -1,10 +1,12 @@
 // Home page <title>, <h1> and (where the site description is too long or too general) the meta description.
 // Each language names the app in its own script, as in common.ts, and its main sections in its own words.
-import type { Locale } from "../config";
+import type { Locale, LocaleA, LocaleB } from "../config";
+import { seoA } from "./added/seo.A";
+import { seoB } from "./added/seo.B";
 
 export type Seo = { title: string; h1: string; description?: string };
 
-export const seo: Record<Locale, Seo> = {
+const seo32: Omit<Record<Locale, Seo>, LocaleA | LocaleB> = {
   ar: {
     title: "رفيق المسلم — تطبيق القرآن الكريم ومواقيت الصلاة والأذكار",
     h1: "رفيق المسلم: القرآن الكريم ومواقيت الصلاة والأذكار في تطبيق واحد",
@@ -62,3 +64,5 @@ export const seo: Record<Locale, Seo> = {
   gu: { title: "Rafiq Al Muslim — કુરઆન, નમાઝના સમય અને અઝકાર", h1: "Rafiq Al Muslim: પવિત્ર કુરઆન, નમાઝના સમય અને અઝકાર" },
   my: { title: "Rafiq Al Muslim — ကုရ်အာန်၊ နမာဇ်ချိန်များနှင့် အဇ်ကာရ်", h1: "Rafiq Al Muslim — ကုရ်အာန်မြတ်၊ နမာဇ်ချိန်များနှင့် အဇ်ကာရ်" },
 };
+
+export const seo: Record<Locale, Seo> = { ...seo32, ...seoA, ...seoB };

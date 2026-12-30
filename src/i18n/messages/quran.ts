@@ -1,5 +1,7 @@
 // Qur'an section wording (index + mushaf reader + ayah panel). App wording comes from appT where it exists.
-import type { Locale } from "../config";
+import type { Locale, LocaleA, LocaleB } from "../config";
+import { quranA } from "./added/quran.A";
+import { quranB } from "./added/quran.B";
 
 export type QuranMessages = {
   title: string;
@@ -835,7 +837,7 @@ const es: QuranMessages = {
   ayah: "Aleya",
 };
 
-export const quran: Record<Locale, QuranMessages> = { ar, en, ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
+const quran32: Omit<Record<Locale, QuranMessages>, LocaleA | LocaleB> = { ar, en, ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
 "az-Latn": {
   title: "Qurani-Kərim",
   description: "Qurani-Kərimi Mədinə Müshəfində səhifə-səhifə, tərcümə, təfsir və ayə-ayə tilavətlə oxuyun.",
@@ -1057,3 +1059,5 @@ export const quran: Record<Locale, QuranMessages> = { ar, en, ur, fa, ru, ms, tr
 
 export const fill = (s: string, params: Record<string, string | number>) =>
   Object.entries(params).reduce((acc, [k, v]) => acc.replaceAll(`{${k}}`, String(v)), s);
+
+export const quran: Record<Locale, QuranMessages> = { ...quran32, ...quranA, ...quranB };

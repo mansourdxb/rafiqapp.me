@@ -1,6 +1,8 @@
 // Hijri calendar page strings. Month names, occasion names and "upcoming"/"today" come from the
 // app (appT: hijri.*, countdown.*, calendar.*, alm.occasions.*, fasting.whiteDays).
-import type { Locale } from "../config";
+import type { Locale, LocaleA, LocaleB } from "../config";
+import { calendarMsgA } from "./added/calendar.A";
+import { calendarMsgB } from "./added/calendar.B";
 
 export type CalendarMsg = {
   title: string;
@@ -467,7 +469,7 @@ const es: CalendarMsg = {
   note: "Calendario Umm al-Qura. El inicio de un mes puede variar un día según el avistamiento de la luna en tu país.",
 };
 
-export const calendarMsg: Record<Locale, CalendarMsg> = { ar, en, ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
+const calendarMsg32: Omit<Record<Locale, CalendarMsg>, LocaleA | LocaleB> = { ar, en, ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
 "az-Latn": {
   title: "Hicri təqvim",
   description:
@@ -588,3 +590,5 @@ export const calendarMsg: Record<Locale, CalendarMsg> = { ar, en, ur, fa, ru, ms
   note: "အွမ်မုလ်ကုရာ ပြက္ခဒိန်။ သင့်နိုင်ငံ၏ လမြင်ခြင်းအပေါ် မူတည်၍ လတစ်လ၏ စတင်ရက်သည် တစ်ရက် ကွာခြားနိုင်ပါသည်။",
   },
 };
+
+export const calendarMsg: Record<Locale, CalendarMsg> = { ...calendarMsg32, ...calendarMsgA, ...calendarMsgB };

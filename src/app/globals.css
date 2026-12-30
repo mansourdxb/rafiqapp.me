@@ -111,6 +111,33 @@ html[lang="my"] body {
   line-height: 1.75; /* Burmese stacks tall marks above and below the line */
 }
 
+/* Languages added 2026-12-30. */
+/* Latin letters Roboto's latin subset lacks (ɛ ɔ ɓ ɗ ŋ ɲ ẹ ọ ş ț ė ų ł, Vietnamese tones): the whole page in Noto Sans, like Hausa. */
+html[lang="yo"] body, html[lang="ff"] body, html[lang="bm"] body, html[lang="mos"] body, html[lang="aa"] body,
+html[lang="rw"] body, html[lang="rn"] body, html[lang="ak"] body, html[lang="ln"] body, html[lang="vi"] body,
+html[lang="bs"] body, html[lang="sq"] body, html[lang="hr"] body, html[lang="ro"] body, html[lang="lt"] body {
+  font-family: var(--font-noto-latin), var(--font-roboto), var(--font-almarai), var(--font-noto-ar), ui-sans-serif, system-ui, sans-serif;
+}
+/* Tajik (ҳ ӣ ӯ ҷ қ ғ) and Kyrgyz (ң ө ү): Roboto's cyrillic-ext subset, like Kazakh. */
+html[lang="tg"] body, html[lang="ky"] body {
+  font-family: var(--font-roboto), var(--font-roboto-cyrext), var(--font-almarai), var(--font-noto-ar), ui-sans-serif, system-ui, sans-serif;
+}
+/* Uyghur: Almarai has no Uyghur letters (ې ۆ ۈ ۋ ە ڭ), so Uyghur is set in Noto Sans Arabic, like Pashto. */
+html[lang="ug"] body {
+  font-family: var(--font-noto-ar), var(--font-roboto), ui-sans-serif, system-ui, sans-serif;
+}
+/* Thai, Telugu, Kannada, Sinhala, Khmer, Georgian: Latin from Roboto, the script from its Noto Sans. */
+html[lang="th"] body { font-family: var(--font-roboto), var(--font-noto-thai), var(--font-almarai), var(--font-noto-ar), ui-sans-serif, system-ui, sans-serif; line-height: 1.7; }
+html[lang="te"] body { font-family: var(--font-roboto), var(--font-noto-telu), var(--font-almarai), var(--font-noto-ar), ui-sans-serif, system-ui, sans-serif; line-height: 1.7; }
+html[lang="kn"] body { font-family: var(--font-roboto), var(--font-noto-knda), var(--font-almarai), var(--font-noto-ar), ui-sans-serif, system-ui, sans-serif; line-height: 1.7; }
+html[lang="si"] body { font-family: var(--font-roboto), var(--font-noto-sinh), var(--font-almarai), var(--font-noto-ar), ui-sans-serif, system-ui, sans-serif; line-height: 1.7; }
+html[lang="km"] body { font-family: var(--font-roboto), var(--font-noto-khmr), var(--font-almarai), var(--font-noto-ar), ui-sans-serif, system-ui, sans-serif; line-height: 1.75; }
+html[lang="ka"] body { font-family: var(--font-roboto), var(--font-noto-geor), var(--font-almarai), var(--font-noto-ar), ui-sans-serif, system-ui, sans-serif; }
+/* Japanese: Latin from Roboto, kana/kanji from the system's Japanese font (no CJK web font), like Chinese. */
+html[lang="ja"] body {
+  font-family: var(--font-roboto), "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", "Noto Sans CJK JP", "Noto Sans JP", var(--font-almarai), var(--font-noto-ar), ui-sans-serif, system-ui, sans-serif;
+}
+
 /* Uzbek in Cyrillic: ғ қ ҳ from Roboto's cyrillic-ext subset, the rest from Roboto. */
 html[lang="uz-Cyrl"] body {
   font-family: var(--font-roboto), var(--font-roboto-cyrext), var(--font-almarai), var(--font-noto-ar), ui-sans-serif, system-ui, sans-serif;

@@ -1,5 +1,7 @@
 // Tasbih page (/tasbeeh/). Wording follows the app's السبحة (counter.*) where it has it.
-import type { Locale } from "../config";
+import type { Locale, LocaleA, LocaleB } from "../config";
+import { tasbeehA } from "./added/tasbeeh.A";
+import { tasbeehB } from "./added/tasbeeh.B";
 
 export type TasbeehMessages = {
   title: string;
@@ -701,7 +703,7 @@ const es: TasbeehMessages = {
   vibrate: "Vibración",
 };
 
-export const tasbeeh: Record<Locale, TasbeehMessages> = { ar, en, ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
+const tasbeeh32: Omit<Record<Locale, TasbeehMessages>, LocaleA | LocaleB> = { ar, en, ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
 "az-Latn": {
   title: "Təsbeh",
   subtitle: "Allahı zikr edin və sayınızı izləyin — cihazınızda saxlanılır",
@@ -885,3 +887,5 @@ export const tasbeeh: Record<Locale, TasbeehMessages> = { ar, en, ur, fa, ru, ms
   vibrate: "တုန်ခါမှု",
   },
 };
+
+export const tasbeeh: Record<Locale, TasbeehMessages> = { ...tasbeeh32, ...tasbeehA, ...tasbeehB };

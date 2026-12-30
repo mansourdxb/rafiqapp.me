@@ -1,6 +1,8 @@
 // Hadith section strings. App wording (hadith.*, hadithLib.*, hadithSearch.*) comes from appT();
 // these are the site-only strings. Book names: ar/en/ur/fa as in the app's HADITH_BOOKS.
-import type { Locale } from "../config";
+import type { Locale, LocaleA, LocaleB } from "../config";
+import { hadithA } from "./added/hadith.A";
+import { hadithB } from "./added/hadith.B";
 
 type BookNames = Record<"bukhari" | "muslim" | "abudawud" | "tirmidhi" | "nasai" | "ibnmajah" | "malik" | "darimi" | "ahmed", string>;
 
@@ -954,7 +956,7 @@ const es: HadithMessages = {
   chapterMeta: "{chapter} — {book}: {n} hadices en árabe con traducción.",
 };
 
-export const hadith: Record<Locale, HadithMessages> = { ar, en, ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
+const hadith32: Omit<Record<Locale, HadithMessages>, LocaleA | LocaleB> = { ar, en, ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
 "az-Latn": {
   books: {
     bukhari: "Səhih əl-Buxari",
@@ -1213,3 +1215,5 @@ export const hadith: Record<Locale, HadithMessages> = { ar, en, ur, fa, ru, ms, 
 export function fill(s: string, p: Record<string, string | number>) {
   return s.replace(/\{(\w+)\}/g, (m, k) => (k in p ? String(p[k]) : m));
 }
+
+export const hadith: Record<Locale, HadithMessages> = { ...hadith32, ...hadithA, ...hadithB };

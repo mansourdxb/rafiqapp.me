@@ -1,0 +1,398 @@
+{
+  "1": {
+    "m": "Đấng Độ Lượng",
+    "d": "Đấng muốn điều tốt lành và lòng thương xót cho tất cả tạo vật của Ngài"
+  },
+  "2": {
+    "m": "Đấng Khoan Dung",
+    "d": "Đấng đối xử vô cùng nhân hậu"
+  },
+  "3": {
+    "m": "Đức Vua / Đấng Chủ Tể Đời Đời",
+    "d": "Đấng Chủ Tể tối cao, Đấng nắm trọn vương quyền, Đấng có vương quyền hoàn toàn không tì vết"
+  },
+  "4": {
+    "m": "Đấng Linh Thiêng",
+    "d": "Đấng trong sạch khỏi mọi khiếm khuyết, không có con cái và không có đối thủ"
+  },
+  "5": {
+    "m": "Đấng Bằng An",
+    "d": "Đấng ban sự bình an, yên tĩnh và thanh thản. Khi nhắc đến tên gọi này, chúng ta mong cầu sự bình an cho bản thân và cho những người xung quanh."
+  },
+  "6": {
+    "m": "Đấng Ban Đức Tin",
+    "d": "Tên gọi này có ý nghĩa sâu xa ngay cả đối với người Muslim, vì \"Al-Mu'min\" bắt nguồn từ \"Al-Iman\" nghĩa là đức tin; từ đó có \"Al-Mu'minun\" nghĩa là những người có đức tin, tên gọi mà Qur’an dùng cho những ai tin vào 6 điều: tính duy nhất của Allah, sự tồn tại của các Thiên Thần, các Kinh Sách (Tawrah, Injil và Zabur nguyên bản chưa bị sửa đổi, và Qur’an), các Nabi, Ngày Cuối Cùng (Ngày Phán Xét) và sự Tiền Định cả tốt lẫn xấu. Ý nghĩa chính xác của tên gọi này rất khó xác định theo nghĩa gốc, nhưng có thể được hiểu ở một tầng nghĩa sâu sắc hơn."
+  },
+  "7": {
+    "m": "Đấng Ban Sự An Ninh",
+    "d": "Đấng chi phối tạo vật của Ngài bằng quyền năng tuyệt đối trên mọi phương diện; không trạng thái hay phương diện nào ở thế giới này hay ở Đời Sau nằm ngoài ý muốn của Ngài."
+  },
+  "8": {
+    "m": "Đấng Quý Báu / Đấng Quyền Năng",
+    "d": "Đấng Vinh Quang bởi sự tối thượng và vĩ đại của Ngài; Al-Aziz theo một nghĩa còn là Đấng đáng quý và quý báu trong mắt tạo vật của Ngài. Ngài không phải là bề tôi của bất kỳ tạo vật nào, và không tạo vật nào sai khiến được Ngài phải làm gì."
+  },
+  "9": {
+    "m": "Đấng Bất Khả Kháng",
+    "d": "Đấng Vĩ Đại, Đấng có quyền lực tối thượng bởi sự vĩ đại và sức mạnh vô hạn của Ngài. Khi Ngài tiêu diệt những kẻ áp bức (bất công và tội lỗi), Ngài thi hành phán quyết của Ngài một cách công minh."
+  },
+  "10": {
+    "m": "Đấng Tự Hào",
+    "d": "Đấng vượt trên tạo vật của Ngài; không tạo vật nào có quyền tự nhận sự vĩ đại."
+  },
+  "11": {
+    "m": "Đấng Tạo Hóa",
+    "d": "Đấng tạo ra mọi sự tồn tại, sống hay chết, chuyển động hay bất động."
+  },
+  "12": {
+    "m": "Đấng Khởi Sự",
+    "d": "Đấng nâng tạo vật của Ngài vượt trên mọi lỗi lầm và khiếm khuyết."
+  },
+  "13": {
+    "m": "Đấng Ban Hình Thể",
+    "d": "Đấng ban dáng vẻ và hình dạng cho mỗi tạo vật, cả bên trong lẫn bên ngoài. Trong tiếng Ả Rập cổ, từ này theo nghĩa đen là nhà điêu khắc, còn trong tiếng Ả Rập hiện đại thì nghĩa đen là nhà thiết kế."
+  },
+  "14": {
+    "m": "Đấng Hằng Tha Thứ",
+    "d": "Đấng tha thứ điều Ngài muốn cho người Ngài muốn."
+  },
+  "15": {
+    "m": "Đấng Chế Ngự Tối Cao",
+    "d": "Đấng toàn năng khiến mọi tạo vật phải khuất phục ý muốn của Ngài."
+  },
+  "16": {
+    "m": "Đấng Hằng Ban Phát",
+    "d": "Đấng ban cho vô cùng nhiều mà không nhận lại bất cứ thứ gì."
+  },
+  "17": {
+    "m": "Đấng Ban Phát Bổng Lộc",
+    "d": "Đấng phân phát cho mỗi tạo vật những gì nó cần."
+  },
+  "18": {
+    "m": "Đấng Khai Mở",
+    "d": "Đấng duy nhất nắm giữ chìa khóa của tương lai và điều vô hình, bằng kiến thức và sự sáng suốt của Ngài. Tên gọi này thường đi kèm với tên gọi tiếp theo \"Al-‘Alīm\"."
+  },
+  "19": {
+    "m": "Đấng Toàn Tri",
+    "d": "Đấng mà không gì có thể che giấu được, bởi Ngài biết hết mọi điều và thấu suốt mọi việc."
+  },
+  "20": {
+    "m": "Đấng Thu Hẹp",
+    "d": "Đấng thu hẹp ân huệ của Ngài theo sự sáng suốt."
+  },
+  "21": {
+    "m": "Đấng Mở Rộng",
+    "d": "Đấng giải tỏa, gia tăng và nhân bội ân huệ của Ngài theo sự sáng suốt."
+  },
+  "22": {
+    "m": "Đấng Hạ Thấp",
+    "d": "Đấng định cho những kẻ áp bức và ngạo mạn phải chịu sự hèn hạ và trừng phạt."
+  },
+  "23": {
+    "m": "Đấng Nâng Cao",
+    "d": "Đấng nâng cao danh dự, địa vị và uy tín của một người ở trần gian này và ở Đời Sau."
+  },
+  "24": {
+    "m": "Đấng Ban Vinh Dự",
+    "d": "Đấng ban vinh dự và giá trị quý báu."
+  },
+  "25": {
+    "m": "Đấng Hạ Nhục",
+    "d": "Đấng có thể hạ nhục và làm mất giá trị bất kỳ kẻ dũng mãnh nào."
+  },
+  "26": {
+    "m": "Đấng Hằng Nghe",
+    "d": "Đấng nghe mọi tiếng động và âm thanh trong vương quốc của Ngài phát ra từ bất kỳ tạo vật nào, và cũng là Đấng lắng nghe lời cầu xin của tạo vật để đáp lại."
+  },
+  "27": {
+    "m": "Đấng Hằng Thấy",
+    "d": "Đấng mà không điều gì đang tồn tại hay sắp tồn tại có thể thoát khỏi Ngài, mà Ngài không cần đến mắt, công cụ hay giác quan nào."
+  },
+  "28": {
+    "m": "Đấng Phân Xử",
+    "d": "Ngài là Đấng phán xét và phân định giữa các tạo vật ở trần gian và ở Đời Sau, Đấng bảo đảm sự công bằng giữa họ; ngoài Ngài không ai có thể phân định và phán xét họ; và cuộc Phán Xét ở Đời Sau sẽ hoàn toàn công minh và thỏa đáng."
+  },
+  "29": {
+    "m": "Đấng Công Bằng",
+    "d": "Đấng hoàn toàn trong sạch khỏi mọi hình thức bất công và áp bức."
+  },
+  "30": {
+    "m": "Đấng Tinh Tế",
+    "d": "Đấng ban cho tạo vật của Ngài sự dịu dàng và lòng nhân hậu của Ngài."
+  },
+  "31": {
+    "m": "Đấng Thông Toàn",
+    "d": "Ngài là Đấng mà thực chất của mọi thứ đang tồn tại, tức chân lý của vạn vật, không thể bị che giấu; không chi tiết nào thoát khỏi Ngài, dù là toàn thể sự vật hay từng phần của nó; và cho rằng có thể che giấu điều gì với Đấng tạo ra mọi thứ là ảo tưởng và vô đức tin."
+  },
+  "32": {
+    "m": "Đấng Chịu Đựng",
+    "d": "Đấng có lòng kiên nhẫn đối với sự vô đức tin của những kẻ tội lỗi vượt quá mọi tưởng tượng (họ vẫn có thể được tha thứ)."
+  },
+  "33": {
+    "m": "Đấng Hùng Vĩ",
+    "d": "Tên gọi này khó dịch vì nó bao hàm nhiều nghĩa mà không một từ nào diễn đạt trọn vẹn, nhưng có thể hiểu như sau: \"Al-Adhīm\" là Đấng Uy Nghiêm, Hùng Vĩ và Vĩ Đại tột bậc, vượt xa mọi khiếm khuyết của thể xác hay vật chất."
+  },
+  "34": {
+    "m": "Đấng Rất Mực Tha Thứ",
+    "d": "Đấng tha thứ vô cùng, hết lần này đến lần khác."
+  },
+  "35": {
+    "m": "Đấng Hằng Tri Ân",
+    "d": "Đấng tỏ lòng tri ân đối với việc thờ phượng của bầy tôi, dù việc đó dễ thực hiện đến đâu."
+  },
+  "36": {
+    "m": "Đấng Tối Cao",
+    "d": "Đấng ở bên trên tất cả những gì Ngài đã tạo ra một cách hoàn hảo, vượt ngoài mọi sự tưởng tượng."
+  },
+  "37": {
+    "m": "Đấng Vĩ Đại",
+    "d": "Đấng Vĩ Đại: Đấng lớn lao hơn tạo vật của Ngài, một sự vĩ đại mà chỉ riêng Ngài biết."
+  },
+  "38": {
+    "m": "Đấng Gìn Giữ",
+    "d": "Đấng bảo vệ và gìn giữ ân huệ của Ngài."
+  },
+  "39": {
+    "m": "Đấng Nuôi Dưỡng",
+    "d": "Từ này thuộc những từ cổ của tiếng Ả Rập, rất khó dịch ngay cả sang tiếng Ả Rập hiện đại. Nó có thể mang nghĩa: Đấng không bỏ sót chi tiết nào khi phán xét, dù là nhỏ nhặt nhất."
+  },
+  "40": {
+    "m": "Đấng Thanh Toán, Đấng Đủ Đầy",
+    "d": "Ngài là Đấng sẽ tính toán mọi việc làm của tạo vật mà không quên sót hay nhầm lẫn."
+  },
+  "41": {
+    "m": "Đấng Uy Nghiêm",
+    "d": "Đấng hoàn toàn không thể bị so sánh với tạo vật của Ngài và cũng không giống chúng."
+  },
+  "42": {
+    "m": "Đấng Rộng Lượng, Đấng Cao Quý",
+    "d": "Đấng tràn ngập tạo vật của Ngài bằng lòng rộng lượng."
+  },
+  "43": {
+    "m": "Đấng Giám Sát",
+    "d": "Đấng quan sát và theo dõi tất cả những gì Ngài đã tạo ra (và hành động của tạo vật cũng do Ngài tạo ra)."
+  },
+  "44": {
+    "m": "Đấng Đáp Lại Lời Cầu Xin",
+    "d": "Đấng đáp lại lời cầu xin của tạo vật nếu Ngài muốn và cho ai Ngài muốn."
+  },
+  "45": {
+    "m": "Đấng Bao La, Đấng Vô Biên",
+    "d": "Tên gọi này trong tiếng Ả Rập nghĩa là vô cùng rộng lớn; nhưng khi dùng cho Allah thì được hiểu là Ngài bao trùm và bao quát tất cả mọi thứ theo cách mà chỉ riêng Ngài biết."
+  },
+  "46": {
+    "m": "Đấng Thông Thái",
+    "d": "Đấng có sự sáng suốt đã, đang và sẽ khiến mọi trí óc tỉnh táo và thông minh phải kinh ngạc."
+  },
+  "47": {
+    "m": "Đấng Tràn Đầy Yêu Thương",
+    "d": "Từ này trong tiếng Ả Rập nghĩa là: Đấng đến gần người Ngài yêu thương bằng lòng thương xót, sự trắc ẩn và lòng nhân hậu; nhưng mỗi lần đọc tên gọi này trong Qur’an, người ta lại cảm nhận những ý nghĩa khác nhau, khó diễn đạt thành lời. Có thể dịch là: Đấng đến gần bầy tôi của Ngài vì lòng trắc ẩn, dù họ xa rời Ngài và không tôn vinh Ngài."
+  },
+  "48": {
+    "m": "Đấng Vinh Quang, Đấng Đáng Kính Nhất",
+    "d": "Đấng được tôn vinh từ vô thủy, ở hiện tại và mãi mãi về sau."
+  },
+  "49": {
+    "m": "Đấng Phục Sinh",
+    "d": "Đấng làm cho người chết sống lại và ban sự sống cho bất cứ điều gì Ngài muốn, dù là con người, động vật hay chỉ là đất đai."
+  },
+  "50": {
+    "m": "Đấng Chứng Kiến",
+    "d": "Đấng Chứng Kiến: Allah là nhân chứng tối hậu và hoàn hảo cho mọi điều đã xảy ra trong vương quốc của Ngài, với những bằng chứng rõ ràng, hiển nhiên và hoàn toàn không thể chối cãi."
+  },
+  "51": {
+    "m": "Đấng Chân Lý",
+    "d": "Đấng nắm giữ Chân Lý tuyệt đối."
+  },
+  "52": {
+    "m": "Đấng Trông Coi",
+    "d": "Đấng bảo đảm sự nuôi sống của tạo vật và là Đấng mà không trạng thái nào của họ có thể che giấu được."
+  },
+  "53": {
+    "m": "Đấng Hùng Mạnh",
+    "d": "Đấng Hùng Mạnh: Allah là Đấng quyền lực nhất, mạnh mẽ nhất; sức mạnh của Ngài không có giới hạn và không thể được mô tả bằng những định nghĩa về sức mạnh thể chất."
+  },
+  "54": {
+    "m": "Đấng Kiên Cường",
+    "d": "Đấng Bền Vững: một sự bền vững xứng đáng với Ngài, vô hạn, không mệt mỏi, không bị bất kỳ sự yếu đuối nào làm suy giảm, không ngừng nghỉ, không gián đoạn và không yếu tố nào có thể làm giảm bớt."
+  },
+  "55": {
+    "m": "Đấng Bảo Hộ",
+    "d": "Đấng che chở những bầy tôi có đức tin; vì thế các Nabi và những người đi theo họ là \"những người được che chở\", theo nghĩa họ được hướng dẫn làm điều bắt buộc nhờ Đấng đã tạo ra họ, tức là nhờ Allah."
+  },
+  "56": {
+    "m": "Đấng Đáng Ca Tụng",
+    "d": "Đấng xứng đáng được tạ ơn, tôn vinh và ca ngợi hơn bất kỳ ai khác."
+  },
+  "57": {
+    "m": "Đấng Kiểm Kê",
+    "d": "Theo nghĩa đen là người đếm, nhưng có nghĩa là Đấng đếm từng tạo vật, từng hành động, từng hạt bụi trong vương quốc của Ngài, và không điều gì thoát khỏi kiến thức của Ngài."
+  },
+  "58": {
+    "m": "Đấng Khởi Nguồn",
+    "d": "Đấng ban khởi đầu cho những gì chưa tồn tại, không cần khởi điểm, không cần khuôn mẫu, tức là Đấng tạo ra các tạo vật."
+  },
+  "59": {
+    "m": "Đấng Phục Hồi",
+    "d": "Đấng đưa người sống trở về cái chết sau sự sống và đưa người chết trở lại sự sống sau cái chết."
+  },
+  "60": {
+    "m": "Đấng Ban Sự Sống",
+    "d": "Đấng ban sự sống cho một hỗn hợp maniyy, tức tinh dịch không có linh hồn, và biến nó thành một sinh thể sống; và là Đấng ban sự sống cho thân xác của con người, Jinn và Thiên Thần bằng cách hợp nhất chúng với linh hồn vào lúc phục sinh."
+  },
+  "61": {
+    "m": "Đấng Làm Cho Chết",
+    "d": "Ngài là Đấng làm cho các sinh thể chết đi và là Đấng triệt tiêu quyền lực của những kẻ quyền thế trên đời này bằng cái chết."
+  },
+  "62": {
+    "m": "Đấng Hằng Sống",
+    "d": "Đấng Hằng Sống: Đấng không được sinh thành mà vẫn tồn tại, và là Đấng có sự sống (hayah), nhưng thuộc tính này không phải là sự sống như sự sống (hayah) của tạo vật vốn được cấu thành từ linh hồn, thịt và máu. Imam At-Tahawiyy đã nói trong tác phẩm về đức tin của ông rằng \"ai gán cho Allah một thuộc tính theo nghĩa thuộc những điều có thể gán cho con người thì người đó là kẻ vô đức tin\""
+  },
+  "63": {
+    "m": "Đấng Bất Diệt",
+    "d": "Đấng tồn tại, vĩnh cửu và không thay đổi, Đấng không bị tác động bởi sự không tồn tại hay hủy diệt, và hoàn toàn không bị ảnh hưởng bởi việc chi phối và tạo ra hành vi của con người"
+  },
+  "64": {
+    "m": "Đấng Nhận Biết",
+    "d": "Đấng không cần bất cứ thứ gì và không bị sự thiếu thốn hay nhu cầu chạm đến"
+  },
+  "65": {
+    "m": "Đấng Cao Sang",
+    "d": "Đấng tốt đẹp hơn bất kỳ ai khác và là Đấng ban vô số ân huệ một cách rộng rãi mà không cần đền đáp"
+  },
+  "66": {
+    "m": "Đấng Độc Nhất",
+    "d": "Đấng Độc Nhất: Đấng không có ai tương đồng, dù trong Bản Thể, Hành Động hay Thuộc Tính của Ngài. Không gì giống như Ngài"
+  },
+  "67": {
+    "m": "Đấng Duy Nhất",
+    "d": "Đấng Duy Nhất: Đấng có sự duy nhất là một thuộc tính"
+  },
+  "68": {
+    "m": "Đấng Tự Hữu",
+    "d": "Đấng mà chúng ta có thể nương tựa trong mọi việc và có thể cầu xin cho mọi nhu cầu; Đấng không có con cái hay cha mẹ, không có ai tương tự hay ngang bằng, theo giải thích của Al-Hakim; Đấng không cần đến bất cứ thứ gì và là Đấng mà mọi thứ đều cần đến để tồn tại, v.v."
+  },
+  "69": {
+    "m": "Đấng Đầy Quyền Lực",
+    "d": "Đấng không bị sự yếu đuối chạm đến, Đấng có quyền năng tuyệt đối chi phối mọi tạo vật và là Đấng mà không gì có thể làm suy yếu"
+  },
+  "70": {
+    "m": "Đấng Tạo Ra Mọi Quyền Lực",
+    "d": "Đấng có quyền năng trên tất cả mọi thứ và là Đấng có khả năng hoàn toàn vô hạn"
+  },
+  "71": {
+    "m": "Đấng Đưa Lên Trước",
+    "d": "Ngài là Đấng không mang đặc tính của tạo vật và tốt đẹp hơn mọi tạo vật; Đấng định tốc độ của các sự việc, đẩy nhanh một số điều trước mắt con người theo sự tiền định, và ban cho mỗi thứ một giá trị, cấp bậc, thời điểm và đặc tính phù hợp theo sự sáng suốt của Ngài"
+  },
+  "72": {
+    "m": "Đấng Trì Hoãn",
+    "d": "Ngài là Đấng không mang đặc tính của tạo vật và tốt đẹp hơn mọi tạo vật; Đấng định sự chậm rãi của các sự việc, làm chậm lại một số điều trước mắt con người theo sự tiền định, và ban cho mỗi thứ một giá trị, cấp bậc, thời điểm và đặc tính phù hợp theo sự sáng suốt của Ngài"
+  },
+  "73": {
+    "m": "Đấng Đầu Tiên",
+    "d": "Đấng Đầu Tiên: Đấng tồn tại khi chưa có tạo vật, không có khởi đầu và không lệ thuộc thời gian; Đấng không phải là tạo vật, không có thuộc tính mới phát sinh và không thay đổi; Đấng tồn tại mà không được sinh thành"
+  },
+  "74": {
+    "m": "Đấng Cuối Cùng",
+    "d": "Đấng Cuối Cùng: Đấng tồn tại không gián đoạn trong khi các tạo vật lần lượt bị hủy diệt; Đấng vĩnh cửu, Đấng hủy diệt mà không bị hủy diệt, không mất đi một hay nhiều thuộc tính nào; Đấng tồn tại mà không chịu sự chi phối của khái niệm kết thúc và hủy diệt"
+  },
+  "75": {
+    "m": "Đấng Bên Ngoài",
+    "d": "Đấng mà sự tồn tại của Ngài hiển hiện trong mọi thứ qua các bằng chứng, xét về quyền năng và sự thống trị, chứ không phải hiện diện trong một thân thể nào xét về nơi chốn, hình ảnh hay cách thức"
+  },
+  "76": {
+    "m": "Đấng Bên Trong",
+    "d": "Đấng trong sạch khỏi những ảo tưởng của tạo vật khi cố gán cho Đấng Tạo Hóa những đặc tính của con người hay của tạo vật, và là Đấng tạo ra những đặc tính và hình ảnh của tạo vật"
+  },
+  "77": {
+    "m": "Đấng Cai Quản",
+    "d": "Đấng sở hữu, quản lý và chi phối mọi thứ, và là Đấng tạo ra mọi thứ theo sự sáng suốt"
+  },
+  "78": {
+    "m": "Đấng Siêu Việt",
+    "d": "Đấng không mang thuộc tính của tạo vật và là Đấng có quyền năng vô biên trên tạo vật"
+  },
+  "79": {
+    "m": "Đấng Tử Tế",
+    "d": "Đấng có khả năng ban đức tin và ân phúc cho mọi tạo vật; trong số đó có người biết ơn và có người không: những người biết ơn được gọi là người Muslim hay người có đức tin, những người kia được gọi là người không phải Muslim hay người vô đức tin"
+  },
+  "80": {
+    "m": "Đấng Hằng Chấp Nhận Sám Hối",
+    "d": "Đấng ban sự tha thứ cho những ai sám hối, mỗi lần họ sám hối"
+  },
+  "81": {
+    "m": "Đấng Trừng Phạt",
+    "d": "Là Đấng trừng phạt"
+  },
+  "82": {
+    "m": "Đấng Xóa Tội",
+    "d": "Đấng gạt bỏ và tha thứ tội lỗi, và là Đấng luôn để mở, trong mọi hoàn cảnh tưởng chừng vô vọng, một cánh cửa dẫn đến danh dự, sự nuôi sống và ân phúc, hoặc đến sự sám hối ngay lập tức"
+  },
+  "83": {
+    "m": "Đấng Rất Mực Nhân Hậu",
+    "d": "Đấng có thể ban vô vàn ân huệ mà không cần đền đáp và không vì bắt buộc"
+  },
+  "84": {
+    "m": "Đức Vua Nắm Mọi Vương Quyền",
+    "d": "Đấng tạo ra và phân định theo sự tiền định mọi chủ quyền, sự thống trị, tài sản và mọi quyền lực rộng lớn được ban cho một số tạo vật ở trần gian này"
+  },
+  "85": {
+    "m": "Đấng Quyền Năng Tối Thượng và Danh Dự",
+    "d": "Tức là Allah là Đấng thực sự tốt đẹp hơn bất kỳ ai khác, mọi bằng chứng đều xác nhận điều này và bác bỏ điều ngược lại, vì vậy không thể tranh cãi, phủ nhận hay chống đối điều này; Ngài là Đấng ban tràn đầy ân phúc cho những ai hiểu được điều đó, và họ sẽ thành công và được hướng dẫn đúng đắn vào Ngày Phán Xét"
+  },
+  "86": {
+    "m": "Đấng Công Minh",
+    "d": "Đấng phán xét bằng sự công bằng tuyệt đối, Đấng trong sạch khỏi mọi hình thức bất công và bạo ngược, và là Đấng hoàn toàn không phải chịu trách nhiệm trước ai"
+  },
+  "87": {
+    "m": "Đấng Triệu Tập",
+    "d": "Đấng tập hợp các tạo vật vào một Ngày không có gì phải hoài nghi, Ngày Phán Xét"
+  },
+  "88": {
+    "m": "Đấng Giàu Có",
+    "d": "Đấng không cần đến tạo vật, còn tạo vật thì không thể thiếu al-Ghaniyy [Đấng đã tạo ra họ, duy trì sự tồn tại của họ và không ngừng biến đổi họ]"
+  },
+  "89": {
+    "m": "Đấng Làm Cho Giàu Có",
+    "d": "Đấng đáp ứng nhu cầu của tạo vật và là Đấng mang đến cho họ bổng lộc"
+  },
+  "90": {
+    "m": "Đấng Ngăn Chặn Điều Hại",
+    "d": "Đấng định cho mỗi tạo vật những chiến thắng và sự bảo vệ của nó, và là Đấng mà nhờ Ngài chúng luôn được che chở theo sự tiền định"
+  },
+  "91": {
+    "m": "Đấng Tạo Ra Điều Có Hại",
+    "d": "Đấng toàn năng mang đến một cách tất yếu điều phiền hại phải đến với một tạo vật theo sự tiền định"
+  },
+  "92": {
+    "m": "Đấng Ban Điều Lợi Ích",
+    "d": "Đấng toàn năng mang đến một cách tất yếu điều lợi ích mà một tạo vật phải nhận theo sự tiền định"
+  },
+  "93": {
+    "m": "Ánh Sáng",
+    "d": "Ánh Sáng: Đấng hướng dẫn những ai đang sa vào cám dỗ đến đích của họ và đặt họ vào đúng hướng theo sự tiền định; Allah là Đấng hướng dẫn những người có đức tin đến ánh sáng của đức tin, Đấng tạo ra ánh sáng, và Ngài không phải là thứ ánh sáng vốn chỉ là một tạo vật"
+  },
+  "94": {
+    "m": "Đấng Hướng Dẫn",
+    "d": "Đấng định cho một số tạo vật được hưởng ân huệ hướng dẫn đúng đắn và hiểu biết điều chính trực"
+  },
+  "95": {
+    "m": "Đấng Sáng Tạo Vô Song",
+    "d": "Đấng làm cho các tạo vật và thế giới này tồn tại, không từ vật chất có sẵn hay theo hình mẫu nào trước đó, mà ngược lại, không có tiền lệ, không có khuôn mẫu, chưa từng có"
+  },
+  "96": {
+    "m": "Đấng Vĩnh Hằng",
+    "d": "Đấng có sự tồn tại không bị hủy diệt và không thay đổi, điều mà lý trí lành mạnh buộc phải công nhận và không thể khẳng định điều ngược lại"
+  },
+  "97": {
+    "m": "Đấng Thừa Kế",
+    "d": "Đấng tồn tại và không thay đổi trong khi các tạo vật bị xóa sổ"
+  },
+  "98": {
+    "m": "Đấng Hướng Dẫn Chính Trực",
+    "d": "Đấng hướng dẫn tạo vật đến những gì có lợi nhất cho họ"
+  },
+  "99": {
+    "m": "Đấng Hằng Kiên Nhẫn",
+    "d": "Đấng trì hoãn sự trừng phạt những kẻ tội lỗi, thanh toán cho từng người vào một ngày đã định, và ban cho họ sự thong thả và thời gian cho đến một thời điểm mà tất cả họ đều không biết."
+  }
+}

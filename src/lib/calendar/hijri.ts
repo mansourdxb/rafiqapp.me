@@ -124,7 +124,7 @@ export function formatGregorian(lang: Locale, g: Ymd, opts: Intl.DateTimeFormatO
     if (lang === "ha") return formatHausa(g, opts);
     if (lang === "pnb") return localDigits(lang, formatShahmukhi(g, opts));
     if (lang === "uz" || lang === "uz-Cyrl") return formatUzbek(lang, g, opts);
-    return localDigits(lang, new Intl.DateTimeFormat(`${intlTag(lang)}-u-${lang === "ps" ? "ca-gregory-" : ""}nu-latn`, { ...opts, timeZone: "UTC" }).format(utcNoon(g.y, g.m, g.d)));
+    return localDigits(lang, new Intl.DateTimeFormat(`${intlTag(lang)}-u-${lang === "ps" || lang === "th" ? "ca-gregory-" : ""}nu-latn`, { ...opts, timeZone: "UTC" }).format(utcNoon(g.y, g.m, g.d)));
   } catch {
     return `${g.y}-${g.m}-${g.d}`;
   }

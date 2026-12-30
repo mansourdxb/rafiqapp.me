@@ -1,0 +1,398 @@
+{
+  "1": {
+    "m": "Jurumdeero",
+    "d": "Ko Kaŋko muuyani tagofaaɗi Makko fof moƴƴere e yurmeende"
+  },
+  "2": {
+    "m": "Jurmotooɗo",
+    "d": "Ko Kaŋko golloowo e newaare mawnde "
+  },
+  "3": {
+    "m": "Laamɗo / Joom poomaaɗo",
+    "d": "Laamɗo Joomiraaɗo, Jeyɗo laamu timmungu, Mo laamu Makko laɓi e kala ɗuuɗal "
+  },
+  "4": {
+    "m": "Ceniiɗo",
+    "d": "Ko Kaŋko laɓɗo e kala ɗuuɗal, laɓɗo e ɓiɓɓe e gaññe"
+  },
+  "5": {
+    "m": "Kisɗo, Iwdi kisal",
+    "d": "Ko Kaŋko hokkoowo kisal, deeƴre e ɗeeƴre ɓernde. So en ewnii innde nde, en njaaɓnii kisal en e yimɓe ɓe ngonɗen e mum'en."
+  },
+  "6": {
+    "m": "Hokkoowo gomɗinal",
+    "d": "Ndee innde ena suuɗii maana hay e Juulɓe, ngam \\\"Al-Mu'min\\\" iwi e innde \\\"Al-iimaan\\\" nde firti gomɗinde; ɗoon iwi innde \\\"Al-Mu'minuun\\\" nde firti gomɗinɓe; ko innde Alqur'aana ndee yimɓe gomɗinɓe huunde 6: gootummbaagu Alla, wonde malaa'ika, defte ceniiɗe (Tawreeta, Linjiila e Zabuura ɗe waylaaka e Alqur'aana), annabaaɓe, ñalnde sakkitiinde (Ñalnde Darngal) e ndogaa, bone mayre e moƴƴere mayre. Firo laaɓtuɗo ndee innde e maana mayre aranun ko saɗɗi no feewi, kono ena waawi faamee e ɓurɗo luggude."
+  },
+  "7": {
+    "m": "Hayɓoowo",
+    "d": "Ko Kaŋko fooli tagu Makko, e baawal Makko e kala geɗe, alaa ko woni e aduna maa laakara ko ɓeydotoo e muuyo Makko."
+  },
+  "8": {
+    "m": "Tedduɗo / Fooluɗo",
+    "d": "Mawnuɗo e toowal Makko e mawnaagu Makko; Al-Aziiz firti kadi Ɗo yiɗaa, tedduɗo e gite tagofaaɗi Makko. O wonaa maccuɗo hay huunde e tagu, alaa huunde e tagu yamirtoo Mo ko O waɗata."
+  },
+  "9": {
+    "m": "Cemmbinɗo",
+    "d": "Mawnuɗo, Jom baawal timmungal e mawnaagu Makko e semmbe Makko ɗe keerol alaa. Nde O halki tooñooɓe (ɓe nuunɗaaka e bakkooɓe), O waɗay ñaawoore Makko e goonga."
+  },
+  "10": {
+    "m": "Mawnintinɗo",
+    "d": "Ko Kaŋko ɓuri tagofaaɗi Makko toowde, alaa huunde e tagu jogii hakke wiyde ko mawɗo."
+  },
+  "11": {
+    "m": "Takɗo",
+    "d": "Takɗo kala ko woodi, ko wuuri maa ko maayi, ko dillata maa ko dillataa."
+  },
+  "12": {
+    "m": "Waɗɗo tagu feewde",
+    "d": "Ko Kaŋko toowni tagu Makko e kala ɗuuɗal maa ñakkuna."
+  },
+  "13": {
+    "m": "Mbaadinɗo",
+    "d": "Ko Kaŋko hokki kala tagaaɗo mbaadi mum e jeeɓe mum, ka nder e ka yaasi. E Arabu kiiɗɗo, firo maayde nde ko taƴoowo mbaadi, e Arabu hannde ko faɗɗoowo mbaadi."
+  },
+  "14": {
+    "m": "Yaafotooɗo",
+    "d": "Ko Kaŋko yaafotoo ko O muuyi, mo O muuyi."
+  },
+  "15": {
+    "m": "Fooloowo",
+    "d": "Ko Kaŋko baawɗo jebbilinde tagu fof e muuyo Makko."
+  },
+  "16": {
+    "m": "Hokkoowo fof",
+    "d": "Ko Kaŋko hokkata no feewi tawa O hoosataa huunde e lomtorgal"
+  },
+  "17": {
+    "m": "Arsikoowo",
+    "d": "Ko Kaŋko senndanta kala tagaaɗo ko haanɗi mo."
+  },
+  "18": {
+    "m": "Udditoowo",
+    "d": "Ko Kaŋko tan anndi coktirɗe ko arata e ko suuɗii, e anndal Makko e ñeeñal Makko. Ndee innde ena waawi wondude e innde rewnde nde: \"Al-‘Aliim\"."
+  },
+  "19": {
+    "m": "Ganndo fof",
+    "d": "Ko Kaŋko mo huunde suuɗotaako, ngam O anndi kala huunde, O humpitii kala huunde."
+  },
+  "20": {
+    "m": "Faɓɓoowo",
+    "d": "Ko Kaŋko faɓɓata moƴƴere Makko e ñeeñal."
+  },
+  "21": {
+    "m": "Yaajnoowo",
+    "d": "Ko Kaŋko yaajnata, ɓeydata e ɗuuɗnata moƴƴere Makko e ñeeñal."
+  },
+  "22": {
+    "m": "Lesnoowo",
+    "d": "Ko Kaŋko hoddiranta tooñooɓe e mawnintinooɓe hoynere e lepte."
+  },
+  "23": {
+    "m": "Toownoowo",
+    "d": "Ko Kaŋko toownata teddeengal, darnde e mawnaagu tagaaɗo e aduna ɗo e laakara."
+  },
+  "24": {
+    "m": "Teddinoowo",
+    "d": "Ko Kaŋko hokkata teddeengal e njeenaari tedduki."
+  },
+  "25": {
+    "m": "Hoynoowo",
+    "d": "Ko Kaŋko waawi hoynude e lesnude kala cuuɗo."
+  },
+  "26": {
+    "m": "Nanoowo fof",
+    "d": "Ko Kaŋko nanata kala hito maa sowto e laamu Makko iwɗo e kala tagaaɗo, kadi nanoowo du'aaje tagofaaɗi Makko ngam jaabaade ɗe."
+  },
+  "27": {
+    "m": "Yiyoowo fof",
+    "d": "Ko Kaŋko mo huunde woodnde maa wonatoonde rokkataa, tawa O huutoraani yitere, kaɓirgal maa terɗe."
+  },
+  "28": {
+    "m": "Ñaawoowo",
+    "d": "Ko Kaŋko ñaawata hakkunde tagofaaɗi e aduna ɗo e laakara, ko Kaŋko waɗata nuunɗal hakkunde tagofaaɗi, alaa goɗɗo baawi ñaawde hakkunde maɓɓe; ñaawoore laakara ndeen ko nuunɗunde e feewnde timmunde."
+  },
+  "29": {
+    "m": "Nuunɗuɗo",
+    "d": "Ko Kaŋko laɓɗo e kala tooñange."
+  },
+  "30": {
+    "m": "Newɗo",
+    "d": "Ko Kaŋko hokkata tagofaaɗi Makko newaare Makko e moƴƴere Makko."
+  },
+  "31": {
+    "m": "Humpitiiɗo fof",
+    "d": "Ko Kaŋko mo goonga kala huunde woodnde suuɗotaako; alaa huunde ɓeydotoo Mo, wanaa huunde ndee fof, wanaa kala geɗal mayre; wiyde ena waawi suuɗande Takɗo kala huunde ko majjere e heferaagal."
+  },
+  "32": {
+    "m": "Muñɗo",
+    "d": "Ko Kaŋko mo muñal Makko e heferaagal bakkooɓe ɓuri kala ko miijetee (ena waawi yaafeede ɓe)."
+  },
+  "33": {
+    "m": "Mawɗo",
+    "d": "Ndee innde ko saɗɗi firde ngam ena wondi e konguɗi Faransi keewɗi ɗi maana mum en fotaani, kono ena waawi faamee no: \"Al-‘Aziim\" Ko Kaŋko Mawɗo mawnaagu timmungu, Jom teddeengal, woɗɗiiɗo e kala ɗuuɗal ɓanndu maa huunde"
+  },
+  "34": {
+    "m": "Yaafotooɗo no feewi",
+    "d": "Ko Kaŋko yaafotoo no feewi, sahaa kala."
+  },
+  "35": {
+    "m": "Yettoowo",
+    "d": "Ko Kaŋko yettata golle jiyaaɓe Makko, hay so ɗe ko newɗe no feewi."
+  },
+  "36": {
+    "m": "Toowuɗo",
+    "d": "Ko Kaŋko ɓuri toowde kala ko O tagi, e no timmi e no miijetaake."
+  },
+  "37": {
+    "m": "Mawɗo",
+    "d": "Mawɗo: Ko Kaŋko ɓuri tagu Makko mawnude, mawnaagu ko Kaŋko tan anndi."
+  },
+  "38": {
+    "m": "Reenoowo",
+    "d": "Ko Kaŋko reenata e hisnata moƴƴere Makko."
+  },
+  "39": {
+    "m": "Hokkoowo ɓalli",
+    "d": "Ndee konngol ko e konguɗi Arabu kiiɗɗo majjuɗi; ko saɗɗi firde hay e Arabu hannde. Ena waawi firde: Ko Kaŋko accataa hay huunde nde O ñaawata, hay ko famɗi fof."
+  },
+  "40": {
+    "m": "Limoowo, Haanɗo",
+    "d": "Ko Kaŋko limata kala golle tagofaaɗi Makko, tawa O yejjitaani, O juumaani."
+  },
+  "41": {
+    "m": "Teddinaaɗo",
+    "d": "Ko Kaŋko laɓɗo e fotindireede e tagofaaɗi Makko maa nanndude e maɓɓe."
+  },
+  "42": {
+    "m": "Ɓuri hokkude, Ɓuri teddude",
+    "d": "Ko Kaŋko hebbini tagu Makko e hokkiraagal Makko."
+  },
+  "43": {
+    "m": "Ndenndoowo",
+    "d": "Ko Kaŋko ndenndata e ƴeewa kala ko O tagi (golle tagofaaɗi ko tagu kadi)."
+  },
+  "44": {
+    "m": "Jaaboowo du'aaje",
+    "d": "Ko Kaŋko jaabotoo du'aaje tagofaaɗi Makko so O muuyii, e mo O muuyi."
+  },
+  "45": {
+    "m": "Yaajuɗo, Mo keerol alaa",
+    "d": "Ndee innde e Arabu firti: yaajuɗo no feewi, kono e sifaade Alla, ena faamee wonde O hebbini kala ɗo meho, O huuɓi kala huunde e no ko Kaŋko tan anndi."
+  },
+  "46": {
+    "m": "Ñeeñƴuɗo",
+    "d": "Ko Kaŋko mo ñeeñal Makko haawnii, haawnay kala hakkille faamuɗo."
+  },
+  "47": {
+    "m": "Giɗɗo",
+    "d": "Ndee konngol e Arabu firti: Ɗo ɓadotoo yiɗɗo mum e yurmeende, newaare e moƴƴere, kono nde jannga innde nde e \"Alqur'aana\", maana goɗɗi ena nanee sahaa kala ɗi saɗɗi firde e konguɗi. En mbaawi etaade firde: Ɗo ɓadotoo jiyaaɓe Makko e yurmeende hay so ɓe woɗɗitike Mo ɓe mawninaa Mo."
+  },
+  "48": {
+    "m": "Mawnuɗo, Ɓuri teddude",
+    "d": "Ko Kaŋko mawninaa e ko ɓennoo, ko woni hannde e ko alaa gasirde."
+  },
+  "49": {
+    "m": "Immintinoowo",
+    "d": "Ko Kaŋko immintinta maayɓe, O sabbinta ngurndam e ko O muuyi, wonnoo yimɓe, kulle maa leydi tan."
+  },
+  "50": {
+    "m": "Seedeejo",
+    "d": "Seedeejo: Alla ko Seedeejo sakkitiiɗo timmuɗo kala ko waɗi e laamu Makko, e daliiluuji laaɓtuɗi peeñuɗi, ɗi ɗuuɗal alaa."
+  },
+  "51": {
+    "m": "Goonga",
+    "d": "Ko Kaŋko jogii Goonga timmuɗo."
+  },
+  "52": {
+    "m": "Halfinaaɗo",
+    "d": "Ko Kaŋko haaltii arsike tagofaaɗi, ko Kaŋko mo huunde e ngonka maɓɓe fof suuɗotaako"
+  },
+  "53": {
+    "m": "Jom semmbe fof",
+    "d": "Jom semmbe: Alla ko ɓuri baawde, ɓuri semmbinde, semmbe Makko keerol alaa, wanaa ko sifortee no semmbe ɓanndu."
+  },
+  "54": {
+    "m": "Tiiɗuɗo",
+    "d": "Ñiiɓuɗo: ñiiɓal haanɗungal e Makko, ngal keerol alaa, ngal tampataa, ngal tampere alaa, tawa daraani, taƴaaki, alaa huunde famɗinta ngal."
+  },
+  "55": {
+    "m": "Giɗo, Wallitoowo",
+    "d": "Ko Kaŋko reenata jiyaaɓe gomɗinɓe; annabaaɓe e ɓe njokki ɓe ko kamɓe woni \"yimɓe reenaaɓe\", wonde ɓe peewnaama e ko waajibi e ballal Mo tagi ɓe, wonde: e Alla"
+  },
+  "56": {
+    "m": "Mantoraaɗo",
+    "d": "Ko Kaŋko ɓuri haanude yettoore, mawninde e mantoore e kala goɗɗo"
+  },
+  "57": {
+    "m": "Limoowo fof",
+    "d": "Firo konngol ko limoowo, kono maana mum ko Ɗo limata kala tagaaɗo, kala golle, kala hoɗɗo ndooɗi e laamu Makko, mo huunde ɓeydotoo anndal Makko"
+  },
+  "58": {
+    "m": "Puɗɗinoowo",
+    "d": "Ko Kaŋko hokkata fuɗɗoode ko woodaano, tawa fuɗɗoode alaa, misal alaa; wonde: ko Kaŋko tagata tagofaaɗi"
+  },
+  "59": {
+    "m": "Ruttinoowo",
+    "d": "Ko Kaŋko ruttinta wuurɓe e maayde caggal ngurndam, ko Kaŋko ruttinta maayɓe e ngurndam caggal maayde"
+  },
+  "60": {
+    "m": "Wuurnoowo",
+    "d": "Ko Kaŋko hokkata ngurndam e jillondiral maniyyu, wonde ndiyam ɓiɓɓe, ko wonkii alaa, O waɗa ɗum wuurɗo; ko Kaŋko wuurnata ɓalli yimɓe, jinna e malaa'ika, O hawrindira ɗi e wonkiiji mum'en ñalnde immintingol"
+  },
+  "61": {
+    "m": "Maaynoowo",
+    "d": "Ko Kaŋko maaynata wuurɓe, ko Kaŋko momtata baawal baawɓe aduna e maayde"
+  },
+  "62": {
+    "m": "Wuurɗo ɓooyɗo",
+    "d": "Wuurɗo: Ko Kaŋko mo woodaaki caggal ɗum, kono O woodi, Ɗo jogii ngurndam (hayaat), ndee sifaa wonaa ngurndam no ngurndam tagofaaɗi tafaaɗi e wonkii, teewu e ƴiiƴam. Imaam At-Tahaawiyyu wii e deftere makko fii gomɗinal: \"mo sifii Alla e sifaa e maana wonɗo e ko sifortee e yimɓe, ko keefeero\""
+  },
+  "63": {
+    "m": "Ñiiɓuɗo e Hoore Makko",
+    "d": "Ko Kaŋko woodi, ko poomaaɗo, O waylotaako; ko Kaŋko mo ñaaƴgol e halkaare heɓataa, mo hay huunde heɓataa e jogaade e tagde golle yimɓe"
+  },
+  "64": {
+    "m": "Heɓuɗo",
+    "d": "Ko Kaŋko haajaaki hay huunde, mo ɗaɓɓude, ñakkude maa haaju heɓataa"
+  },
+  "65": {
+    "m": "Mawnuɗo",
+    "d": "Ko Kaŋko ɓuri kala goɗɗo, ko Kaŋko hokkata moƴƴe ɗe limotaako no yaaji, tawa lomtorgal alaa"
+  },
+  "66": {
+    "m": "Gooto tan",
+    "d": "Kaŋko gooto tan: Ko Kaŋko mo nanndo alaa, wanaa e Hoore Makko, wanaa e Golle Makko, wanaa e Sifaaji Makko. Hay huunde nanndaa e Makko"
+  },
+  "67": {
+    "m": "Gooto",
+    "d": "Gooto: Ko Kaŋko jogii gootummbaagu wonde sifaa"
+  },
+  "68": {
+    "m": "Ɗo kala huunde haajii",
+    "d": "Ko Kaŋko ɗo en ɗaɓɓorta kala fiyaaku, ɗo noddotee e haajuuji amen fof; Ko Kaŋko mo ɓiɓɓe e jibinɓe alaa, nanndo alaa, potɗo alaa, no Al-Haakim firi; Ko Kaŋko haajaaki hay huunde, kala huunde haajii Mo ngam woodde, e ko nanndi e ɗum."
+  },
+  "69": {
+    "m": "Baawɗo",
+    "d": "Ko Kaŋko mo tampere heɓataa, ko Kaŋko mo baawal Makko timmi ena fooli tagofaaɗi fof, ko Kaŋko mo hay huunde tampintaa"
+  },
+  "70": {
+    "m": "Takɗo kala baawal",
+    "d": "Ko Kaŋko baawɗo kala huunde, ko Kaŋko mo baawal Makko keerol alaa fey"
+  },
+  "71": {
+    "m": "Adinoowo",
+    "d": "Ko Kaŋko laɓɗo e sifaaji tagofaaɗi, ɓuri kala tagaaɗo; ko Kaŋko feewnata yaawre geɗe, adinta geɗe goɗɗe e gite yimɓe e ndogaa, O hokka kala huunde njeenaari, darnde, sahaa e sifaaji haanɗi e ñeeñal"
+  },
+  "72": {
+    "m": "Ɓaawnoowo",
+    "d": "Ko Kaŋko laɓɗo e sifaaji tagofaaɗi, ɓuri kala tagaaɗo; ko Kaŋko muuyi leelde geɗe, ɓaawnata geɗe goɗɗe e gite yimɓe e ndogaa, O hokka kala huunde njeenaari, darnde, sahaa e sifaaji haanɗi mayre e ñeeñal (ƴeew no 71)"
+  },
+  "73": {
+    "m": "Arano",
+    "d": "Arano: Ko Kaŋko woodnoo tawa tagofaaɗi alaa, tawa fuɗɗoode alaa, tawa sahaa alaa; ko Kaŋko laɓɗo e tageede, e sifaa kesal e waylo, Ɗo woodi tawa O woodaaki caggal ɗum"
+  },
+  "74": {
+    "m": "Cakkitiiɗo",
+    "d": "Cakkitiiɗo: Ko Kaŋko woodi tawa taƴaaki, tawa tagofaaɗi ena halka sahaa kala; ko Kaŋko poomaaɗo, ko Kaŋko halkata, O laɓi e halkeede e majjude sifaa gooto maa ɓurɗo; Ɗo woodi tawa sakkitorde e halkaare heɓataa Mo"
+  },
+  "75": {
+    "m": "Peeñuɗo",
+    "d": "Ko Kaŋko mo woodde Makko peeñi e kala huunde e daliiluuji, e baawal e laamu, wanaa no huunde wonirta e ɓanndu, e nokku, mbaadi e no"
+  },
+  "76": {
+    "m": "Suuɗiiɗo",
+    "d": "Ko Kaŋko reenaaɗo e majjere tagofaaɗi etiiɓe sifaade Takɗo e sifaaji yimɓe maa sifaaji tagofaaɗi, ko Kaŋko tagata sifaaji tagofaaɗi e mbaadi mum'en"
+  },
+  "77": {
+    "m": "Toppitoowo",
+    "d": "Ko Kaŋko jeyi, toppitii, ena jogii kala huunde, ko Kaŋko tagata kala huunde e ñeeñal"
+  },
+  "78": {
+    "m": "Toowuɗo e fof",
+    "d": "Ko Kaŋko laɓɗo e sifaaji tagofaaɗi, ko Kaŋko mo baawal Makko e tagofaaɗi keerol alaa"
+  },
+  "79": {
+    "m": "Moƴƴinoowo",
+    "d": "Ko Kaŋko baawɗo hokkude gomɗinal e moƴƴe tagofaaɗi fof; e hakkunde maɓɓe woɗɓe ena yetta, woɗɓe yettataa: aranɓe ɓeen ko ɓe noddata Juulɓe maa gomɗinɓe, woɗɓe ɓeen ko ɓe noddata ɓe wonaa Juulɓe maa ɓe gomɗinaa"
+  },
+  "80": {
+    "m": "Jaɓoowo tuubuubu",
+    "d": "Ko Kaŋko yaafanta tuubuɓe sahaa kala nde ɓe tuubi"
+  },
+  "81": {
+    "m": "Yottinoowo njoɓdi",
+    "d": "Ko Kaŋko yottinoowo njoɓdi bone"
+  },
+  "82": {
+    "m": "Yaafoowo",
+    "d": "Ko Kaŋko accata e yaafoo bakkat, ko Kaŋko hisnata e kala ngonka ko yeggitii jikke damal teddeengal, ndeenka e barke maa tuubuubu law"
+  },
+  "83": {
+    "m": "Newɗo no feewi",
+    "d": "Ko Kaŋko waawi hokkude moƴƴe keewɗe no feewi tawa lomtorgal alaa, tawa ɗum waɗɗaaka Mo"
+  },
+  "84": {
+    "m": "Jeyɗo laamu fof",
+    "d": "Ko Kaŋko tagata e senndira e ndogaa kala laamu, kala poolgu, kala jawdi e kala baawal yaajungal ngal tagofaaɗi goɗɗi njogii e aduna ɗo"
+  },
+  "85": {
+    "m": "Jom Mawnaagu e Teddeengal",
+    "d": "Wonde, Alla ko Kaŋko ɓuri kala goɗɗo e goonga, daliiluuji fof ena teeŋtina ɗum ena calii ko luutndii ɗum; haanaa luural e ɗum, maa yeddude ɗum maa wonde gaño e mum; ko Kaŋko hebbinta barke ɓe faamii ɗum, ɓe anndi ceniigal huuɓuɗingal, ɓe ndonay, ɓe peewnoto Ñalnde Darngal"
+  },
+  "86": {
+    "m": "Nuunɗuɗo",
+    "d": "Ko Kaŋko ñaawata e nuunɗal ɓurngal mawnude, ko Kaŋko laɓɗo e kala tooñange e kala ɓilo, ko Kaŋko mo hay gooto ƴamotaako Mo"
+  },
+  "87": {
+    "m": "Mottoowo",
+    "d": "Ko Kaŋko mottata tagofaaɗi ñalnde nde sikke alaa e mayre, Ñalnde Darngal"
+  },
+  "88": {
+    "m": "Galo",
+    "d": "Ko Kaŋko haajaaki tagofaaɗi, tagofaaɗi Makko ɗi mbaawaa ñaaƴde al-Ghaniyyu [ko Kaŋko woodnata ɗi, O ñiiɓnina ɗi e woodde, O waylirta ɗi sahaa kala]"
+  },
+  "89": {
+    "m": "Galnoowo",
+    "d": "Ko Kaŋko hettinta haajuuji tagofaaɗi, ko Kaŋko addanta ɗi arsike mum'en"
+  },
+  "90": {
+    "m": "Haɗoowo bone",
+    "d": "Ko Kaŋko muuyi kala tagaaɗo poolgu mum, reeno mum, ko Kaŋko ɓe njogii hisneede e ndogaa sahaa kala"
+  },
+  "91": {
+    "m": "Takɗo bone",
+    "d": "Ko Kaŋko baawɗo addude bone ɓooɗo hewtude tagaaɗo e ndogaa, tawa ɗum dogotaake"
+  },
+  "92": {
+    "m": "Nafoowo",
+    "d": "Ko Kaŋko baawɗo addude nafoore nde tagaaɗo haani heɓde e ndogaa, tawa ɗum dogotaake"
+  },
+  "93": {
+    "m": "Annoora",
+    "d": "Annoora: Ko Kaŋko peewnata ɓe ndarniraaɗo e jarribuuji faade e gure mum'en, O feewna ɓe e laawol e ndogaa; Alla ko Kaŋko peewnata gomɗinɓe e annoora gomɗinal, O tagi annoora, O wonaa annoora wonɗo tagu tan"
+  },
+  "94": {
+    "m": "Peewnoowo",
+    "d": "Ko Kaŋko muuyani tagofaaɗi goɗɗi nafoore peewneede e anndude goonga"
+  },
+  "95": {
+    "m": "Takɗo mo nanndo alaa",
+    "d": "Ko Kaŋko woodni tagofaaɗi e aduna ɗo, wanaa e huunde woodnoo, wanaa e misal arano, kono tawa adiiɗo alaa, misal alaa, nanndo alaa"
+  },
+  "96": {
+    "m": "Poomaaɗo",
+    "d": "Ko Kaŋko mo woodde Makko laɓnde e halkaare e waylo ena teeŋtii e hakkille feewɗo, mo waawaa wiyde ko luutndii ɗum"
+  },
+  "97": {
+    "m": "Ronoowo",
+    "d": "Ko Kaŋko woodi, O waylotaako tawa tagofaaɗi ena halka"
+  },
+  "98": {
+    "m": "Peewnoowo ɓurɗo feewde",
+    "d": "Ko Kaŋko peewnata tagofaaɗi e ko ɓuri nafude ɗi"
+  },
+  "99": {
+    "m": "Muñɗo",
+    "d": "Ko Kaŋko ɓaawnata lepte bakkooɓe, O limana kala gooto e maɓɓe haa ñalnde anndaande, O hokka ɓe deeƴre e sahaa haa sahaa nde ɓe fof ɓe anndaa ñalnde mayre"
+  }
+}

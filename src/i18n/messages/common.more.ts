@@ -1,4 +1,4 @@
-import type { Locale } from "../config";
+import type { Locale, LocaleA, LocaleB } from "../config";
 import type { Common } from "./common";
 
 const ur: Common = {
@@ -1265,7 +1265,7 @@ const es: Common = {
   noResults: "Sin resultados",
 };
 
-export const more: Record<Exclude<Locale, "en" | "ar">, Common> = { ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
+export const more: Record<Exclude<Locale, "en" | "ar" | LocaleA | LocaleB>, Common> = { ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
 "az-Latn": {
   siteName: "Rafiq Al Muslim",
   tagline: "İbadətdə yol yoldaşınız",

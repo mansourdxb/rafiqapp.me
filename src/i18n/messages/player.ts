@@ -1,6 +1,8 @@
 // Qur'an audio player wording (listen page, mini player, now-playing sheet). The app's own wording
 // (reciter categories, "Listen to Quran", "Continue listening", "Play all", "Your reciter", …) comes from appT.
-import type { Locale } from "../config";
+import type { Locale, LocaleA, LocaleB } from "../config";
+import { playerA } from "./added/player.A";
+import { playerB } from "./added/player.B";
 
 export type PlayerMessages = {
   description: string;
@@ -860,7 +862,7 @@ const es: PlayerMessages = {
   langNames: { en: "Inglés", fa: "Persa", az: "Azerí", bs: "Bosnio", ur: "Urdu" },
 };
 
-export const player: Record<Locale, PlayerMessages> = { ar, en, ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
+const player32: Omit<Record<Locale, PlayerMessages>, LocaleA | LocaleB> = { ar, en, ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
 "az-Latn": {
   description: "Saytda gəzərkən əlli nəfərdən çox qarinin ifasında Qurani-Kərimi ayə-ayə dinləyin.",
   subtitle: "Qari seçin, sonra bütöv surəni oxudun və ya istənilən surədən davam edin — siz gəzərkən oxunmağa davam edir.",
@@ -1086,3 +1088,5 @@ export const player: Record<Locale, PlayerMessages> = { ar, en, ur, fa, ru, ms, 
   langNames: { en: "အင်္ဂလိပ်", fa: "ပါရှန်", az: "အဇာဘိုင်ဂျန်", bs: "ဘော့စနီးယား", ur: "အူရဒူ" },
   },
 };
+
+export const player: Record<Locale, PlayerMessages> = { ...player32, ...playerA, ...playerB };

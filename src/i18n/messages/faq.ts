@@ -1,5 +1,7 @@
 // FAQ page copy. The page title is the app's own (alm.faq.title, in src/generated/faq-<lang>.json).
-import type { Locale } from "../config";
+import type { Locale, LocaleA, LocaleB } from "../config";
+import { faqA } from "./added/faq.A";
+import { faqB } from "./added/faq.B";
 
 export type Faq = {
   subtitle: string;
@@ -11,7 +13,7 @@ export type Faq = {
   collapseAll: string;
 };
 
-export const faq: Record<Locale, Faq> = {
+const faq32: Omit<Record<Locale, Faq>, LocaleA | LocaleB> = {
   en: {
     subtitle: "Step-by-step answers to the questions people ask most about the Rafiq Al Muslim app.",
     metaDescription: "Answers about the Rafiq Al Muslim app: Qibla accuracy, prayer time calculation, athan notifications, offline Qur'an audio, language, dark mode and more.",
@@ -301,3 +303,5 @@ export const faq: Record<Locale, Faq> = {
     collapseAll: "အားလုံး ခေါက်ရန်",
   },
 };
+
+export const faq: Record<Locale, Faq> = { ...faq32, ...faqA, ...faqB };

@@ -1,6 +1,8 @@
 // Home section "in your car and on your wrist": the watch and car platforms the app runs on.
 // The heading is the site name followed by `title` (shown highlighted).
-import type { Locale } from "../config";
+import type { Locale, LocaleA, LocaleB } from "../config";
+import { devicesA } from "./added/devices.A";
+import { devicesB } from "./added/devices.B";
 
 export type Platform = "appleWatch" | "wearOs" | "huaweiWatch" | "carPlay" | "androidAuto";
 
@@ -21,7 +23,7 @@ const NAMES: Record<Platform, string> = {
   androidAuto: "Android Auto",
 };
 
-export const devices: Record<Locale, Devices> = {
+const devices32: Omit<Record<Locale, Devices>, LocaleA | LocaleB> = {
   en: {
     title: "in your car and on your wrist",
     sub: "Prayer times, the Qur'an and adhkar go with you — on your smartwatch and on your car's screen.",
@@ -471,3 +473,5 @@ export const devices: Record<Locale, Devices> = {
     },
   },
 };
+
+export const devices: Record<Locale, Devices> = { ...devices32, ...devicesA, ...devicesB };

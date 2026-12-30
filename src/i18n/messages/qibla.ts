@@ -1,6 +1,8 @@
 // Qibla page strings. Labels shared with the app (tabs, distance, from-north, calibration, sun/moon
 // hints, compass letters) come from appT("alm.qibla.*").
-import type { Locale } from "../config";
+import type { Locale, LocaleA, LocaleB } from "../config";
+import { qiblaMsgA } from "./added/qibla.A";
+import { qiblaMsgB } from "./added/qibla.B";
 
 export type QiblaMsg = {
   title: string;
@@ -744,7 +746,7 @@ const es: QiblaMsg = {
   noPlace: "Tu ubicación aún no está definida. Usa tu ubicación o busca tu ciudad.",
 };
 
-export const qiblaMsg: Record<Locale, QiblaMsg> = { ar, en, ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
+const qiblaMsg32: Omit<Record<Locale, QiblaMsg>, LocaleA | LocaleB> = { ar, en, ur, fa, ru, ms, tr, id, hi, bn, ha, fr, zh, ps, pa, pnb, uz, "uz-Cyrl": uzCyrl, so, sw, "ku-Arab": kuArab, "ku-Latn": kuLatn, ml, de, es,
 "az-Latn": {
   title: "Qiblə istiqaməti",
   description:
@@ -942,3 +944,5 @@ export const qiblaMsg: Record<Locale, QiblaMsg> = { ar, en, ur, fa, ru, ms, tr, 
   noPlace: "သင်၏ တည်နေရာကို မသတ်မှတ်ရသေးပါ။ သင်၏ တည်နေရာကို အသုံးပြုပါ သို့မဟုတ် သင့်မြို့ကို ရှာဖွေပါ။",
   },
 };
+
+export const qiblaMsg: Record<Locale, QiblaMsg> = { ...qiblaMsg32, ...qiblaMsgA, ...qiblaMsgB };

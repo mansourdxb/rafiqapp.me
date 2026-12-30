@@ -1,5 +1,7 @@
 // Site chrome: menu, footer, store badges, theme. One object per language.
-import type { Locale } from "../config";
+import type { Locale, LocaleA, LocaleB } from "../config";
+import { commonA } from "./added/common.A";
+import { commonB } from "./added/common.B";
 import { more } from "./common.more";
 
 export type Common = {
@@ -156,4 +158,4 @@ const ar: Common = {
 };
 
 // The other languages are in common.more.ts.
-export const common: Record<Locale, Common> = { en, ar, ...more };
+export const common: Record<Locale, Common> = { en, ar, ...more, ...commonA, ...commonB };

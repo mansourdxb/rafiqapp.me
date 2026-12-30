@@ -81,6 +81,40 @@ export const TRANSLATION: Record<Exclude<Locale, "ar">, { id: number; name: stri
   ta: { id: 0, name: "Omar Sharif (QuranEnc)" }, // QuranEnc tamil_omar
   gu: { id: 0, name: "Rabila Al-Umry (QuranEnc)" }, // QuranEnc gujarati_omari
   my: { id: 20, name: "Saheeh International" }, // no Burmese translation: the English one, with a note
+  bs: { id: 0, name: "Rowwad Translation Centre (QuranEnc)" }, // QuranEnc bosnian_rwwad
+  sq: { id: 0, name: "Rowwad Translation Center (QuranEnc)" }, // QuranEnc albanian_rwwad
+  pt: { id: 0, name: "Helmi Nasr (QuranEnc)" }, // QuranEnc portuguese_nasr
+  yo: { id: 0, name: "Abu Rahimah Mikael (QuranEnc)" }, // QuranEnc yoruba_mikail
+  tg: { id: 0, name: "Rowwad Translation Center (QuranEnc)" }, // QuranEnc tajik_arifi
+  ky: { id: 0, name: "Shamsuddin Hakimov (QuranEnc)" }, // QuranEnc kyrgyz_hakimov
+  tl: { id: 0, name: "Rowwad Translation Center (QuranEnc)" }, // QuranEnc tagalog_rwwad
+  ug: { id: 0, name: "Muhammad Saleh (QuranEnc)" }, // QuranEnc uyghur_saleh
+  th: { id: 0, name: "Rowwad Translation Center (QuranEnc)" }, // QuranEnc thai_rwwad
+  nl: { id: 0, name: "Rowwad Translation Center (QuranEnc)" }, // QuranEnc dutch_center
+  ff: { id: 0, name: "Rowwad Translation Center (QuranEnc)" }, // QuranEnc fulani_rwwad
+  bm: { id: 0, name: "Baba Mamadi (QuranEnc)" }, // QuranEnc ankobambara_dayyan
+  mos: { id: 0, name: "Rowwad Translation Center (QuranEnc)" }, // QuranEnc moore_rwwad
+  aa: { id: 0, name: "Mahmoud Abdulqader Hamza (QuranEnc)" }, // QuranEnc afar_hamza
+  rw: { id: 0, name: "Rwanda Muslim Association (QuranEnc)" }, // QuranEnc kinyarwanda_assoc
+  rn: { id: 0, name: "Yusuf Gahiti (QuranEnc)" }, // QuranEnc ikirundi_gehiti
+  ak: { id: 0, name: "Harun Ismail (QuranEnc)" }, // QuranEnc asante_harun
+  ln: { id: 0, name: "Mohammed Balangogo (QuranEnc)" }, // QuranEnc lingala_zakaria
+  as: { id: 0, name: "Rafiqul Islam Habibur-Rahman (QuranEnc)" }, // QuranEnc assamese_rafeeq
+  te: { id: 0, name: "Abdurrahim ibn Muhammad (QuranEnc)" }, // QuranEnc telugu_muhammad
+  kn: { id: 0, name: "Hamza Butur (QuranEnc)" }, // QuranEnc kannada_hamza
+  si: { id: 0, name: "Rowwad Translation Center (QuranEnc)" }, // QuranEnc sinhalese_mahir
+  mdh: { id: 0, name: "Rowwad Translation Center (QuranEnc)" }, // QuranEnc maguindanao_rwwad
+  ceb: { id: 0, name: "Rowwad Translation Center (QuranEnc)" }, // QuranEnc bisayan_rwwad
+  km: { id: 0, name: "Rowwad Translation Center (QuranEnc)" }, // QuranEnc khmer_rwwad
+  vi: { id: 0, name: "Rowwad Translation Center (QuranEnc)" }, // QuranEnc vietnamese_rwwad
+  ja: { id: 0, name: "Saeed Sato (QuranEnc)" }, // QuranEnc japanese_saeedsato
+  sv: { id: 0, name: "Rowad Translation (QuranEnc)" }, // QuranEnc swedish_rwwad
+  ro: { id: 0, name: "Islam4ro.com (QuranEnc)" }, // QuranEnc romanian_project
+  sr: { id: 0, name: "Rowwad Translation Center (QuranEnc)" }, // QuranEnc serbian_rwwad
+  hr: { id: 0, name: "Rowwad Translation Center (QuranEnc)" }, // QuranEnc croatian_rwwad
+  mk: { id: 0, name: "a group of Macedonian scholars (QuranEnc)" }, // QuranEnc macedonian_group
+  lt: { id: 0, name: "Rowwad Translation Center (QuranEnc)" }, // QuranEnc lithuanian_rwwad
+  ka: { id: 0, name: "Georgian Translation (QuranEnc)" }, // QuranEnc georgian_rwwad
 };
 
 /** Per-page translation files in public/data/quran/<dir> (Kurmanji reads the Sorani ones) and the QuranEnc edition used as the fallback. */
@@ -102,6 +136,40 @@ const BUNDLED: Partial<Record<Exclude<Locale, "ar">, { dir: string; enc?: string
   ta: { dir: "ta", enc: "tamil_omar" },
   gu: { dir: "gu", enc: "gujarati_omari" },
   my: { dir: "en" }, // no Burmese translation: the English pages
+  bs: { dir: "bs", enc: "bosnian_rwwad" },
+  sq: { dir: "sq", enc: "albanian_rwwad" },
+  pt: { dir: "pt", enc: "portuguese_nasr" },
+  yo: { dir: "yo", enc: "yoruba_mikail" },
+  tg: { dir: "tg", enc: "tajik_arifi" },
+  ky: { dir: "ky", enc: "kyrgyz_hakimov" },
+  tl: { dir: "tl", enc: "tagalog_rwwad" },
+  ug: { dir: "ug", enc: "uyghur_saleh" },
+  th: { dir: "th", enc: "thai_rwwad" },
+  nl: { dir: "nl", enc: "dutch_center" },
+  ff: { dir: "ff", enc: "fulani_rwwad" },
+  bm: { dir: "bm", enc: "ankobambara_dayyan" },
+  mos: { dir: "mos", enc: "moore_rwwad" },
+  aa: { dir: "aa", enc: "afar_hamza" },
+  rw: { dir: "rw", enc: "kinyarwanda_assoc" },
+  rn: { dir: "rn", enc: "ikirundi_gehiti" },
+  ak: { dir: "ak", enc: "asante_harun" },
+  ln: { dir: "ln", enc: "lingala_zakaria" },
+  as: { dir: "as", enc: "assamese_rafeeq" },
+  te: { dir: "te", enc: "telugu_muhammad" },
+  kn: { dir: "kn", enc: "kannada_hamza" },
+  si: { dir: "si", enc: "sinhalese_mahir" },
+  mdh: { dir: "mdh", enc: "maguindanao_rwwad" },
+  ceb: { dir: "ceb", enc: "bisayan_rwwad" },
+  km: { dir: "km", enc: "khmer_rwwad" },
+  vi: { dir: "vi", enc: "vietnamese_rwwad" },
+  ja: { dir: "ja", enc: "japanese_saeedsato" },
+  sv: { dir: "sv", enc: "swedish_rwwad" },
+  ro: { dir: "ro", enc: "romanian_project" },
+  sr: { dir: "sr", enc: "serbian_rwwad" },
+  hr: { dir: "hr", enc: "croatian_rwwad" },
+  mk: { dir: "mk", enc: "macedonian_group" },
+  lt: { dir: "lt", enc: "lithuanian_rwwad" },
+  ka: { dir: "ka", enc: "georgian_rwwad" },
 };
 
 function stripHtml(html: string) {

@@ -49,6 +49,41 @@ export default async function quranData(ctx) {
     "kk-Cyrl": readJson(join(ctx.root, "scripts", "data", "translations", "kk-altay.json")),
     ta: readJson(join(ctx.root, "scripts", "data", "translations", "ta-omar.json")),
     gu: readJson(join(ctx.root, "scripts", "data", "translations", "gu-rabila.json")),
+    // the 34 languages added 2026-12-30: the app's first QuranEnc edition per language, text as the pack
+    bs: readJson(join(ctx.root, "scripts", "data", "translations", "bs-qe.json")), // bosnian_rwwad
+    sq: readJson(join(ctx.root, "scripts", "data", "translations", "sq-qe.json")), // albanian_rwwad
+    pt: readJson(join(ctx.root, "scripts", "data", "translations", "pt-qe.json")), // portuguese_nasr
+    yo: readJson(join(ctx.root, "scripts", "data", "translations", "yo-qe.json")), // yoruba_mikail
+    tg: readJson(join(ctx.root, "scripts", "data", "translations", "tg-qe.json")), // tajik_arifi
+    ky: readJson(join(ctx.root, "scripts", "data", "translations", "ky-qe.json")), // kyrgyz_hakimov
+    tl: readJson(join(ctx.root, "scripts", "data", "translations", "tl-qe.json")), // tagalog_rwwad
+    ug: readJson(join(ctx.root, "scripts", "data", "translations", "ug-qe.json")), // uyghur_saleh
+    th: readJson(join(ctx.root, "scripts", "data", "translations", "th-qe.json")), // thai_rwwad
+    nl: readJson(join(ctx.root, "scripts", "data", "translations", "nl-qe.json")), // dutch_center
+    ff: readJson(join(ctx.root, "scripts", "data", "translations", "ff-qe.json")), // fulani_rwwad
+    bm: readJson(join(ctx.root, "scripts", "data", "translations", "bm-qe.json")), // ankobambara_dayyan
+    mos: readJson(join(ctx.root, "scripts", "data", "translations", "mos-qe.json")), // moore_rwwad
+    aa: readJson(join(ctx.root, "scripts", "data", "translations", "aa-qe.json")), // afar_hamza
+    rw: readJson(join(ctx.root, "scripts", "data", "translations", "rw-qe.json")), // kinyarwanda_assoc
+    rn: readJson(join(ctx.root, "scripts", "data", "translations", "rn-qe.json")), // ikirundi_gehiti
+    ak: readJson(join(ctx.root, "scripts", "data", "translations", "ak-qe.json")), // asante_harun
+    ln: readJson(join(ctx.root, "scripts", "data", "translations", "ln-qe.json")), // lingala_zakaria
+    as: readJson(join(ctx.root, "scripts", "data", "translations", "as-qe.json")), // assamese_rafeeq
+    te: readJson(join(ctx.root, "scripts", "data", "translations", "te-qe.json")), // telugu_muhammad
+    kn: readJson(join(ctx.root, "scripts", "data", "translations", "kn-qe.json")), // kannada_hamza
+    si: readJson(join(ctx.root, "scripts", "data", "translations", "si-qe.json")), // sinhalese_mahir
+    mdh: readJson(join(ctx.root, "scripts", "data", "translations", "mdh-qe.json")), // maguindanao_rwwad
+    ceb: readJson(join(ctx.root, "scripts", "data", "translations", "ceb-qe.json")), // bisayan_rwwad
+    km: readJson(join(ctx.root, "scripts", "data", "translations", "km-qe.json")), // khmer_rwwad
+    vi: readJson(join(ctx.root, "scripts", "data", "translations", "vi-qe.json")), // vietnamese_rwwad
+    ja: readJson(join(ctx.root, "scripts", "data", "translations", "ja-qe.json")), // japanese_saeedsato
+    sv: readJson(join(ctx.root, "scripts", "data", "translations", "sv-qe.json")), // swedish_rwwad
+    ro: readJson(join(ctx.root, "scripts", "data", "translations", "ro-qe.json")), // romanian_project
+    sr: readJson(join(ctx.root, "scripts", "data", "translations", "sr-qe.json")), // serbian_rwwad
+    hr: readJson(join(ctx.root, "scripts", "data", "translations", "hr-qe.json")), // croatian_rwwad
+    mk: readJson(join(ctx.root, "scripts", "data", "translations", "mk-qe.json")), // macedonian_group
+    lt: readJson(join(ctx.root, "scripts", "data", "translations", "lt-qe.json")), // lithuanian_rwwad
+    ka: readJson(join(ctx.root, "scripts", "data", "translations", "ka-qe.json")), // georgian_rwwad
   };
   // page font URLs (bases tried in order) + SHA-256 of every page font: a font is used only if it matches
   const fonts = readJson(app("data", "mushaf", "qcf-v1-fonts.json"));
@@ -78,6 +113,10 @@ export default async function quranData(ctx) {
   localized.ta = namesOf("TA");
   localized.gu = namesOf("GU");
   localized.my = namesOf("MY");
+  localized.bs = namesOf("BS");
+  localized.sq = namesOf("SQ");
+  localized.tg = namesOf("TG");
+  localized.ky = namesOf("KY");
 
   // ── page / juz lookups (binary search over the start lists, as the app does) ──
   const cmp = (a, b) => (a.sura !== b.sura ? a.sura - b.sura : a.aya - b.aya);
